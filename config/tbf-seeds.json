@@ -2,7 +2,10 @@
   "_doc": "Numéro FIBA LiveStats (genuisId) d'un match par journée, relevé sur une page de match de tbf.org.tr enregistrée par l'éditeur (le site de la fédération est protégé contre les robots). Les autres matchs de la journée ont des numéros voisins : scripts/tbf-ids.mjs les retrouve et les vérifie (équipes, score) avec data/kbsl-schedule.json.",
   "seeds": {
     "1BA3529": 2913596,
+    "1BA3538": 2923654,
+    "1BA3540": 2934712,
     "1BA3545": 2939367,
+    "1BA3547": 2939487,
     "1BA3555": 2943926,
     "1BA3565": 2948659
   },

@@ -100,6 +100,18 @@ export async function video(g) {
     if (!mentions(teams, g.home.name) || !mentions(teams, g.away.name)) return false;
     return teams.indexOf(words(g.home.name)[0]) < teams.indexOf(words(g.away.name)[0]);   // domicile cité en premier
   };
-  const hit = results(html).find(ok);
+  // titres longs coupés dans les résultats (« …Super Lea... ») : titre complet lu sur la page de la vidéo
+  const full = async (v) => {
+    if (!/\.\.\.$|…$/.test(v.title)) return v;
+    const page = await fetchText(`https://www.youtube.com/watch?v=${v.id}`, { ttl: 7 * 86400, headers: { 'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'en-US,en;q=0.8', Cookie: 'CONSENT=YES+1; SOCS=CAI' } });
+    const t = /<meta name="title" content="([^"]+)"/.exec(page)?.[1];
+    return t ? { ...v, title: t.replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"') } : v;
+  };
+  let hit = null;
+  for (const v of results(html).slice(0, 8)) {
+    if (!['TBF', 'HT Spor'].includes(v.channel)) continue;
+    const c = await full(v);
+    if (ok(c)) { hit = c; break; }
+  }
   return hit ? { url: `https://www.youtube.com/watch?v=${hit.id}`, kind: 'full', title: hit.title, channel: `${hit.channel} (YouTube)` } : null;
 }

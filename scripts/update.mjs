@@ -8,11 +8,21 @@ import fs from 'node:fs';
 import * as zbl from './leagues/zbl.mjs';
 import * as kbsl from './leagues/kbsl.mjs';
 import { sheet, teamPoints, playerLines, norm } from './lib/genius.mjs';
+import { execFileSync } from 'node:child_process';
 
 const LEAGUES = [zbl, kbsl];
 const OUT = 'data/games.json';
 const arg = (k) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : null; };
 const only = arg('--league');
+
+// Turquie : d'abord relier les nouvelles feuilles FIBA LiveStats voisines des numéros connus (scripts/tbf-ids.mjs)
+if (!only || only === 'TUR') {
+  try {
+    console.log(execFileSync(process.execPath, ['scripts/tbf-ids.mjs'], { encoding: 'utf8' }).trim().split('\n').slice(0, 2).join(' · '));
+  } catch (e) {
+    console.log(`Turquie : recherche des numéros de feuilles impossible (${e.message})`);
+  }
+}
 
 const players = JSON.parse(fs.readFileSync('data/players.json', 'utf8')).filter((p) => p.active !== false);
 const store = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : { games: [] };

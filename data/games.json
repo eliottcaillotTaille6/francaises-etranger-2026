@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21T19:19:04.166Z",
+ "updated": "2026-11-21T22:49:41.184Z",
  "season": "2026-27",
  "games": [
   {
@@ -349,14 +349,50 @@
     "score": 64
    },
    "played": true,
-   "genius_id": null,
+   "genius_id": 2923652,
    "genius_code": "TBF",
    "tv": "HT SPOR",
    "venue": "Servet Tazegül Spor Salonu",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2923652/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
+   "lines": {
+    "kariata-diaby": {
+     "player_id": "kariata-diaby",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "home",
+     "jersey": "29",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 23.2,
+      "pts": 18,
+      "fgm": 7,
+      "fga": 11,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 4,
+      "fta": 6,
+      "oreb": 2,
+      "dreb": 7,
+      "reb": 9,
+      "ast": 1,
+      "stl": 0,
+      "blk": 0,
+      "to": 2,
+      "pf": 4
+     }
+    },
+    "carla-leite": {
+     "player_id": "carla-leite",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
    "youtube": {
     "url": "https://www.youtube.com/watch?v=ClCdrRAV1uY",
     "kind": "full",
@@ -379,14 +415,76 @@
     "score": 88
    },
    "played": true,
-   "genius_id": null,
+   "genius_id": 2923654,
    "genius_code": "TBF",
    "tv": "Youtube / TBF TV",
    "venue": "TOBB ETÜ Spor Salonu",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2923654/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
+   "lines": {
+    "tima-pouye": {
+     "player_id": "tima-pouye",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "jersey": "32",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 20,
+      "pts": 11,
+      "fgm": 3,
+      "fga": 8,
+      "tpm": 1,
+      "tpa": 3,
+      "ftm": 4,
+      "fta": 4,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 5,
+      "stl": 1,
+      "blk": 0,
+      "to": 1,
+      "pf": 3
+     }
+    },
+    "leila-lacan": {
+     "player_id": "leila-lacan",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "jersey": "71",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 19.1,
+      "pts": 12,
+      "fgm": 4,
+      "fga": 6,
+      "tpm": 2,
+      "tpa": 4,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 1,
+      "stl": 1,
+      "blk": 0,
+      "to": 3,
+      "pf": 2
+     }
+    },
+    "nell-angloma": {
+     "player_id": "nell-angloma",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
    "youtube": {
     "url": "https://www.youtube.com/watch?v=3GfTLhRaMbs",
     "kind": "full",
@@ -409,14 +507,24 @@
     "score": 84
    },
    "played": true,
-   "genius_id": null,
+   "genius_id": 2923655,
    "genius_code": "TBF",
    "tv": "HT SPOR",
    "venue": "Başakşehir Spor Kompleksi",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2923655/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
+   "lines": {
+    "marine-fauthoux": {
+     "player_id": "marine-fauthoux",
+     "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
    "youtube": {
     "url": "https://www.youtube.com/watch?v=Zu1V6PrLWBI",
     "kind": "full",
@@ -707,14 +815,43 @@
     "score": 83
    },
    "played": true,
-   "genius_id": null,
+   "genius_id": 2934708,
    "genius_code": "TBF",
    "tv": "HT SPOR",
    "venue": "Yıldırım Beyazıt Spor Salonu",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2934708/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
+   "lines": {
+    "marieme-badiane": {
+     "player_id": "marieme-badiane",
+     "team": "BEŞİKTAŞ BOA",
+     "side": "away",
+     "jersey": "25",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 27.3,
+      "pts": 16,
+      "fgm": 7,
+      "fga": 11,
+      "tpm": 1,
+      "tpa": 3,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 7,
+      "reb": 8,
+      "ast": 3,
+      "stl": 1,
+      "blk": 1,
+      "to": 5,
+      "pf": 0
+     }
+    }
+   },
+   "validated": true,
    "youtube": {
     "url": "https://www.youtube.com/watch?v=5CNxomJIAN0",
     "kind": "full",
@@ -737,15 +874,82 @@
     "score": 70
    },
    "played": true,
-   "genius_id": null,
+   "genius_id": 2934712,
    "genius_code": "TBF",
    "tv": "Youtube / TBF TV",
    "venue": "Fenerbahçe Metro Enerji Spor Salonu",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2934712/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
-   "youtube": null
+   "lines": {
+    "tima-pouye": {
+     "player_id": "tima-pouye",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "jersey": "32",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 21.4,
+      "pts": 7,
+      "fgm": 3,
+      "fga": 9,
+      "tpm": 0,
+      "tpa": 4,
+      "ftm": 1,
+      "fta": 1,
+      "oreb": 1,
+      "dreb": 2,
+      "reb": 3,
+      "ast": 2,
+      "stl": 3,
+      "blk": 0,
+      "to": 2,
+      "pf": 2
+     }
+    },
+    "leila-lacan": {
+     "player_id": "leila-lacan",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "jersey": "71",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 22.6,
+      "pts": 4,
+      "fgm": 2,
+      "fga": 6,
+      "tpm": 0,
+      "tpa": 2,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 5,
+      "stl": 2,
+      "blk": 0,
+      "to": 1,
+      "pf": 3
+     }
+    },
+    "nell-angloma": {
+     "player_id": "nell-angloma",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=WyPTl-31BLs",
+    "kind": "full",
+    "title": "Fenerbahçe Tarfin – Melikgazi Kayseri Basketbol Halkbank Kadınlar Basketbol Süper Ligi 3.Hafta",
+    "channel": "TBF (YouTube)"
+   }
   },
   {
    "id": "CZE-546865",
@@ -896,14 +1100,57 @@
     "score": 62
    },
    "played": true,
-   "genius_id": null,
+   "genius_id": 2934717,
    "genius_code": "TBF",
    "tv": "HT SPOR",
    "venue": "Sinan Erdem Spor Salonu",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2934717/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
+   "lines": {
+    "kariata-diaby": {
+     "player_id": "kariata-diaby",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "away",
+     "jersey": "29",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 21.8,
+      "pts": 9,
+      "fgm": 3,
+      "fga": 8,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 3,
+      "fta": 5,
+      "oreb": 4,
+      "dreb": 1,
+      "reb": 5,
+      "ast": 3,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 4
+     }
+    },
+    "carla-leite": {
+     "player_id": "carla-leite",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    },
+    "marine-fauthoux": {
+     "player_id": "marine-fauthoux",
+     "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
    "youtube": {
     "url": "https://www.youtube.com/watch?v=z6L_h6SOyh8",
     "kind": "full",
@@ -1198,14 +1445,24 @@
     "score": 73
    },
    "played": true,
-   "genius_id": null,
+   "genius_id": 2939487,
    "genius_code": "TBF",
    "tv": "HT SPOR",
    "venue": "Başakşehir Spor Kompleksi",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2939487/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
+   "lines": {
+    "marine-fauthoux": {
+     "player_id": "marine-fauthoux",
+     "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
    "youtube": {
     "url": "https://www.youtube.com/watch?v=n2PpPOF4QeQ",
     "kind": "full",
@@ -2302,7 +2559,12 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=LPvuGxqIud8",
+    "kind": "full",
+    "title": "Turgutlu Belediyespor - Galatasaray Çağdaş Faktorıng Halkbank Kadınlar Basketbol Süper Ligi 8.Hafta",
+    "channel": "TBF (YouTube)"
+   }
   },
   {
    "id": "CZE-546885",
