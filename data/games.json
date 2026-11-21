@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21T22:57:59.071Z",
+ "updated": "2026-11-21T23:04:05.421Z",
  "season": "2026-27",
  "games": [
   {
@@ -682,6 +682,63 @@
    "youtube": null
   },
   {
+   "id": "LTU-3",
+   "league": "LTU",
+   "round": 1,
+   "date": "2026-10-04",
+   "tipoff_utc": "2026-10-04T11:00:00.000Z",
+   "home": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": 90
+   },
+   "away": {
+    "name": "Šiaulių Šiauliai-Vilmers",
+    "score": 71
+   },
+   "played": true,
+   "venue": "„Active Vilnius“ arena (Ozo g. 14, Vilnius)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/3/",
+    "pbp": "https://lmklyga.lt/matches/3/"
+   },
+   "competition": "LTU",
+   "lines": {
+    "zoe-wadoux": {
+     "player_id": "zoe-wadoux",
+     "team": "Vilniaus Kibirkštis-TOKS",
+     "side": "home",
+     "jersey": "3",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 19.1,
+      "pts": 13,
+      "fgm": 5,
+      "fga": 8,
+      "tpm": 0,
+      "tpa": 3,
+      "ftm": 3,
+      "fta": 3,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 3,
+      "ast": 4,
+      "stl": 4,
+      "to": 5,
+      "blk": 0,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=qLOZlthKNzI",
+    "kind": "full",
+    "title": "LMKL: Vilniaus „Kibirkštis-TOKS“ – Šiaulių „Šiauliai-Vilmers“",
+    "channel": "LMKL (YouTube)"
+   }
+  },
+  {
    "id": "TUR-1BA3535",
    "league": "TUR",
    "round": 2,
@@ -853,6 +910,63 @@
     "title": "SBŠ Ostrava - KARA TRUTNOV (Chance ŽBL, Základní část, 2. kolo)",
     "page": "http://embed.tvcom.cz/e1e318ac-327a-4600-bab5-f5b5cc66d048/",
     "channel": "tvcom.cz"
+   }
+  },
+  {
+   "id": "LTU-9",
+   "league": "LTU",
+   "round": 2,
+   "date": "2026-10-07",
+   "tipoff_utc": "2026-10-07T16:00:00.000Z",
+   "home": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": 102
+   },
+   "away": {
+    "name": "Klaipėdos Neptūnas-Victoria",
+    "score": 76
+   },
+   "played": true,
+   "venue": "„Active Vilnius“ arena (Ozo g. 14, Vilnius)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/9/",
+    "pbp": "https://lmklyga.lt/matches/9/"
+   },
+   "competition": "LTU",
+   "lines": {
+    "zoe-wadoux": {
+     "player_id": "zoe-wadoux",
+     "team": "Vilniaus Kibirkštis-TOKS",
+     "side": "home",
+     "jersey": "3",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 24.6,
+      "pts": 10,
+      "fgm": 4,
+      "fga": 6,
+      "tpm": 2,
+      "tpa": 3,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 8,
+      "ast": 2,
+      "stl": 1,
+      "to": 0,
+      "blk": 0,
+      "pf": 4
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=hieHEMo0jUw",
+    "kind": "full",
+    "title": "LMKL: Vilniaus „Kibirkštis-TOKS“ –Klaipėdos „Neptūnas-Victoria“",
+    "channel": "LMKL (YouTube)"
    }
   },
   {
@@ -1404,6 +1518,58 @@
    }
   },
   {
+   "id": "LTU-11",
+   "league": "LTU",
+   "round": 3,
+   "date": "2026-10-10",
+   "tipoff_utc": "2026-10-10T14:30:00.000Z",
+   "home": {
+    "name": "Rygos TTT",
+    "score": 59
+   },
+   "away": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": 80
+   },
+   "played": true,
+   "venue": "Rimi Olympic center (Grostonas street 6b, Riga)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/11/",
+    "pbp": "https://lmklyga.lt/matches/11/"
+   },
+   "competition": "LTU",
+   "lines": {
+    "zoe-wadoux": {
+     "player_id": "zoe-wadoux",
+     "team": "Vilniaus Kibirkštis-TOKS",
+     "side": "away",
+     "jersey": "3",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 21.4,
+      "pts": 11,
+      "fgm": 4,
+      "fga": 5,
+      "tpm": 1,
+      "tpa": 2,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 2,
+      "ast": 3,
+      "stl": 1,
+      "to": 1,
+      "blk": 1,
+      "pf": 4
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
    "id": "CZE-546890",
    "league": "CZE",
    "round": 13,
@@ -1698,6 +1864,63 @@
    },
    "validated": true,
    "youtube": null
+  },
+  {
+   "id": "LTU-21",
+   "league": "LTU",
+   "round": 5,
+   "date": "2026-10-17",
+   "tipoff_utc": "2026-10-17T10:00:00.000Z",
+   "home": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": 93
+   },
+   "away": {
+    "name": "Rygos TTT Juniors",
+    "score": 43
+   },
+   "played": true,
+   "venue": "„Active Vilnius“ arena (Ozo g. 14, Vilnius)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/21/",
+    "pbp": "https://lmklyga.lt/matches/21/"
+   },
+   "competition": "LTU",
+   "lines": {
+    "zoe-wadoux": {
+     "player_id": "zoe-wadoux",
+     "team": "Vilniaus Kibirkštis-TOKS",
+     "side": "home",
+     "jersey": "3",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 16,
+      "pts": 12,
+      "fgm": 4,
+      "fga": 8,
+      "tpm": 4,
+      "tpa": 8,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 2,
+      "ast": 2,
+      "stl": 0,
+      "to": 1,
+      "blk": 0,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=DMHk5vec5bk",
+    "kind": "full",
+    "title": "LMKL: Vilniaus „Kibirkštis-TOKS“ – Rygos TTT juniores",
+    "channel": "LMKL (YouTube)"
+   }
   },
   {
    "id": "TUR-1BA3545",
@@ -2391,6 +2614,58 @@
     "title": "Botaş – Beşiktaş BOA Halkbank Kadınlar Basketbol Süper Ligi 5.Hafta",
     "channel": "TBF (YouTube)"
    }
+  },
+  {
+   "id": "LTU-26",
+   "league": "LTU",
+   "round": 6,
+   "date": "2026-10-24",
+   "tipoff_utc": "2026-10-24T14:00:00.000Z",
+   "home": {
+    "name": "Liepojos Liepaja/LSSS",
+    "score": 56
+   },
+   "away": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": 98
+   },
+   "played": true,
+   "venue": "Liepaja Olympic center (Brivibas street 39, Liepaja)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/26/",
+    "pbp": "https://lmklyga.lt/matches/26/"
+   },
+   "competition": "LTU",
+   "lines": {
+    "zoe-wadoux": {
+     "player_id": "zoe-wadoux",
+     "team": "Vilniaus Kibirkštis-TOKS",
+     "side": "away",
+     "jersey": "3",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 14.5,
+      "pts": 9,
+      "fgm": 4,
+      "fga": 8,
+      "tpm": 0,
+      "tpa": 4,
+      "ftm": 1,
+      "fta": 1,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 2,
+      "ast": 6,
+      "stl": 5,
+      "to": 1,
+      "blk": 0,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
   },
   {
    "id": "ESP-2522807",
@@ -3358,6 +3633,63 @@
    "youtube": null
   },
   {
+   "id": "LTU-37",
+   "league": "LTU",
+   "round": 8,
+   "date": "2026-11-07",
+   "tipoff_utc": "2026-11-07T11:00:00.000Z",
+   "home": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": 105
+   },
+   "away": {
+    "name": "Rygos Stradinio universitetas",
+    "score": 50
+   },
+   "played": true,
+   "venue": "„Active Vilnius“ arena (Ozo g. 14, Vilnius)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/37/",
+    "pbp": "https://lmklyga.lt/matches/37/"
+   },
+   "competition": "LTU",
+   "lines": {
+    "zoe-wadoux": {
+     "player_id": "zoe-wadoux",
+     "team": "Vilniaus Kibirkštis-TOKS",
+     "side": "home",
+     "jersey": "3",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 19.9,
+      "pts": 11,
+      "fgm": 4,
+      "fga": 11,
+      "tpm": 3,
+      "tpa": 9,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 0,
+      "ast": 11,
+      "stl": 3,
+      "to": 2,
+      "blk": 0,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=2YU_-lOAnPA",
+    "kind": "full",
+    "title": "LMKL: Vilniaus „Kibirkštis-TOKS“ – Rygos Stradinio universitetas",
+    "channel": "LMKL (YouTube)"
+   }
+  },
+  {
    "id": "TUR-1BA3559",
    "league": "TUR",
    "round": 7,
@@ -4022,6 +4354,31 @@
    "youtube": null
   },
   {
+   "id": "LTU-44",
+   "league": "LTU",
+   "round": 9,
+   "date": "2026-11-22",
+   "tipoff_utc": "2026-11-22T13:00:00.000Z",
+   "home": {
+    "name": "Alytaus ALYTUS-GUT.LT",
+    "score": null
+   },
+   "away": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": null
+   },
+   "played": false,
+   "venue": "Alytaus Sporto ir rekreacijos centras (Naujoji g. 52, Alytus)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/44/",
+    "pbp": "https://lmklyga.lt/matches/44/"
+   },
+   "competition": "LTU",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
    "id": "ESP-2522840",
    "league": "ESP",
    "round": 9,
@@ -4092,6 +4449,31 @@
     "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522846"
    },
    "competition": "ESP",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "LTU-48",
+   "league": "LTU",
+   "round": 10,
+   "date": "2026-11-28",
+   "tipoff_utc": "2026-11-28T16:00:00.000Z",
+   "home": {
+    "name": "Kauno Aistės-LSMU",
+    "score": null
+   },
+   "away": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": null
+   },
+   "played": false,
+   "venue": "LSMU sporto centras (Tilžės g. 18, Kaunas)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/48/",
+    "pbp": "https://lmklyga.lt/matches/48/"
+   },
+   "competition": "LTU",
    "lines": {},
    "validated": false,
    "youtube": null
@@ -4321,6 +4703,31 @@
    "venue": "Sincan Spor Salonu",
    "links": {},
    "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "LTU-53",
+   "league": "LTU",
+   "round": 11,
+   "date": "2026-12-05",
+   "tipoff_utc": "2026-12-05T14:00:00.000Z",
+   "home": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": null
+   },
+   "away": {
+    "name": "Klaipėdos LCC tarptautinis universitetas",
+    "score": null
+   },
+   "played": false,
+   "venue": "„Active Vilnius“ arena (Ozo g. 14, Vilnius)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/53/",
+    "pbp": "https://lmklyga.lt/matches/53/"
+   },
+   "competition": "LTU",
    "lines": {},
    "validated": false,
    "youtube": null
@@ -4559,6 +4966,31 @@
    "youtube": null
   },
   {
+   "id": "LTU-33",
+   "league": "LTU",
+   "round": 7,
+   "date": "2026-12-10",
+   "tipoff_utc": "2026-12-10T16:00:00.000Z",
+   "home": {
+    "name": "Rokiškio Rokiškis 1499",
+    "score": null
+   },
+   "away": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": null
+   },
+   "played": false,
+   "venue": "Rokiškio arena (Taikos g. 21A, Rokiškis)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/33/",
+    "pbp": "https://lmklyga.lt/matches/33/"
+   },
+   "competition": "LTU",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
    "id": "TUR-1BA3581",
    "league": "TUR",
    "round": 11,
@@ -4756,6 +5188,31 @@
    "venue": "Sinan Erdem Spor Salonu",
    "links": {},
    "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "LTU-178",
+   "league": "LTU",
+   "round": 12,
+   "date": "2026-12-13",
+   "tipoff_utc": "2026-12-13T14:00:00.000Z",
+   "home": {
+    "name": "Šiaulių Šiauliai-Vilmers",
+    "score": null
+   },
+   "away": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": null
+   },
+   "played": false,
+   "venue": "Šiaulių arenos treniruočių salė (J. Jablonskio g. 16, Šiauliai)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/178/",
+    "pbp": "https://lmklyga.lt/matches/178/"
+   },
+   "competition": "LTU",
    "lines": {},
    "validated": false,
    "youtube": null
@@ -5016,6 +5473,31 @@
    "youtube": null
   },
   {
+   "id": "LTU-183",
+   "league": "LTU",
+   "round": 13,
+   "date": "2026-12-20",
+   "tipoff_utc": "2026-12-20T17:00:00.000Z",
+   "home": {
+    "name": "Rygos TTT Juniors",
+    "score": null
+   },
+   "away": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": null
+   },
+   "played": false,
+   "venue": "KSSH (Krišjaņa Barona iela 99c, Latgales priekšpilseta, Riga)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/183/",
+    "pbp": "https://lmklyga.lt/matches/183/"
+   },
+   "competition": "LTU",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
    "id": "ESP-2522879",
    "league": "ESP",
    "round": 14,
@@ -5111,6 +5593,31 @@
     "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522885"
    },
    "competition": "ESP",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "LTU-186",
+   "league": "LTU",
+   "round": 14,
+   "date": "2026-12-22",
+   "tipoff_utc": "2026-12-22T15:30:00.000Z",
+   "home": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": null
+   },
+   "away": {
+    "name": "Rygos TTT",
+    "score": null
+   },
+   "played": false,
+   "venue": "„Active Vilnius“ arena (Ozo g. 14, Vilnius)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/186/",
+    "pbp": "https://lmklyga.lt/matches/186/"
+   },
+   "competition": "LTU",
    "lines": {},
    "validated": false,
    "youtube": null
@@ -5442,6 +5949,31 @@
    "youtube": null
   },
   {
+   "id": "LTU-190",
+   "league": "LTU",
+   "round": 17,
+   "date": "2027-01-03",
+   "tipoff_utc": "2027-01-03T12:00:00.000Z",
+   "home": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": null
+   },
+   "away": {
+    "name": "Alytaus ALYTUS-GUT.LT",
+    "score": null
+   },
+   "played": false,
+   "venue": "„Active Vilnius“ arena (Ozo g. 14, Vilnius)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/190/",
+    "pbp": "https://lmklyga.lt/matches/190/"
+   },
+   "competition": "LTU",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
    "id": "TUR-1BA3595",
    "league": "TUR",
    "round": 14,
@@ -5613,6 +6145,31 @@
     "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522910"
    },
    "competition": "ESP",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "LTU-193",
+   "league": "LTU",
+   "round": 16,
+   "date": "2027-01-09",
+   "tipoff_utc": "2027-01-09T11:00:00.000Z",
+   "home": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": null
+   },
+   "away": {
+    "name": "Rokiškio Rokiškis 1499",
+    "score": null
+   },
+   "played": false,
+   "venue": "„Active Vilnius“ arena (Ozo g. 14, Vilnius)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/193/",
+    "pbp": "https://lmklyga.lt/matches/193/"
+   },
+   "competition": "LTU",
    "lines": {},
    "validated": false,
    "youtube": null
@@ -5922,6 +6479,31 @@
    "youtube": null
   },
   {
+   "id": "LTU-199",
+   "league": "LTU",
+   "round": 15,
+   "date": "2027-01-17",
+   "tipoff_utc": "2027-01-17T12:00:00.000Z",
+   "home": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": null
+   },
+   "away": {
+    "name": "Liepojos Liepaja/LSSS",
+    "score": null
+   },
+   "played": false,
+   "venue": "„Active Vilnius“ arena (Ozo g. 14, Vilnius)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/199/",
+    "pbp": "https://lmklyga.lt/matches/199/"
+   },
+   "competition": "LTU",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
    "id": "TUR-1BA3605",
    "league": "TUR",
    "round": 16,
@@ -5968,6 +6550,31 @@
     "game": "https://zbl.basketball/zapas/546910"
    },
    "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "LTU-206",
+   "league": "LTU",
+   "round": 18,
+   "date": "2027-01-20",
+   "tipoff_utc": "2027-01-20T17:00:00.000Z",
+   "home": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": null
+   },
+   "away": {
+    "name": "Kauno Aistės-LSMU",
+    "score": null
+   },
+   "played": false,
+   "venue": "„Active Vilnius“ arena (Ozo g. 14, Vilnius)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/206/",
+    "pbp": "https://lmklyga.lt/matches/206/"
+   },
+   "competition": "LTU",
    "lines": {},
    "validated": false,
    "youtube": null
@@ -6149,6 +6756,31 @@
    "youtube": null
   },
   {
+   "id": "LTU-210",
+   "league": "LTU",
+   "round": 19,
+   "date": "2027-01-24",
+   "tipoff_utc": "2027-01-24T12:00:00.000Z",
+   "home": {
+    "name": "Klaipėdos Neptūnas-Victoria",
+    "score": null
+   },
+   "away": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": null
+   },
+   "played": false,
+   "venue": "Žalgirio sporto rūmai (Dariaus ir Girėno g. 10, Klaipėda)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/210/",
+    "pbp": "https://lmklyga.lt/matches/210/"
+   },
+   "competition": "LTU",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
    "id": "CZE-546828",
    "league": "CZE",
    "round": 17,
@@ -6295,6 +6927,31 @@
    "venue": "Fenerbahçe Metro Enerji Spor Salonu",
    "links": {},
    "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "LTU-216",
+   "league": "LTU",
+   "round": 20,
+   "date": "2027-01-30",
+   "tipoff_utc": "2027-01-30T13:00:00.000Z",
+   "home": {
+    "name": "Rygos Stradinio universitetas",
+    "score": null
+   },
+   "away": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": null
+   },
+   "played": false,
+   "venue": "RSU Sports club (Cigorinu street 3, Riga)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/216/",
+    "pbp": "https://lmklyga.lt/matches/216/"
+   },
+   "competition": "LTU",
    "lines": {},
    "validated": false,
    "youtube": null
@@ -6872,6 +7529,31 @@
    "venue": "Ahmet Cömert Spor Salonu",
    "links": {},
    "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "LTU-229",
+   "league": "LTU",
+   "round": 22,
+   "date": "2027-02-28",
+   "tipoff_utc": "2027-02-28T13:00:00.000Z",
+   "home": {
+    "name": "Klaipėdos LCC tarptautinis universitetas",
+    "score": null
+   },
+   "away": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": null
+   },
+   "played": false,
+   "venue": "Michealsen centras (Kretingos g. 36, Klaipėda)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/229/",
+    "pbp": "https://lmklyga.lt/matches/229/"
+   },
+   "competition": "LTU",
    "lines": {},
    "validated": false,
    "youtube": null

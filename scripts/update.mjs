@@ -8,10 +8,11 @@ import fs from 'node:fs';
 import * as zbl from './leagues/zbl.mjs';
 import * as kbsl from './leagues/kbsl.mjs';
 import * as feb from './leagues/feb.mjs';
+import * as lmkl from './leagues/lmkl.mjs';
 import { sheet, teamPoints, playerLines, norm } from './lib/genius.mjs';
 import { execFileSync } from 'node:child_process';
 
-const LEAGUES = [zbl, kbsl, feb];
+const LEAGUES = [zbl, kbsl, feb, lmkl];
 const OUT = 'data/games.json';
 const arg = (k) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : null; };
 const only = arg('--league');

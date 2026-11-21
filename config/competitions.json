@@ -20,6 +20,13 @@
       "short": "LF Endesa",
       "country": "Espagne",
       "zones": ""
+    },
+    {
+      "code": "LTU",
+      "name": "LMKL",
+      "short": "LMKL",
+      "country": "Lituanie",
+      "zones": "lmkl"
     }
   ]
 }

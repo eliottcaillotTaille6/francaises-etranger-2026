@@ -58,10 +58,10 @@ function youtubeLinks(g) {
 function clipLink(g, l) {
   const clip = state.config.clipping;
   if (!ADMIN || !clip?.url || !l || l.status !== 'played') return null;
-  if (!g.youtube?.url || g.youtube.kind !== 'full' || !g.links?.livestats) return null;
+  if (!g.youtube?.url || g.youtube.kind !== 'full' || !(g.links?.livestats ?? g.links?.pbp)) return null;
   const q = new URLSearchParams({
     video: g.youtube.url,
-    pbp: g.links.livestats, // feuille FIBA LiveStats (play-by-play lu par l'outil)
+    pbp: g.links.livestats ?? g.links.pbp, // feuille FIBA LiveStats, ou page du match qui publie le play-by-play (LMKL)
     name: state.byId.get(l.player_id)?.name ?? '',
     number: l.jersey ?? '',
     team: l.side === 'home' ? '1' : '2', // FIBA LiveStats : équipe 1 = à domicile
