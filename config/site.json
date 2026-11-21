@@ -9,5 +9,9 @@
   "clipping": {
     "label": "Clipper",
     "url": "http://127.0.0.1:8765/"
+  },
+  "no_video": {
+    "TUR-1BA3546": "Çimsa ÇBK Mersin – İstanbul Gençlik (J4) : vidéo introuvable, laissée de côté",
+    "TUR-1BA3554": "Melikgazi – Galatasaray (J6) : vidéo introuvable, laissée de côté"
   }
 }

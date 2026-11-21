@@ -24,6 +24,7 @@ if (!only || only === 'TUR') {
   }
 }
 
+const site = JSON.parse(fs.readFileSync('config/site.json', 'utf8'));
 const players = JSON.parse(fs.readFileSync('data/players.json', 'utf8')).filter((p) => p.active !== false);
 const store = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : { games: [] };
 const known = new Map(store.games.map((g) => [g.id, g]));
@@ -89,7 +90,8 @@ for (const L of LEAGUES) {
       missing.push(`- ${L.name} J${c.round} ${c.date} ${c.home.name} – ${c.away.name} : pas encore de numéro de feuille FIBA LiveStats`);
     }
     // vidéo du match complet
-    if (g.played && !g.youtube && L.video) {
+    // matchs sans vidéo connus (config/site.json → no_video) : plus de recherche
+    if (g.played && !g.youtube && L.video && !site.no_video?.[c.id]) {
       try {
         g.youtube = await L.video(g);
         if (g.youtube) videos++;
