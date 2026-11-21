@@ -1,7 +1,7 @@
 # Les Françaises à l'étranger
 
 Site statique, sur le modèle des sites des Françaises (NCAA, coupes d'Europe, LFB), qui suit dans leur **championnat
-national** les Françaises de coupe d'Europe qui jouent à l'étranger (saison 2026-27). Contour vert à 20 points ou en
+national** les Françaises de coupe d'Europe qui jouent à l'étranger (saison 2026-27). Contour vert à 14 points ou en
 double-double, bouton Clipper vers l'outil de clipping du Mac.
 
 ## Joueuses
