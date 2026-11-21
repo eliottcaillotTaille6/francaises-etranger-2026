@@ -7,7 +7,7 @@ const CACHE_DIR = '.cache/http';
 const UA = 'Francaises-Etranger-Tracker/1.0';
 const DELAY_MS = Number(process.env.HTTP_DELAY_MS ?? 1000);
 // délais propres à certains sites (robots.txt) : zbl.basketball demande au plus 100 requêtes par 15 min
-const HOST_DELAY_MS = { 'zbl.basketball': 10000 };
+const HOST_DELAY_MS = { 'zbl.basketball': 10000, 'baloncestoenvivo.feb.es': 2000 };
 const lastByHost = {};
 
 let last = 0;

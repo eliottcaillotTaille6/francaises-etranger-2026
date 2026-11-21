@@ -7,10 +7,11 @@
 import fs from 'node:fs';
 import * as zbl from './leagues/zbl.mjs';
 import * as kbsl from './leagues/kbsl.mjs';
+import * as feb from './leagues/feb.mjs';
 import { sheet, teamPoints, playerLines, norm } from './lib/genius.mjs';
 import { execFileSync } from 'node:child_process';
 
-const LEAGUES = [zbl, kbsl];
+const LEAGUES = [zbl, kbsl, feb];
 const OUT = 'data/games.json';
 const arg = (k) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : null; };
 const only = arg('--league');
@@ -86,7 +87,33 @@ for (const L of LEAGUES) {
           missing.push(`- ${L.name} J${c.round} ${c.date} ${c.home.name} – ${c.away.name} (${g.home.score}-${g.away.score}) : feuille ${p1}-${p2}`);
         }
       }
-    } else if (g.played && !c.genius_id) {
+    } else if (L.boxscore && g.played && !(prev?.validated && prev.home.score === c.home.score && prev.away.score === c.away.score)) {
+      // championnat sans FIBA LiveStats (Espagne) : box score de la page du match, contrôlé avec le score officiel
+      const bs = await L.boxscore(c);
+      sheets++;
+      if (bs && bs.teams[0].points === c.home.score && bs.teams[1].points === c.away.score) {
+        if (bs.date) Object.assign(g, { date: bs.date, tipoff_utc: bs.tipoff_utc, time_unknown: false });
+        g.lines = {};
+        bs.teams.forEach((t, i) => {
+          const side = i === 0 ? 'home' : 'away';
+          for (const p of t.players) {
+            const who = L.findPlayer(p.name, roster);
+            if (!who) continue;
+            const played = p.stats.min > 0 || p.stats.pts > 0 || p.stats.reb > 0 || p.stats.fga > 0 || p.stats.fta > 0;
+            g.lines[who.id] = { player_id: who.id, team: c[side].name, side, jersey: p.number, starter: p.starter,
+              status: played ? 'played' : 'dnp', stats: played ? p.stats : null };
+          }
+        });
+        for (const p of roster) {
+          if (g.lines[p.id]) continue;
+          const side = sameClub(p.club, c.home.name) ? 'home' : sameClub(p.club, c.away.name) ? 'away' : null;
+          if (side) g.lines[p.id] = { player_id: p.id, team: c[side].name, side, status: 'absent', stats: null };
+        }
+        g.validated = true;
+      } else if (bs) {
+        missing.push(`- ${L.name} J${c.round} ${c.home.name} – ${c.away.name} (${c.home.score}-${c.away.score}) : box score ${bs.teams[0].points}-${bs.teams[1].points}`);
+      }
+    } else if (g.played && !c.genius_id && !L.boxscore) {
       missing.push(`- ${L.name} J${c.round} ${c.date} ${c.home.name} – ${c.away.name} : pas encore de numéro de feuille FIBA LiveStats`);
     }
     // vidéo du match complet
