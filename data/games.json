@@ -1,0 +1,4023 @@
+{
+ "updated": "2026-11-21T19:19:04.166Z",
+ "season": "2026-27",
+ "games": [
+  {
+   "id": "CZE-546895",
+   "league": "CZE",
+   "round": 1,
+   "date": "2026-09-25",
+   "tipoff_utc": "2026-09-25T16:00:00.000Z",
+   "home": {
+    "name": "DSK Basketball Brandýs",
+    "score": 77
+   },
+   "away": {
+    "name": "ZVVZ USK Praha",
+    "score": 91
+   },
+   "played": true,
+   "genius_id": 2890508,
+   "genius_code": "CBFFE",
+   "tvcom": "9adbbb7d-69c1-4045-91b7-f0cf14687129",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546895",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2890508/"
+   },
+   "competition": "CZE",
+   "lines": {
+    "migna-toure": {
+     "player_id": "migna-toure",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "28",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 26.4,
+      "pts": 12,
+      "fgm": 5,
+      "fga": 10,
+      "tpm": 2,
+      "tpa": 3,
+      "ftm": 0,
+      "fta": 1,
+      "oreb": 0,
+      "dreb": 4,
+      "reb": 4,
+      "ast": 0,
+      "stl": 1,
+      "blk": 0,
+      "to": 4,
+      "pf": 2
+     }
+    },
+    "aminata-gueye": {
+     "player_id": "aminata-gueye",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    },
+    "pauline-astier": {
+     "player_id": "pauline-astier",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/9/25/268767.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "DSK Basketball Brandýs - ZVVZ USK Praha (Chance ŽBL, Základní část, 1. kolo)",
+    "page": "http://embed.tvcom.cz/9adbbb7d-69c1-4045-91b7-f0cf14687129/",
+    "channel": "tvcom.cz"
+   }
+  },
+  {
+   "id": "TUR-1BA3529",
+   "league": "TUR",
+   "round": 1,
+   "date": "2026-09-26",
+   "tipoff_utc": "2026-09-26T11:00:00.000Z",
+   "home": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": 87
+   },
+   "away": {
+    "name": "EMLAK KONUT",
+    "score": 78
+   },
+   "played": true,
+   "genius_id": 2913596,
+   "genius_code": "TBF",
+   "tv": "HT SPOR",
+   "venue": "Fenerbahçe Metro Enerji Spor Salonu",
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2913596/"
+   },
+   "competition": "TUR",
+   "lines": {
+    "tima-pouye": {
+     "player_id": "tima-pouye",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "jersey": "32",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 32.6,
+      "pts": 15,
+      "fgm": 6,
+      "fga": 11,
+      "tpm": 3,
+      "tpa": 6,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 2,
+      "reb": 3,
+      "ast": 3,
+      "stl": 2,
+      "blk": 0,
+      "to": 3,
+      "pf": 3
+     }
+    },
+    "leila-lacan": {
+     "player_id": "leila-lacan",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    },
+    "nell-angloma": {
+     "player_id": "nell-angloma",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=XJ9KHzQ2cHo",
+    "kind": "full",
+    "title": "Fenerbahçe Tarfin - Emlak Konut | Halkbank Kadınlar Basketbol Süper Ligi",
+    "channel": "HT Spor (YouTube)"
+   }
+  },
+  {
+   "id": "CZE-546887",
+   "league": "CZE",
+   "round": 1,
+   "date": "2026-09-27",
+   "tipoff_utc": "2026-09-27T08:30:00.000Z",
+   "home": {
+    "name": "Basket Ostrava",
+    "score": 65
+   },
+   "away": {
+    "name": "SBŠ Ostrava",
+    "score": 84
+   },
+   "played": true,
+   "genius_id": 2890507,
+   "genius_code": "CBFFE",
+   "tvcom": "3b3ce2c8-f8a6-47aa-810d-18f06007abbc",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546887",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2890507/"
+   },
+   "competition": "CZE",
+   "lines": {
+    "marina-ewodo": {
+     "player_id": "marina-ewodo",
+     "team": "SBŠ Ostrava",
+     "side": "away",
+     "jersey": "14",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 21.6,
+      "pts": 10,
+      "fgm": 4,
+      "fga": 8,
+      "tpm": 2,
+      "tpa": 2,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 3,
+      "dreb": 2,
+      "reb": 5,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 1,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/9/27/268768uu5200.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "Basket Ostrava - SBŠ Ostrava (Chance ŽBL, Základní část, 1. kolo)",
+    "page": "http://embed.tvcom.cz/3b3ce2c8-f8a6-47aa-810d-18f06007abbc/",
+    "channel": "tvcom.cz"
+   }
+  },
+  {
+   "id": "TUR-1BA3530",
+   "league": "TUR",
+   "round": 1,
+   "date": "2026-09-27",
+   "tipoff_utc": "2026-09-27T11:00:00.000Z",
+   "home": {
+    "name": "BOTAŞ",
+    "score": 83
+   },
+   "away": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": 74
+   },
+   "played": true,
+   "genius_id": 2913599,
+   "genius_code": "TBF",
+   "tv": "HT SPOR",
+   "venue": "Sincan Spor Salonu",
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2913599/"
+   },
+   "competition": "TUR",
+   "lines": {
+    "kariata-diaby": {
+     "player_id": "kariata-diaby",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "away",
+     "jersey": "29",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 25.2,
+      "pts": 6,
+      "fgm": 2,
+      "fga": 4,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 4,
+      "dreb": 6,
+      "reb": 10,
+      "ast": 2,
+      "stl": 1,
+      "blk": 0,
+      "to": 2,
+      "pf": 4
+     }
+    },
+    "carla-leite": {
+     "player_id": "carla-leite",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=cMt6PRBpVY0",
+    "kind": "full",
+    "title": "Botaş - Çimsa ÇBK Mersin | Halkbank Kadınlar Basketbol Süper Ligi",
+    "channel": "HT Spor (YouTube)"
+   }
+  },
+  {
+   "id": "TUR-1BA3533",
+   "league": "TUR",
+   "round": 1,
+   "date": "2026-09-27",
+   "tipoff_utc": "2026-09-27T14:00:00.000Z",
+   "home": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": 65
+   },
+   "away": {
+    "name": "MELİKGAZİ BASKETBOL",
+    "score": 56
+   },
+   "played": true,
+   "genius_id": 2913600,
+   "genius_code": "TBF",
+   "tv": "Youtube / TBF TV",
+   "venue": "Beşiktaş Akatlar Spor Kompleksi",
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2913600/"
+   },
+   "competition": "TUR",
+   "lines": {
+    "marieme-badiane": {
+     "player_id": "marieme-badiane",
+     "team": "BEŞİKTAŞ BOA",
+     "side": "home",
+     "jersey": "25",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 20.7,
+      "pts": 15,
+      "fgm": 6,
+      "fga": 14,
+      "tpm": 1,
+      "tpa": 3,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 3,
+      "dreb": 3,
+      "reb": 6,
+      "ast": 4,
+      "stl": 1,
+      "blk": 2,
+      "to": 2,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=svPOVzGyF14",
+    "kind": "full",
+    "title": "Beşiktaş BOA vs. Melikgazi Kayseri Basketbol - Halkbank Women's Basketball Super League Week 1",
+    "channel": "TBF (YouTube)"
+   }
+  },
+  {
+   "id": "TUR-1BA3536",
+   "league": "TUR",
+   "round": 2,
+   "date": "2026-10-03",
+   "tipoff_utc": "2026-10-03T11:00:00.000Z",
+   "home": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": 90
+   },
+   "away": {
+    "name": "OGM ORMANSPOR",
+    "score": 64
+   },
+   "played": true,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "HT SPOR",
+   "venue": "Servet Tazegül Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=ClCdrRAV1uY",
+    "kind": "full",
+    "title": "Çimsa ÇBK Mersin - OGM Ormanspor | Halkbank Kadınlar Basketbol Süper Ligi",
+    "channel": "HT Spor (YouTube)"
+   }
+  },
+  {
+   "id": "TUR-1BA3538",
+   "league": "TUR",
+   "round": 2,
+   "date": "2026-10-03",
+   "tipoff_utc": "2026-10-03T13:00:00.000Z",
+   "home": {
+    "name": "NESİBE AYDIN OKULLARI",
+    "score": 69
+   },
+   "away": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": 88
+   },
+   "played": true,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "Youtube / TBF TV",
+   "venue": "TOBB ETÜ Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=3GfTLhRaMbs",
+    "kind": "full",
+    "title": "Nesibe Aydın Gençlik ve Spor - Fenerbahçe Opet | Halkbank Women's Basketball Super League Week 2",
+    "channel": "TBF (YouTube)"
+   }
+  },
+  {
+   "id": "TUR-1BA3535",
+   "league": "TUR",
+   "round": 2,
+   "date": "2026-10-04",
+   "tipoff_utc": "2026-10-04T11:00:00.000Z",
+   "home": {
+    "name": "İSTANBUL GENÇLİK SPOR",
+    "score": 83
+   },
+   "away": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": 84
+   },
+   "played": true,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "HT SPOR",
+   "venue": "Başakşehir Spor Kompleksi",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=Zu1V6PrLWBI",
+    "kind": "full",
+    "title": "İstanbul Gençlik Spor - Galatasaray Çağdaş Faktoring | Halkbank Kadınlar Basketbol Süper Ligi",
+    "channel": "HT Spor (YouTube)"
+   }
+  },
+  {
+   "id": "CZE-546847",
+   "league": "CZE",
+   "round": 2,
+   "date": "2026-10-04",
+   "tipoff_utc": "2026-10-04T14:00:00.000Z",
+   "home": {
+    "name": "ZVVZ USK Praha",
+    "score": 91
+   },
+   "away": {
+    "name": "Basket Ostrava",
+    "score": 76
+   },
+   "played": true,
+   "genius_id": 2893151,
+   "genius_code": "CBFFE",
+   "tvcom": "c121cadc-24b0-4c8e-af5f-7e9dfd1649c6",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546847",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2893151/"
+   },
+   "competition": "CZE",
+   "lines": {
+    "migna-toure": {
+     "player_id": "migna-toure",
+     "team": "ZVVZ USK Praha",
+     "side": "home",
+     "jersey": "28",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 29.1,
+      "pts": 22,
+      "fgm": 7,
+      "fga": 14,
+      "tpm": 4,
+      "tpa": 7,
+      "ftm": 4,
+      "fta": 5,
+      "oreb": 1,
+      "dreb": 4,
+      "reb": 5,
+      "ast": 2,
+      "stl": 2,
+      "blk": 1,
+      "to": 2,
+      "pf": 2
+     }
+    },
+    "aminata-gueye": {
+     "player_id": "aminata-gueye",
+     "team": "ZVVZ USK Praha",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    },
+    "pauline-astier": {
+     "player_id": "pauline-astier",
+     "team": "ZVVZ USK Praha",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/10/4/268774.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "ZVVZ USK Praha - Basket Ostrava (Chance ŽBL, Základní část, 2. kolo)",
+    "page": "http://embed.tvcom.cz/c121cadc-24b0-4c8e-af5f-7e9dfd1649c6/",
+    "channel": "tvcom.cz"
+   }
+  },
+  {
+   "id": "CZE-546855",
+   "league": "CZE",
+   "round": 2,
+   "date": "2026-10-04",
+   "tipoff_utc": "2026-10-04T15:00:00.000Z",
+   "home": {
+    "name": "SBŠ Ostrava",
+    "score": 74
+   },
+   "away": {
+    "name": "KARA Trutnov",
+    "score": 55
+   },
+   "played": true,
+   "genius_id": 2893262,
+   "genius_code": "CBFFE",
+   "tvcom": "e1e318ac-327a-4600-bab5-f5b5cc66d048",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546855",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2893262/"
+   },
+   "competition": "CZE",
+   "lines": {
+    "marina-ewodo": {
+     "player_id": "marina-ewodo",
+     "team": "SBŠ Ostrava",
+     "side": "home",
+     "jersey": "14",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 22.1,
+      "pts": 8,
+      "fgm": 3,
+      "fga": 10,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 3,
+      "dreb": 1,
+      "reb": 4,
+      "ast": 1,
+      "stl": 2,
+      "blk": 0,
+      "to": 2,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/10/4/268773.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "SBŠ Ostrava - KARA TRUTNOV (Chance ŽBL, Základní část, 2. kolo)",
+    "page": "http://embed.tvcom.cz/e1e318ac-327a-4600-bab5-f5b5cc66d048/",
+    "channel": "tvcom.cz"
+   }
+  },
+  {
+   "id": "CZE-546889",
+   "league": "CZE",
+   "round": 3,
+   "date": "2026-10-07",
+   "tipoff_utc": "2026-10-07T16:30:00.000Z",
+   "home": {
+    "name": "Sokol Hradec Králové",
+    "score": 76
+   },
+   "away": {
+    "name": "SBŠ Ostrava",
+    "score": 78
+   },
+   "played": true,
+   "genius_id": 2896525,
+   "genius_code": "CBFFE",
+   "tvcom": "b2363bb4-f451-4d3c-a016-6306273f1818",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546889",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2896525/"
+   },
+   "competition": "CZE",
+   "lines": {
+    "marina-ewodo": {
+     "player_id": "marina-ewodo",
+     "team": "SBŠ Ostrava",
+     "side": "away",
+     "jersey": "14",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 30.5,
+      "pts": 20,
+      "fgm": 7,
+      "fga": 12,
+      "tpm": 6,
+      "tpa": 6,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 4,
+      "reb": 6,
+      "ast": 1,
+      "stl": 1,
+      "blk": 3,
+      "to": 1,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/10/7/268779tu6955.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "Sokol Hradec Králové - SBŠ Ostrava (Chance ŽBL, Základní část, 3. kolo)",
+    "page": "http://embed.tvcom.cz/b2363bb4-f451-4d3c-a016-6306273f1818/",
+    "channel": "tvcom.cz"
+   }
+  },
+  {
+   "id": "CZE-546897",
+   "league": "CZE",
+   "round": 3,
+   "date": "2026-10-07",
+   "tipoff_utc": "2026-10-07T17:00:00.000Z",
+   "home": {
+    "name": "KARA Trutnov",
+    "score": 71
+   },
+   "away": {
+    "name": "ZVVZ USK Praha",
+    "score": 92
+   },
+   "played": true,
+   "genius_id": 2897282,
+   "genius_code": "CBFFE",
+   "tvcom": "827737d5-9250-416c-82f4-764a8a8cf429",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546897",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2897282/"
+   },
+   "competition": "CZE",
+   "lines": {
+    "migna-toure": {
+     "player_id": "migna-toure",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "28",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 24.5,
+      "pts": 15,
+      "fgm": 4,
+      "fga": 5,
+      "tpm": 3,
+      "tpa": 3,
+      "ftm": 4,
+      "fta": 4,
+      "oreb": 1,
+      "dreb": 2,
+      "reb": 3,
+      "ast": 0,
+      "stl": 1,
+      "blk": 0,
+      "to": 4,
+      "pf": 3
+     }
+    },
+    "aminata-gueye": {
+     "player_id": "aminata-gueye",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    },
+    "pauline-astier": {
+     "player_id": "pauline-astier",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/10/7/268778.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "KARA TRUTNOV - ZVVZ USK Praha (Chance ŽBL, Základní část, 3. kolo)",
+    "page": "http://embed.tvcom.cz/827737d5-9250-416c-82f4-764a8a8cf429/",
+    "channel": "tvcom.cz"
+   }
+  },
+  {
+   "id": "TUR-1BA3539",
+   "league": "TUR",
+   "round": 3,
+   "date": "2026-10-10",
+   "tipoff_utc": "2026-10-10T11:00:00.000Z",
+   "home": {
+    "name": "TURGUTLU BELEDİYESPOR",
+    "score": 49
+   },
+   "away": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": 83
+   },
+   "played": true,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "HT SPOR",
+   "venue": "Yıldırım Beyazıt Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=5CNxomJIAN0",
+    "kind": "full",
+    "title": "Turgutlu Belediyespor - Beşiktaş BOA | Halkbank Kadınlar Basketbol Süper Ligi",
+    "channel": "HT Spor (YouTube)"
+   }
+  },
+  {
+   "id": "TUR-1BA3540",
+   "league": "TUR",
+   "round": 3,
+   "date": "2026-10-10",
+   "tipoff_utc": "2026-10-10T11:00:00.000Z",
+   "home": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": 99
+   },
+   "away": {
+    "name": "MELİKGAZİ BASKETBOL",
+    "score": 70
+   },
+   "played": true,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "Youtube / TBF TV",
+   "venue": "Fenerbahçe Metro Enerji Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546865",
+   "league": "CZE",
+   "round": 4,
+   "date": "2026-10-10",
+   "tipoff_utc": "2026-10-10T14:00:00.000Z",
+   "home": {
+    "name": "ZVVZ USK Praha",
+    "score": 98
+   },
+   "away": {
+    "name": "Sokol Hradec Králové",
+    "score": 73
+   },
+   "played": true,
+   "genius_id": 2899994,
+   "genius_code": "CBFFE",
+   "tvcom": "f392bdc4-9c6d-482a-99d7-79d9163aac3b",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546865",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2899994/"
+   },
+   "competition": "CZE",
+   "lines": {
+    "migna-toure": {
+     "player_id": "migna-toure",
+     "team": "ZVVZ USK Praha",
+     "side": "home",
+     "jersey": "28",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 22.9,
+      "pts": 14,
+      "fgm": 5,
+      "fga": 11,
+      "tpm": 2,
+      "tpa": 2,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 3,
+      "reb": 4,
+      "ast": 2,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 0
+     }
+    },
+    "aminata-gueye": {
+     "player_id": "aminata-gueye",
+     "team": "ZVVZ USK Praha",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    },
+    "pauline-astier": {
+     "player_id": "pauline-astier",
+     "team": "ZVVZ USK Praha",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/10/10/268783.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "ZVVZ USK Praha - Sokol Hradec Králové (Chance ŽBL, Základní část, 4. kolo)",
+    "page": "http://embed.tvcom.cz/f392bdc4-9c6d-482a-99d7-79d9163aac3b/",
+    "channel": "tvcom.cz"
+   }
+  },
+  {
+   "id": "CZE-546890",
+   "league": "CZE",
+   "round": 13,
+   "date": "2026-10-10",
+   "tipoff_utc": "2026-10-10T16:00:00.000Z",
+   "home": {
+    "name": "KP Brno",
+    "score": 85
+   },
+   "away": {
+    "name": "SBŠ Ostrava",
+    "score": 67
+   },
+   "played": true,
+   "genius_id": 2900040,
+   "genius_code": "CBFFE",
+   "tvcom": "75d42e4f-a06e-448f-adb1-8b16d02ad6c9",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546890",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2900040/"
+   },
+   "competition": "CZE",
+   "lines": {
+    "marina-ewodo": {
+     "player_id": "marina-ewodo",
+     "team": "SBŠ Ostrava",
+     "side": "away",
+     "jersey": "14",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 31.7,
+      "pts": 5,
+      "fgm": 2,
+      "fga": 7,
+      "tpm": 1,
+      "tpa": 3,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 6,
+      "reb": 6,
+      "ast": 2,
+      "stl": 0,
+      "blk": 2,
+      "to": 2,
+      "pf": 1
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/10/10/268827qj.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "KP Brno - SBŠ Ostrava (Chance ŽBL, Základní část, 13. kolo)",
+    "page": "http://embed.tvcom.cz/75d42e4f-a06e-448f-adb1-8b16d02ad6c9/",
+    "channel": "tvcom.cz"
+   }
+  },
+  {
+   "id": "TUR-1BA3543",
+   "league": "TUR",
+   "round": 3,
+   "date": "2026-10-11",
+   "tipoff_utc": "2026-10-11T11:00:00.000Z",
+   "home": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": 85
+   },
+   "away": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": 62
+   },
+   "played": true,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "HT SPOR",
+   "venue": "Sinan Erdem Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=z6L_h6SOyh8",
+    "kind": "full",
+    "title": "Galatasaray Çağdaş Faktoring - Çimsa ÇBK Mersin | Halkbank Kadınlar Basketbol Süper Ligi",
+    "channel": "HT Spor (YouTube)"
+   }
+  },
+  {
+   "id": "TUR-1BA3545",
+   "league": "TUR",
+   "round": 4,
+   "date": "2026-10-17",
+   "tipoff_utc": "2026-10-17T11:00:00.000Z",
+   "home": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": 81
+   },
+   "away": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": 69
+   },
+   "played": true,
+   "genius_id": 2939367,
+   "genius_code": "TBF",
+   "tv": "HT SPOR",
+   "venue": "Beşiktaş Akatlar Spor Kompleksi",
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2939367/"
+   },
+   "competition": "TUR",
+   "lines": {
+    "marieme-badiane": {
+     "player_id": "marieme-badiane",
+     "team": "BEŞİKTAŞ BOA",
+     "side": "home",
+     "jersey": "25",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 25.9,
+      "pts": 17,
+      "fgm": 7,
+      "fga": 9,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 3,
+      "fta": 5,
+      "oreb": 0,
+      "dreb": 4,
+      "reb": 4,
+      "ast": 2,
+      "stl": 1,
+      "blk": 1,
+      "to": 4,
+      "pf": 5
+     }
+    },
+    "leila-lacan": {
+     "player_id": "leila-lacan",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "jersey": "71",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 28.6,
+      "pts": 12,
+      "fgm": 4,
+      "fga": 9,
+      "tpm": 2,
+      "tpa": 5,
+      "ftm": 2,
+      "fta": 4,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 0,
+      "ast": 4,
+      "stl": 3,
+      "blk": 0,
+      "to": 2,
+      "pf": 2
+     }
+    },
+    "nell-angloma": {
+     "player_id": "nell-angloma",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    },
+    "tima-pouye": {
+     "player_id": "tima-pouye",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=mLK7igRKavw",
+    "kind": "full",
+    "title": "Beşiktaş BOA - Fenerbahçe Tarfin | Halkbank Kadınlar Basketbol Süper Ligi",
+    "channel": "HT Spor (YouTube)"
+   }
+  },
+  {
+   "id": "TUR-1BA3546",
+   "league": "TUR",
+   "round": 4,
+   "date": "2026-10-17",
+   "tipoff_utc": "2026-10-17T13:00:00.000Z",
+   "home": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": 73
+   },
+   "away": {
+    "name": "İSTANBUL GENÇLİK SPOR",
+    "score": 56
+   },
+   "played": true,
+   "genius_id": 2939391,
+   "genius_code": "TBF",
+   "tv": "Youtube / TBF TV",
+   "venue": "Servet Tazegül Spor Salonu",
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2939391/"
+   },
+   "competition": "TUR",
+   "lines": {
+    "kariata-diaby": {
+     "player_id": "kariata-diaby",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "home",
+     "jersey": "29",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 19.7,
+      "pts": 8,
+      "fgm": 2,
+      "fga": 8,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 4,
+      "fta": 4,
+      "oreb": 4,
+      "dreb": 7,
+      "reb": 11,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 2,
+      "pf": 4
+     }
+    },
+    "carla-leite": {
+     "player_id": "carla-leite",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "home",
+     "jersey": "0",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 24.5,
+      "pts": 14,
+      "fgm": 5,
+      "fga": 10,
+      "tpm": 3,
+      "tpa": 4,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 0,
+      "reb": 1,
+      "ast": 6,
+      "stl": 0,
+      "blk": 0,
+      "to": 1,
+      "pf": 0
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546899",
+   "league": "CZE",
+   "round": 5,
+   "date": "2026-10-17",
+   "tipoff_utc": "2026-10-17T17:00:00.000Z",
+   "home": {
+    "name": "KP Brno",
+    "score": 58
+   },
+   "away": {
+    "name": "ZVVZ USK Praha",
+    "score": 109
+   },
+   "played": true,
+   "genius_id": 2910252,
+   "genius_code": "CBFFE",
+   "tvcom": "7218dacd-f0cc-4af4-b4f7-c0684722e586",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546899",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2910252/"
+   },
+   "competition": "CZE",
+   "lines": {
+    "pauline-astier": {
+     "player_id": "pauline-astier",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "18",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 19.4,
+      "pts": 20,
+      "fgm": 3,
+      "fga": 5,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 14,
+      "fta": 15,
+      "oreb": 2,
+      "dreb": 3,
+      "reb": 5,
+      "ast": 5,
+      "stl": 2,
+      "blk": 0,
+      "to": 3,
+      "pf": 3
+     }
+    },
+    "migna-toure": {
+     "player_id": "migna-toure",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "28",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 25.5,
+      "pts": 16,
+      "fgm": 6,
+      "fga": 16,
+      "tpm": 4,
+      "tpa": 8,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 2,
+      "reb": 2,
+      "ast": 5,
+      "stl": 3,
+      "blk": 0,
+      "to": 0,
+      "pf": 2
+     }
+    },
+    "aminata-gueye": {
+     "player_id": "aminata-gueye",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/10/17/268789.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "KP Brno - ZVVZ USK Praha (Chance ŽBL, Základní část, 5. kolo)",
+    "page": "http://embed.tvcom.cz/7218dacd-f0cc-4af4-b4f7-c0684722e586/",
+    "channel": "tvcom.cz"
+   }
+  },
+  {
+   "id": "TUR-1BA3547",
+   "league": "TUR",
+   "round": 4,
+   "date": "2026-10-18",
+   "tipoff_utc": "2026-10-18T11:00:00.000Z",
+   "home": {
+    "name": "EMLAK KONUT",
+    "score": 67
+   },
+   "away": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": 73
+   },
+   "played": true,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "HT SPOR",
+   "venue": "Başakşehir Spor Kompleksi",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=n2PpPOF4QeQ",
+    "kind": "full",
+    "title": "Emlak Konut - Galatasaray Çağdaş Faktoring | Halkbank Kadınlar Basketbol Süper Ligi",
+    "channel": "HT Spor (YouTube)"
+   }
+  },
+  {
+   "id": "CZE-546891",
+   "league": "CZE",
+   "round": 5,
+   "date": "2026-10-18",
+   "tipoff_utc": "2026-10-18T15:00:00.000Z",
+   "home": {
+    "name": "Slovanka",
+    "score": 60
+   },
+   "away": {
+    "name": "SBŠ Ostrava",
+    "score": 87
+   },
+   "played": true,
+   "genius_id": 2910409,
+   "genius_code": "CBFFE",
+   "tvcom": "9f7ecb39-87dc-4012-96c7-398b5c890db9",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546891",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2910409/"
+   },
+   "competition": "CZE",
+   "lines": {
+    "marina-ewodo": {
+     "player_id": "marina-ewodo",
+     "team": "SBŠ Ostrava",
+     "side": "away",
+     "jersey": "14",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 21.5,
+      "pts": 12,
+      "fgm": 5,
+      "fga": 10,
+      "tpm": 2,
+      "tpa": 3,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 3,
+      "dreb": 4,
+      "reb": 7,
+      "ast": 3,
+      "stl": 3,
+      "blk": 1,
+      "to": 1,
+      "pf": 1
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/10/18/268790.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "Slovanka - SBŠ Ostrava (Chance ŽBL, Základní část, 5. kolo)",
+    "page": "http://embed.tvcom.cz/9f7ecb39-87dc-4012-96c7-398b5c890db9/",
+    "channel": "tvcom.cz"
+   }
+  },
+  {
+   "id": "TUR-1BA3549",
+   "league": "TUR",
+   "round": 5,
+   "date": "2026-10-24",
+   "tipoff_utc": "2026-10-24T11:00:00.000Z",
+   "home": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": 84
+   },
+   "away": {
+    "name": "TURGUTLU BELEDİYESPOR",
+    "score": 57
+   },
+   "played": true,
+   "genius_id": 2943890,
+   "genius_code": "TBF",
+   "tv": "HT SPOR",
+   "venue": "Fenerbahçe Metro Enerji Spor Salonu",
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2943890/"
+   },
+   "competition": "TUR",
+   "lines": {
+    "tima-pouye": {
+     "player_id": "tima-pouye",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "jersey": "32",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 19.3,
+      "pts": 14,
+      "fgm": 4,
+      "fga": 11,
+      "tpm": 2,
+      "tpa": 6,
+      "ftm": 4,
+      "fta": 4,
+      "oreb": 1,
+      "dreb": 3,
+      "reb": 4,
+      "ast": 2,
+      "stl": 1,
+      "blk": 0,
+      "to": 0,
+      "pf": 1
+     }
+    },
+    "leila-lacan": {
+     "player_id": "leila-lacan",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    },
+    "nell-angloma": {
+     "player_id": "nell-angloma",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=ehgboPLL-og",
+    "kind": "full",
+    "title": "Fenerbahçe Tarfin - Turgutlu Belediyespor | Halkbank Kadınlar Basketbol Süper Ligi",
+    "channel": "HT Spor (YouTube)"
+   }
+  },
+  {
+   "id": "TUR-1BA3550",
+   "league": "TUR",
+   "round": 5,
+   "date": "2026-10-24",
+   "tipoff_utc": "2026-10-24T11:00:00.000Z",
+   "home": {
+    "name": "BOTAŞ",
+    "score": 70
+   },
+   "away": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": 66
+   },
+   "played": true,
+   "genius_id": 2943891,
+   "genius_code": "TBF",
+   "tv": "Youtube / TBF TV",
+   "venue": "Sincan Spor Salonu",
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2943891/"
+   },
+   "competition": "TUR",
+   "lines": {
+    "marieme-badiane": {
+     "player_id": "marieme-badiane",
+     "team": "BEŞİKTAŞ BOA",
+     "side": "away",
+     "jersey": "25",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 25.1,
+      "pts": 12,
+      "fgm": 5,
+      "fga": 12,
+      "tpm": 2,
+      "tpa": 6,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 3,
+      "dreb": 5,
+      "reb": 8,
+      "ast": 1,
+      "stl": 1,
+      "blk": 0,
+      "to": 2,
+      "pf": 4
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=RMDLpOivoy8",
+    "kind": "full",
+    "title": "Botaş – Beşiktaş BOA Halkbank Kadınlar Basketbol Süper Ligi 5.Hafta",
+    "channel": "TBF (YouTube)"
+   }
+  },
+  {
+   "id": "TUR-1BA3552",
+   "league": "TUR",
+   "round": 5,
+   "date": "2026-10-25",
+   "tipoff_utc": "2026-10-25T11:00:00.000Z",
+   "home": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": 77
+   },
+   "away": {
+    "name": "NESİBE AYDIN OKULLARI",
+    "score": 71
+   },
+   "played": true,
+   "genius_id": 2943914,
+   "genius_code": "TBF",
+   "tv": "Youtube / TBF TV",
+   "venue": "Sinan Erdem Spor Salonu",
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2943914/"
+   },
+   "competition": "TUR",
+   "lines": {
+    "marine-fauthoux": {
+     "player_id": "marine-fauthoux",
+     "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=xrc5bAUh2cA",
+    "kind": "full",
+    "title": "Galatasaray Çağdaş Faktoring – Nesibe Aydın Okulları Halkbank Kadınlar Basketbol Süper Ligi 5.Hafta",
+    "channel": "TBF (YouTube)"
+   }
+  },
+  {
+   "id": "CZE-546883",
+   "league": "CZE",
+   "round": 15,
+   "date": "2026-10-25",
+   "tipoff_utc": "2026-10-25T16:00:00.000Z",
+   "home": {
+    "name": "Slovanka",
+    "score": 50
+   },
+   "away": {
+    "name": "ZVVZ USK Praha",
+    "score": 113
+   },
+   "played": true,
+   "genius_id": 2938819,
+   "genius_code": "CBFFE",
+   "tvcom": "c494dc7f-d416-4168-bbd2-ca1e6d057aad",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546883",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2938819/"
+   },
+   "competition": "CZE",
+   "lines": {
+    "pauline-astier": {
+     "player_id": "pauline-astier",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "18",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 13.1,
+      "pts": 6,
+      "fgm": 1,
+      "fga": 3,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 4,
+      "fta": 5,
+      "oreb": 1,
+      "dreb": 3,
+      "reb": 4,
+      "ast": 5,
+      "stl": 4,
+      "blk": 0,
+      "to": 1,
+      "pf": 3
+     }
+    },
+    "migna-toure": {
+     "player_id": "migna-toure",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "28",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 18.3,
+      "pts": 17,
+      "fgm": 6,
+      "fga": 8,
+      "tpm": 5,
+      "tpa": 6,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 2,
+      "reb": 2,
+      "ast": 2,
+      "stl": 1,
+      "blk": 0,
+      "to": 2,
+      "pf": 3
+     }
+    },
+    "aminata-gueye": {
+     "player_id": "aminata-gueye",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/10/25/268837.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "Slovanka - ZVVZ USK Praha (Chance ŽBL, Základní část, 15. kolo)",
+    "page": "http://embed.tvcom.cz/c494dc7f-d416-4168-bbd2-ca1e6d057aad/",
+    "channel": "tvcom.cz"
+   }
+  },
+  {
+   "id": "TUR-1BA3555",
+   "league": "TUR",
+   "round": 6,
+   "date": "2026-10-31",
+   "tipoff_utc": "2026-10-31T10:00:00.000Z",
+   "home": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": 80
+   },
+   "away": {
+    "name": "OGM ORMANSPOR",
+    "score": 49
+   },
+   "played": true,
+   "genius_id": 2943926,
+   "genius_code": "TBF",
+   "tv": "Youtube / TBF TV",
+   "venue": "Beşiktaş Akatlar Spor Kompleksi",
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2943926/"
+   },
+   "competition": "TUR",
+   "lines": {
+    "marieme-badiane": {
+     "player_id": "marieme-badiane",
+     "team": "BEŞİKTAŞ BOA",
+     "side": "home",
+     "jersey": "25",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 15.6,
+      "pts": 6,
+      "fgm": 2,
+      "fga": 7,
+      "tpm": 0,
+      "tpa": 3,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 3,
+      "reb": 4,
+      "ast": 0,
+      "stl": 2,
+      "blk": 0,
+      "to": 1,
+      "pf": 1
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=L7QVxtZfwow",
+    "kind": "full",
+    "title": "Beşiktaş BOA – OGM Ormanspor Halkbank Women's Basketball Super League Week 6",
+    "channel": "TBF (YouTube)"
+   }
+  },
+  {
+   "id": "TUR-1BA3557",
+   "league": "TUR",
+   "round": 6,
+   "date": "2026-10-31",
+   "tipoff_utc": "2026-10-31T11:00:00.000Z",
+   "home": {
+    "name": "EMLAK KONUT",
+    "score": 60
+   },
+   "away": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": 67
+   },
+   "played": true,
+   "genius_id": 2943927,
+   "genius_code": "TBF",
+   "tv": "Youtube / TBF TV",
+   "venue": "Başakşehir Spor Kompleksi",
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2943927/"
+   },
+   "competition": "TUR",
+   "lines": {
+    "kariata-diaby": {
+     "player_id": "kariata-diaby",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "away",
+     "jersey": "29",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 15.1,
+      "pts": 7,
+      "fgm": 3,
+      "fga": 6,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 2,
+      "dreb": 1,
+      "reb": 3,
+      "ast": 0,
+      "stl": 2,
+      "blk": 0,
+      "to": 2,
+      "pf": 3
+     }
+    },
+    "carla-leite": {
+     "player_id": "carla-leite",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "away",
+     "jersey": "0",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 35.3,
+      "pts": 21,
+      "fgm": 8,
+      "fga": 15,
+      "tpm": 1,
+      "tpa": 4,
+      "ftm": 4,
+      "fta": 6,
+      "oreb": 2,
+      "dreb": 3,
+      "reb": 5,
+      "ast": 8,
+      "stl": 0,
+      "blk": 0,
+      "to": 2,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=Ithk2RIytwI",
+    "kind": "full",
+    "title": "Emlak Konut vs. Çimsa ÇBK Mersin – Halkbank Women's Basketball Super League Week 6",
+    "channel": "TBF (YouTube)"
+   }
+  },
+  {
+   "id": "CZE-546901",
+   "league": "CZE",
+   "round": 7,
+   "date": "2026-10-31",
+   "tipoff_utc": "2026-10-31T16:00:00.000Z",
+   "home": {
+    "name": "SBŠ Ostrava",
+    "score": 74
+   },
+   "away": {
+    "name": "ZVVZ USK Praha",
+    "score": 89
+   },
+   "played": true,
+   "genius_id": 2931574,
+   "genius_code": "CBFFE",
+   "tvcom": "85bd8193-515d-41f8-8729-4b6377339538",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546901",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2931574/"
+   },
+   "competition": "CZE",
+   "lines": {
+    "marina-ewodo": {
+     "player_id": "marina-ewodo",
+     "team": "SBŠ Ostrava",
+     "side": "home",
+     "jersey": "14",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 28,
+      "pts": 11,
+      "fgm": 4,
+      "fga": 8,
+      "tpm": 0,
+      "tpa": 3,
+      "ftm": 3,
+      "fta": 3,
+      "oreb": 3,
+      "dreb": 6,
+      "reb": 9,
+      "ast": 1,
+      "stl": 1,
+      "blk": 1,
+      "to": 3,
+      "pf": 3
+     }
+    },
+    "pauline-astier": {
+     "player_id": "pauline-astier",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "18",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 21.6,
+      "pts": 6,
+      "fgm": 1,
+      "fga": 2,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 4,
+      "fta": 4,
+      "oreb": 0,
+      "dreb": 4,
+      "reb": 4,
+      "ast": 4,
+      "stl": 3,
+      "blk": 2,
+      "to": 3,
+      "pf": 0
+     }
+    },
+    "migna-toure": {
+     "player_id": "migna-toure",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "28",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 22.6,
+      "pts": 8,
+      "fgm": 3,
+      "fga": 10,
+      "tpm": 1,
+      "tpa": 5,
+      "ftm": 1,
+      "fta": 1,
+      "oreb": 2,
+      "dreb": 1,
+      "reb": 3,
+      "ast": 3,
+      "stl": 4,
+      "blk": 0,
+      "to": 3,
+      "pf": 1
+     }
+    },
+    "aminata-gueye": {
+     "player_id": "aminata-gueye",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/10/31/268800.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "SBŠ Ostrava - ZVVZ USK Praha (Chance ŽBL, Základní část, 7. kolo)",
+    "page": "http://embed.tvcom.cz/85bd8193-515d-41f8-8729-4b6377339538/",
+    "channel": "tvcom.cz"
+   }
+  },
+  {
+   "id": "TUR-1BA3554",
+   "league": "TUR",
+   "round": 6,
+   "date": "2026-11-01",
+   "tipoff_utc": "2026-11-01T13:00:00.000Z",
+   "home": {
+    "name": "MELİKGAZİ BASKETBOL",
+    "score": 65
+   },
+   "away": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": 85
+   },
+   "played": true,
+   "genius_id": 2943950,
+   "genius_code": "TBF",
+   "tv": "Youtube / TBF TV",
+   "venue": "Kadir Has Kongre Merkezi Spor Salonu",
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2943950/"
+   },
+   "competition": "TUR",
+   "lines": {
+    "marine-fauthoux": {
+     "player_id": "marine-fauthoux",
+     "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
+     "side": "away",
+     "jersey": "4",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 17.8,
+      "pts": 16,
+      "fgm": 4,
+      "fga": 10,
+      "tpm": 2,
+      "tpa": 5,
+      "ftm": 6,
+      "fta": 8,
+      "oreb": 1,
+      "dreb": 2,
+      "reb": 3,
+      "ast": 2,
+      "stl": 0,
+      "blk": 0,
+      "to": 1,
+      "pf": 0
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3559",
+   "league": "TUR",
+   "round": 7,
+   "date": "2026-11-07",
+   "tipoff_utc": "2026-11-07T11:00:00.000Z",
+   "home": {
+    "name": "BOTAŞ",
+    "score": 60
+   },
+   "away": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": 88
+   },
+   "played": true,
+   "genius_id": 2948654,
+   "genius_code": "TBF",
+   "tv": "Youtube / TBF TV",
+   "venue": "Sincan Spor Salonu",
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2948654/"
+   },
+   "competition": "TUR",
+   "lines": {
+    "leila-lacan": {
+     "player_id": "leila-lacan",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "jersey": "71",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 30.2,
+      "pts": 11,
+      "fgm": 5,
+      "fga": 8,
+      "tpm": 1,
+      "tpa": 3,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 3,
+      "reb": 4,
+      "ast": 4,
+      "stl": 2,
+      "blk": 1,
+      "to": 0,
+      "pf": 2
+     }
+    },
+    "nell-angloma": {
+     "player_id": "nell-angloma",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    },
+    "tima-pouye": {
+     "player_id": "tima-pouye",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=eNNyfVRVuCg",
+    "kind": "full",
+    "title": "Botaş vs. Fenerbahçe Tarfin - Halkbank Women's Basketball Super League Week 7",
+    "channel": "TBF (YouTube)"
+   }
+  },
+  {
+   "id": "TUR-1BA3561",
+   "league": "TUR",
+   "round": 7,
+   "date": "2026-11-07",
+   "tipoff_utc": "2026-11-07T11:00:00.000Z",
+   "home": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": 83
+   },
+   "away": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": 61
+   },
+   "played": true,
+   "genius_id": 2948655,
+   "genius_code": "TBF",
+   "tv": "HT SPOR",
+   "venue": "Sinan Erdem Spor Salonu",
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2948655/"
+   },
+   "competition": "TUR",
+   "lines": {
+    "marine-fauthoux": {
+     "player_id": "marine-fauthoux",
+     "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
+     "side": "home",
+     "jersey": "4",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 23.9,
+      "pts": 7,
+      "fgm": 2,
+      "fga": 8,
+      "tpm": 1,
+      "tpa": 5,
+      "ftm": 2,
+      "fta": 3,
+      "oreb": 1,
+      "dreb": 3,
+      "reb": 4,
+      "ast": 5,
+      "stl": 1,
+      "blk": 0,
+      "to": 2,
+      "pf": 3
+     }
+    },
+    "marieme-badiane": {
+     "player_id": "marieme-badiane",
+     "team": "BEŞİKTAŞ BOA",
+     "side": "away",
+     "jersey": "25",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 33,
+      "pts": 8,
+      "fgm": 4,
+      "fga": 10,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 5,
+      "reb": 6,
+      "ast": 1,
+      "stl": 2,
+      "blk": 1,
+      "to": 1,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=U5fEyAj4OzM",
+    "kind": "full",
+    "title": "Galatasaray Çağdaş Faktoring - Beşiktaş BOA | Halkbank Kadınlar Basketbol Süper Ligi",
+    "channel": "HT Spor (YouTube)"
+   }
+  },
+  {
+   "id": "TUR-1BA3563",
+   "league": "TUR",
+   "round": 7,
+   "date": "2026-11-07",
+   "tipoff_utc": "2026-11-07T13:00:00.000Z",
+   "home": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": 71
+   },
+   "away": {
+    "name": "NESİBE AYDIN OKULLARI",
+    "score": 73
+   },
+   "played": true,
+   "genius_id": 2948657,
+   "genius_code": "TBF",
+   "tv": "Youtube / TBF TV",
+   "venue": "Servet Tazegül Spor Salonu",
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2948657/"
+   },
+   "competition": "TUR",
+   "lines": {
+    "kariata-diaby": {
+     "player_id": "kariata-diaby",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "home",
+     "jersey": "29",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 24.1,
+      "pts": 16,
+      "fgm": 6,
+      "fga": 8,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 4,
+      "fta": 7,
+      "oreb": 4,
+      "dreb": 8,
+      "reb": 12,
+      "ast": 0,
+      "stl": 2,
+      "blk": 0,
+      "to": 7,
+      "pf": 2
+     }
+    },
+    "carla-leite": {
+     "player_id": "carla-leite",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "home",
+     "jersey": "0",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 35.2,
+      "pts": 16,
+      "fgm": 3,
+      "fga": 12,
+      "tpm": 2,
+      "tpa": 7,
+      "ftm": 8,
+      "fta": 10,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 2,
+      "stl": 0,
+      "blk": 0,
+      "to": 2,
+      "pf": 4
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=Tyov3U_TO-A",
+    "kind": "full",
+    "title": "Çimsa ÇBK Mersin - Nesibe Aydın Okulları Halkbank Kadınlar Basketbol Süper Ligi 7.Hafta",
+    "channel": "TBF (YouTube)"
+   }
+  },
+  {
+   "id": "CZE-546902",
+   "league": "CZE",
+   "round": 8,
+   "date": "2026-11-20",
+   "tipoff_utc": "2026-11-20T17:00:00.000Z",
+   "home": {
+    "name": "Levhartice Chomutov",
+    "score": 66
+   },
+   "away": {
+    "name": "ZVVZ USK Praha",
+    "score": 78
+   },
+   "played": true,
+   "genius_id": 2947230,
+   "genius_code": "CBFFE",
+   "tvcom": "9a6efe6f-ca2f-47f6-a2a8-c03d4861cb32",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546902",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2947230/"
+   },
+   "competition": "CZE",
+   "lines": {
+    "pauline-astier": {
+     "player_id": "pauline-astier",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "18",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 22.5,
+      "pts": 6,
+      "fgm": 1,
+      "fga": 2,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 4,
+      "fta": 6,
+      "oreb": 1,
+      "dreb": 5,
+      "reb": 6,
+      "ast": 6,
+      "stl": 0,
+      "blk": 0,
+      "to": 3,
+      "pf": 2
+     }
+    },
+    "migna-toure": {
+     "player_id": "migna-toure",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "28",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 13.3,
+      "pts": 5,
+      "fgm": 1,
+      "fga": 6,
+      "tpm": 1,
+      "tpa": 5,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 2,
+      "reb": 3,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 0
+     }
+    },
+    "aminata-gueye": {
+     "player_id": "aminata-gueye",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "13",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 18.6,
+      "pts": 10,
+      "fgm": 5,
+      "fga": 11,
+      "tpm": 0,
+      "tpa": 3,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 5,
+      "dreb": 3,
+      "reb": 8,
+      "ast": 1,
+      "stl": 2,
+      "blk": 0,
+      "to": 5,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/11/20/268801.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "BK Levhartice Chomutov - ZVVZ USK Praha (Chance ŽBL, Základní část, 8. kolo)",
+    "page": "http://embed.tvcom.cz/9a6efe6f-ca2f-47f6-a2a8-c03d4861cb32/",
+    "channel": "tvcom.cz"
+   }
+  },
+  {
+   "id": "TUR-1BA3565",
+   "league": "TUR",
+   "round": 8,
+   "date": "2026-11-21",
+   "tipoff_utc": "2026-11-21T11:00:00.000Z",
+   "home": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": 77
+   },
+   "away": {
+    "name": "İSTANBUL GENÇLİK SPOR",
+    "score": 49
+   },
+   "played": true,
+   "genius_id": 2948659,
+   "genius_code": "TBF",
+   "tv": "HT SPOR",
+   "venue": "Beşiktaş Akatlar Spor Kompleksi",
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2948659/"
+   },
+   "competition": "TUR",
+   "lines": {
+    "marieme-badiane": {
+     "player_id": "marieme-badiane",
+     "team": "BEŞİKTAŞ BOA",
+     "side": "home",
+     "jersey": "25",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 13.7,
+      "pts": 2,
+      "fgm": 0,
+      "fga": 4,
+      "tpm": 0,
+      "tpa": 2,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 3,
+      "reb": 3,
+      "ast": 1,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=pa-8BocC47U",
+    "kind": "full",
+    "title": "Beşiktaş BOA - İstanbul Gençlik Spor | Halkbank Kadınlar Basketbol Süper Ligi",
+    "channel": "HT Spor (YouTube)"
+   }
+  },
+  {
+   "id": "TUR-1BA3566",
+   "league": "TUR",
+   "round": 8,
+   "date": "2026-11-21",
+   "tipoff_utc": "2026-11-21T15:00:00.000Z",
+   "home": {
+    "name": "TURGUTLU BELEDİYESPOR",
+    "score": 41
+   },
+   "away": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": 102
+   },
+   "played": true,
+   "genius_id": 2948662,
+   "genius_code": "TBF",
+   "tv": "Youtube / TBF TV",
+   "venue": "Yıldırım Beyazıt Spor Salonu",
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2948662/"
+   },
+   "competition": "TUR",
+   "lines": {
+    "marine-fauthoux": {
+     "player_id": "marine-fauthoux",
+     "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546885",
+   "league": "CZE",
+   "round": 8,
+   "date": "2026-11-21",
+   "tipoff_utc": "2026-11-21T16:00:00.000Z",
+   "home": {
+    "name": "Žabiny Brno",
+    "score": 88
+   },
+   "away": {
+    "name": "SBŠ Ostrava",
+    "score": 44
+   },
+   "played": true,
+   "genius_id": 2947656,
+   "genius_code": "CBFFE",
+   "tvcom": "0b873b2b-ff34-43df-8b18-1d7db75e7fec",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546885",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2947656/"
+   },
+   "competition": "CZE",
+   "lines": {
+    "marina-ewodo": {
+     "player_id": "marina-ewodo",
+     "team": "SBŠ Ostrava",
+     "side": "away",
+     "jersey": "14",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 26.4,
+      "pts": 7,
+      "fgm": 3,
+      "fga": 6,
+      "tpm": 1,
+      "tpa": 2,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 5,
+      "reb": 7,
+      "ast": 1,
+      "stl": 1,
+      "blk": 0,
+      "to": 2,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/11/21/268802.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "Žabiny Brno - SBŠ Ostrava (Chance ŽBL, Základní část, 8. kolo)",
+    "page": "http://embed.tvcom.cz/0b873b2b-ff34-43df-8b18-1d7db75e7fec/",
+    "channel": "tvcom.cz"
+   }
+  },
+  {
+   "id": "TUR-1BA3567",
+   "league": "TUR",
+   "round": 8,
+   "date": "2026-11-22",
+   "tipoff_utc": "2026-11-22T10:00:00.000Z",
+   "home": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": null
+   },
+   "away": {
+    "name": "OGM ORMANSPOR",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "Youtube / TBF TV",
+   "venue": "Fenerbahçe Metro Enerji Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3564",
+   "league": "TUR",
+   "round": 8,
+   "date": "2026-11-22",
+   "tipoff_utc": "2026-11-22T11:00:00.000Z",
+   "home": {
+    "name": "MELİKGAZİ BASKETBOL",
+    "score": null
+   },
+   "away": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "HT SPOR",
+   "venue": "Kadir Has Kongre Merkezi Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3570",
+   "league": "TUR",
+   "round": 9,
+   "date": "2026-11-28",
+   "tipoff_utc": "2026-11-28T16:00:00.000Z",
+   "home": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": null
+   },
+   "away": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "HT SPOR",
+   "venue": "Sinan Erdem Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546894",
+   "league": "CZE",
+   "round": 18,
+   "date": "2026-11-29",
+   "tipoff_utc": "2026-11-29T09:30:00.000Z",
+   "home": {
+    "name": "Žabiny Brno",
+    "score": null
+   },
+   "away": {
+    "name": "ZVVZ USK Praha",
+    "score": null
+   },
+   "played": false,
+   "genius_id": 2950725,
+   "genius_code": "CBFFE",
+   "tvcom": "415527df-2639-47be-a56f-43ef42f364d0",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546894",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2950725/"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3572",
+   "league": "TUR",
+   "round": 9,
+   "date": "2026-11-29",
+   "tipoff_utc": "2026-11-29T12:30:00.000Z",
+   "home": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": null
+   },
+   "away": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "HT SPOR",
+   "venue": "Servet Tazegül Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546837",
+   "league": "CZE",
+   "round": 9,
+   "date": "2026-11-29",
+   "tipoff_utc": "2026-11-29T16:00:00.000Z",
+   "home": {
+    "name": "SBŠ Ostrava",
+    "score": null
+   },
+   "away": {
+    "name": "DSK Basketball Brandýs",
+    "score": null
+   },
+   "played": false,
+   "genius_id": 2950808,
+   "genius_code": "CBFFE",
+   "tvcom": "1521b89f-64e8-4318-9cdc-b046148eaf5a",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546837",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2950808/"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3577",
+   "league": "TUR",
+   "round": 10,
+   "date": "2026-12-05",
+   "tipoff_utc": "2026-12-05T11:00:00.000Z",
+   "home": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": null
+   },
+   "away": {
+    "name": "İSTANBUL GENÇLİK SPOR",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "Youtube / TBF TV",
+   "venue": "Fenerbahçe Metro Enerji Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3578",
+   "league": "TUR",
+   "round": 10,
+   "date": "2026-12-05",
+   "tipoff_utc": "2026-12-05T11:00:00.000Z",
+   "home": {
+    "name": "BOTAŞ",
+    "score": null
+   },
+   "away": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "HT SPOR",
+   "venue": "Sincan Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3576",
+   "league": "TUR",
+   "round": 10,
+   "date": "2026-12-05",
+   "tipoff_utc": "2026-12-05T15:00:00.000Z",
+   "home": {
+    "name": "TURGUTLU BELEDİYESPOR",
+    "score": null
+   },
+   "away": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "Youtube / TBF TV",
+   "venue": "Yıldırım Beyazıt Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546838",
+   "league": "CZE",
+   "round": 10,
+   "date": "2026-12-05",
+   "tipoff_utc": "2026-12-05T18:00:00.000Z",
+   "home": {
+    "name": "ZVVZ USK Praha",
+    "score": null
+   },
+   "away": {
+    "name": "DSK Basketball Brandýs",
+    "score": null
+   },
+   "played": false,
+   "genius_id": 2953279,
+   "genius_code": "CBFFE",
+   "tvcom": "4acc8e21-1de8-48dd-a5d8-a559be88681f",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546838",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2953279/"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546846",
+   "league": "CZE",
+   "round": 10,
+   "date": "2026-12-06",
+   "tipoff_utc": "2026-12-06T09:30:00.000Z",
+   "home": {
+    "name": "SBŠ Ostrava",
+    "score": null
+   },
+   "away": {
+    "name": "Basket Ostrava",
+    "score": null
+   },
+   "played": false,
+   "genius_id": 2953343,
+   "genius_code": "CBFFE",
+   "tvcom": "c0e50d0e-fba6-46ae-b53b-bd3105a8c8d4",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546846",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2953343/"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3575",
+   "league": "TUR",
+   "round": 10,
+   "date": "2026-12-06",
+   "tipoff_utc": "2026-12-06T14:00:00.000Z",
+   "home": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": null
+   },
+   "away": {
+    "name": "EMLAK KONUT",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "Youtube / TBF TV",
+   "venue": "Beşiktaş Akatlar Spor Kompleksi",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546896",
+   "league": "CZE",
+   "round": 11,
+   "date": "2026-12-09",
+   "tipoff_utc": "2026-12-09T14:00:00.000Z",
+   "home": {
+    "name": "Basket Ostrava",
+    "score": null
+   },
+   "away": {
+    "name": "ZVVZ USK Praha",
+    "score": null
+   },
+   "played": false,
+   "genius_id": 2954664,
+   "genius_code": "CBFFE",
+   "tvcom": "cd08cf0b-46c3-47b3-a8a2-53c0dbf50a64",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546896",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2954664/"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546888",
+   "league": "CZE",
+   "round": 11,
+   "date": "2026-12-09",
+   "tipoff_utc": "2026-12-09T18:00:00.000Z",
+   "home": {
+    "name": "KARA Trutnov",
+    "score": null
+   },
+   "away": {
+    "name": "SBŠ Ostrava",
+    "score": null
+   },
+   "played": false,
+   "genius_id": 2955130,
+   "genius_code": "CBFFE",
+   "tvcom": "e511f32f-439b-4c0e-ad83-b03d02c1c634",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546888",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2955130/"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3581",
+   "league": "TUR",
+   "round": 11,
+   "date": "2026-12-12",
+   "tipoff_utc": "2026-12-12T11:00:00.000Z",
+   "home": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": null
+   },
+   "away": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "HT SPOR",
+   "venue": "Servet Tazegül Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546856",
+   "league": "CZE",
+   "round": 12,
+   "date": "2026-12-12",
+   "tipoff_utc": "2026-12-12T15:00:00.000Z",
+   "home": {
+    "name": "ZVVZ USK Praha",
+    "score": null
+   },
+   "away": {
+    "name": "KARA Trutnov",
+    "score": null
+   },
+   "played": false,
+   "genius_id": 2955884,
+   "genius_code": "CBFFE",
+   "tvcom": "0e805fab-10fe-4aa4-bf0d-5002faae56fb",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546856",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2955884/"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3583",
+   "league": "TUR",
+   "round": 11,
+   "date": "2026-12-13",
+   "tipoff_utc": "2026-12-13T11:00:00.000Z",
+   "home": {
+    "name": "NESİBE AYDIN OKULLARI",
+    "score": null
+   },
+   "away": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "HT SPOR",
+   "venue": "TOBB ETÜ Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3579",
+   "league": "TUR",
+   "round": 11,
+   "date": "2026-12-13",
+   "tipoff_utc": "2026-12-13T12:00:00.000Z",
+   "home": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": null
+   },
+   "away": {
+    "name": "OGM ORMANSPOR",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "Youtube / TBF TV",
+   "venue": "Sinan Erdem Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546864",
+   "league": "CZE",
+   "round": 12,
+   "date": "2026-12-13",
+   "tipoff_utc": "2026-12-13T17:00:00.000Z",
+   "home": {
+    "name": "SBŠ Ostrava",
+    "score": null
+   },
+   "away": {
+    "name": "Sokol Hradec Králové",
+    "score": null
+   },
+   "played": false,
+   "genius_id": 2956219,
+   "genius_code": "CBFFE",
+   "tvcom": "4a399f25-e578-435b-86b4-879394ae36a9",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546864",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2956219/"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546898",
+   "league": "CZE",
+   "round": 13,
+   "date": "2026-12-18",
+   "tipoff_utc": "2026-12-17T23:00:00.000Z",
+   "home": {
+    "name": "Sokol Hradec Králové",
+    "score": null
+   },
+   "away": {
+    "name": "ZVVZ USK Praha",
+    "score": null
+   },
+   "played": false,
+   "genius_id": 2958892,
+   "genius_code": "CBFFE",
+   "tvcom": "81f558d5-02ce-49d0-b27e-ccbd1d047a00",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546898",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2958892/"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3586",
+   "league": "TUR",
+   "round": 12,
+   "date": "2026-12-19",
+   "tipoff_utc": "2026-12-19T11:00:00.000Z",
+   "home": {
+    "name": "EMLAK KONUT",
+    "score": null
+   },
+   "away": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Başakşehir Spor Kompleksi",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3587",
+   "league": "TUR",
+   "round": 12,
+   "date": "2026-12-19",
+   "tipoff_utc": "2026-12-19T13:00:00.000Z",
+   "home": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": null
+   },
+   "away": {
+    "name": "BOTAŞ",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Servet Tazegül Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546873",
+   "league": "CZE",
+   "round": 4,
+   "date": "2026-12-19",
+   "tipoff_utc": "2026-12-19T16:00:00.000Z",
+   "home": {
+    "name": "SBŠ Ostrava",
+    "score": null
+   },
+   "away": {
+    "name": "KP Brno",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "CBFFE",
+   "tvcom": "9fbf67f2-4369-438b-baa3-79f717ff1ff0",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546873"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3584",
+   "league": "TUR",
+   "round": 12,
+   "date": "2026-12-20",
+   "tipoff_utc": "2026-12-20T13:00:00.000Z",
+   "home": {
+    "name": "MELİKGAZİ BASKETBOL",
+    "score": null
+   },
+   "away": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Kadir Has Kongre Merkezi Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3591",
+   "league": "TUR",
+   "round": 13,
+   "date": "2026-12-30",
+   "tipoff_utc": "2026-12-30T13:00:00.000Z",
+   "home": {
+    "name": "OGM ORMANSPOR",
+    "score": null
+   },
+   "away": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "M. Sait Zarifoğlu Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3593",
+   "league": "TUR",
+   "round": 13,
+   "date": "2026-12-30",
+   "tipoff_utc": "2026-12-30T16:30:00.000Z",
+   "home": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": null
+   },
+   "away": {
+    "name": "NESİBE AYDIN OKULLARI",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Fenerbahçe Metro Enerji Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3590",
+   "league": "TUR",
+   "round": 13,
+   "date": "2026-12-30",
+   "tipoff_utc": "2026-12-30T17:00:00.000Z",
+   "home": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": null
+   },
+   "away": {
+    "name": "İSTANBUL GENÇLİK SPOR",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Sinan Erdem Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3598",
+   "league": "TUR",
+   "round": 14,
+   "date": "2027-01-02",
+   "tipoff_utc": "2027-01-02T13:00:00.000Z",
+   "home": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": null
+   },
+   "away": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Servet Tazegül Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546892",
+   "league": "CZE",
+   "round": 16,
+   "date": "2027-01-02",
+   "tipoff_utc": "2027-01-02T18:00:00.000Z",
+   "home": {
+    "name": "ZVVZ USK Praha",
+    "score": null
+   },
+   "away": {
+    "name": "SBŠ Ostrava",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "CBFFE",
+   "tvcom": "993252b1-47c9-4782-8397-856d22ca26f2",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546892"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3595",
+   "league": "TUR",
+   "round": 14,
+   "date": "2027-01-03",
+   "tipoff_utc": "2027-01-03T13:00:00.000Z",
+   "home": {
+    "name": "MELİKGAZİ BASKETBOL",
+    "score": null
+   },
+   "away": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Kadir Has Kongre Merkezi Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3594",
+   "league": "TUR",
+   "round": 14,
+   "date": "2027-01-03",
+   "tipoff_utc": "2027-01-03T14:00:00.000Z",
+   "home": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": null
+   },
+   "away": {
+    "name": "TURGUTLU BELEDİYESPOR",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Beşiktaş Akatlar Spor Kompleksi",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546893",
+   "league": "CZE",
+   "round": 6,
+   "date": "2027-01-05",
+   "tipoff_utc": "2027-01-05T17:00:00.000Z",
+   "home": {
+    "name": "Levhartice Chomutov",
+    "score": null
+   },
+   "away": {
+    "name": "SBŠ Ostrava",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "CBFFE",
+   "tvcom": "9ddc93d7-e3f1-400e-a3a3-4a9d98429ca5",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546893"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3600",
+   "league": "TUR",
+   "round": 15,
+   "date": "2027-01-09",
+   "tipoff_utc": "2027-01-09T11:00:00.000Z",
+   "home": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": null
+   },
+   "away": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Fenerbahçe Metro Enerji Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3602",
+   "league": "TUR",
+   "round": 15,
+   "date": "2027-01-09",
+   "tipoff_utc": "2027-01-09T12:00:00.000Z",
+   "home": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": null
+   },
+   "away": {
+    "name": "EMLAK KONUT",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Sinan Erdem Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546874",
+   "league": "CZE",
+   "round": 14,
+   "date": "2027-01-09",
+   "tipoff_utc": "2027-01-09T15:00:00.000Z",
+   "home": {
+    "name": "ZVVZ USK Praha",
+    "score": null
+   },
+   "away": {
+    "name": "KP Brno",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "CBFFE",
+   "tvcom": "65848e00-cc1f-47ff-bcf1-197904032170",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546874"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3601",
+   "league": "TUR",
+   "round": 15,
+   "date": "2027-01-10",
+   "tipoff_utc": "2027-01-10T11:00:00.000Z",
+   "home": {
+    "name": "İSTANBUL GENÇLİK SPOR",
+    "score": null
+   },
+   "away": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Ahmet Cömert Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546882",
+   "league": "CZE",
+   "round": 14,
+   "date": "2027-01-10",
+   "tipoff_utc": "2027-01-10T16:00:00.000Z",
+   "home": {
+    "name": "SBŠ Ostrava",
+    "score": null
+   },
+   "away": {
+    "name": "Slovanka",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "CBFFE",
+   "tvcom": "ffbbacd2-0cb2-4184-9132-08a03da5c12a",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546882"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3607",
+   "league": "TUR",
+   "round": 16,
+   "date": "2027-01-16",
+   "tipoff_utc": "2027-01-16T13:00:00.000Z",
+   "home": {
+    "name": "NESİBE AYDIN OKULLARI",
+    "score": null
+   },
+   "away": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "TOBB ETÜ Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546900",
+   "league": "CZE",
+   "round": 6,
+   "date": "2027-01-16",
+   "tipoff_utc": "2027-01-16T15:00:00.000Z",
+   "home": {
+    "name": "ZVVZ USK Praha",
+    "score": null
+   },
+   "away": {
+    "name": "Slovanka",
+    "score": null
+   },
+   "played": false,
+   "genius_id": 2922110,
+   "genius_code": "CBFFE",
+   "tvcom": "582626db-d864-4109-a228-9a37acea7390",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546900",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2922110/"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3604",
+   "league": "TUR",
+   "round": 16,
+   "date": "2027-01-16",
+   "tipoff_utc": "2027-01-16T15:00:00.000Z",
+   "home": {
+    "name": "TURGUTLU BELEDİYESPOR",
+    "score": null
+   },
+   "away": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Yıldırım Beyazıt Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3605",
+   "league": "TUR",
+   "round": 16,
+   "date": "2027-01-17",
+   "tipoff_utc": "2027-01-17T14:00:00.000Z",
+   "home": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": null
+   },
+   "away": {
+    "name": "BOTAŞ",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Beşiktaş Akatlar Spor Kompleksi",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546910",
+   "league": "CZE",
+   "round": 15,
+   "date": "2027-01-17",
+   "tipoff_utc": "2027-01-17T16:00:00.000Z",
+   "home": {
+    "name": "SBŠ Ostrava",
+    "score": null
+   },
+   "away": {
+    "name": "Levhartice Chomutov",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "CBFFE",
+   "tvcom": "4a3bc08d-a4c5-4938-b5ca-6dc33f73de36",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546910"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3609",
+   "league": "TUR",
+   "round": 17,
+   "date": "2027-01-23",
+   "tipoff_utc": "2027-01-23T12:00:00.000Z",
+   "home": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": null
+   },
+   "away": {
+    "name": "MELİKGAZİ BASKETBOL",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Sinan Erdem Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3610",
+   "league": "TUR",
+   "round": 17,
+   "date": "2027-01-23",
+   "tipoff_utc": "2027-01-23T13:00:00.000Z",
+   "home": {
+    "name": "OGM ORMANSPOR",
+    "score": null
+   },
+   "away": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "M. Sait Zarifoğlu Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3612",
+   "league": "TUR",
+   "round": 17,
+   "date": "2027-01-23",
+   "tipoff_utc": "2027-01-23T13:00:00.000Z",
+   "home": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": null
+   },
+   "away": {
+    "name": "EMLAK KONUT",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Servet Tazegül Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546911",
+   "league": "CZE",
+   "round": 17,
+   "date": "2027-01-23",
+   "tipoff_utc": "2027-01-23T15:00:00.000Z",
+   "home": {
+    "name": "ZVVZ USK Praha",
+    "score": null
+   },
+   "away": {
+    "name": "Levhartice Chomutov",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "CBFFE",
+   "tvcom": "5a2947b4-9c72-4d82-aca6-34a5d0230f00",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546911"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546828",
+   "league": "CZE",
+   "round": 17,
+   "date": "2027-01-24",
+   "tipoff_utc": "2027-01-24T16:00:00.000Z",
+   "home": {
+    "name": "SBŠ Ostrava",
+    "score": null
+   },
+   "away": {
+    "name": "Žabiny Brno",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "CBFFE",
+   "tvcom": "fa4975bc-dbb6-4e15-ac83-5422e5cbafa8",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546828"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3614",
+   "league": "TUR",
+   "round": 18,
+   "date": "2027-01-30",
+   "tipoff_utc": "2027-01-30T11:00:00.000Z",
+   "home": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": null
+   },
+   "away": {
+    "name": "BOTAŞ",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Fenerbahçe Metro Enerji Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3618",
+   "league": "TUR",
+   "round": 18,
+   "date": "2027-01-30",
+   "tipoff_utc": "2027-01-30T13:00:00.000Z",
+   "home": {
+    "name": "NESİBE AYDIN OKULLARI",
+    "score": null
+   },
+   "away": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "TOBB ETÜ Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546829",
+   "league": "CZE",
+   "round": 9,
+   "date": "2027-01-31",
+   "tipoff_utc": "2027-01-31T09:30:00.000Z",
+   "home": {
+    "name": "ZVVZ USK Praha",
+    "score": null
+   },
+   "away": {
+    "name": "Žabiny Brno",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "CBFFE",
+   "tvcom": "be76017f-ac3d-45a7-a4ef-f166c0cecb05",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546829"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3616",
+   "league": "TUR",
+   "round": 18,
+   "date": "2027-01-31",
+   "tipoff_utc": "2027-01-31T14:00:00.000Z",
+   "home": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": null
+   },
+   "away": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Beşiktaş Akatlar Spor Kompleksi",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3621",
+   "league": "TUR",
+   "round": 19,
+   "date": "2027-02-06",
+   "tipoff_utc": "2027-02-06T12:00:00.000Z",
+   "home": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": null
+   },
+   "away": {
+    "name": "TURGUTLU BELEDİYESPOR",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Sinan Erdem Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3619",
+   "league": "TUR",
+   "round": 19,
+   "date": "2027-02-06",
+   "tipoff_utc": "2027-02-06T13:00:00.000Z",
+   "home": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": null
+   },
+   "away": {
+    "name": "MELİKGAZİ BASKETBOL",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Servet Tazegül Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3622",
+   "league": "TUR",
+   "round": 19,
+   "date": "2027-02-06",
+   "tipoff_utc": "2027-02-06T13:00:00.000Z",
+   "home": {
+    "name": "OGM ORMANSPOR",
+    "score": null
+   },
+   "away": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "M. Sait Zarifoğlu Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "CZE-546886",
+   "league": "CZE",
+   "round": 18,
+   "date": "2027-02-06",
+   "tipoff_utc": "2027-02-06T16:00:00.000Z",
+   "home": {
+    "name": "DSK Basketball Brandýs",
+    "score": null
+   },
+   "away": {
+    "name": "SBŠ Ostrava",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "CBFFE",
+   "tvcom": "33531aca-8210-49ad-a4a1-7b0a03a90da8",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546886"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3620",
+   "league": "TUR",
+   "round": 19,
+   "date": "2027-02-07",
+   "tipoff_utc": "2027-02-07T11:00:00.000Z",
+   "home": {
+    "name": "İSTANBUL GENÇLİK SPOR",
+    "score": null
+   },
+   "away": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Ahmet Cömert Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3625",
+   "league": "TUR",
+   "round": 20,
+   "date": "2027-02-20",
+   "tipoff_utc": "2027-02-20T11:00:00.000Z",
+   "home": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": null
+   },
+   "away": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Fenerbahçe Metro Enerji Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3627",
+   "league": "TUR",
+   "round": 20,
+   "date": "2027-02-21",
+   "tipoff_utc": "2027-02-21T14:00:00.000Z",
+   "home": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": null
+   },
+   "away": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Beşiktaş Akatlar Spor Kompleksi",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3630",
+   "league": "TUR",
+   "round": 21,
+   "date": "2027-02-27",
+   "tipoff_utc": "2027-02-27T11:00:00.000Z",
+   "home": {
+    "name": "EMLAK KONUT",
+    "score": null
+   },
+   "away": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Başakşehir Spor Kompleksi",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3633",
+   "league": "TUR",
+   "round": 21,
+   "date": "2027-02-27",
+   "tipoff_utc": "2027-02-27T12:00:00.000Z",
+   "home": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": null
+   },
+   "away": {
+    "name": "BOTAŞ",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Sinan Erdem Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3631",
+   "league": "TUR",
+   "round": 21,
+   "date": "2027-02-27",
+   "tipoff_utc": "2027-02-27T13:00:00.000Z",
+   "home": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": null
+   },
+   "away": {
+    "name": "TURGUTLU BELEDİYESPOR",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Servet Tazegül Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3632",
+   "league": "TUR",
+   "round": 21,
+   "date": "2027-02-28",
+   "tipoff_utc": "2027-02-28T11:00:00.000Z",
+   "home": {
+    "name": "İSTANBUL GENÇLİK SPOR",
+    "score": null
+   },
+   "away": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Ahmet Cömert Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3636",
+   "league": "TUR",
+   "round": 22,
+   "date": "2027-03-06",
+   "tipoff_utc": "2027-03-06T11:00:00.000Z",
+   "home": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": null
+   },
+   "away": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Fenerbahçe Metro Enerji Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3634",
+   "league": "TUR",
+   "round": 22,
+   "date": "2027-03-06",
+   "tipoff_utc": "2027-03-06T13:00:00.000Z",
+   "home": {
+    "name": "OGM ORMANSPOR",
+    "score": null
+   },
+   "away": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "M. Sait Zarifoğlu Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  },
+  {
+   "id": "TUR-1BA3638",
+   "league": "TUR",
+   "round": 22,
+   "date": "2027-03-07",
+   "tipoff_utc": "2027-03-07T14:00:00.000Z",
+   "home": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": null
+   },
+   "away": {
+    "name": "NESİBE AYDIN OKULLARI",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "",
+   "venue": "Beşiktaş Akatlar Spor Kompleksi",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null
+  }
+ ]
+}

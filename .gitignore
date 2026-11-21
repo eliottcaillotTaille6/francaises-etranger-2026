@@ -1,0 +1,8 @@
+node_modules/
+.cache/
+_site/
+.DS_Store
+.claude/
+
+# pages et export enregistrés par l'éditeur sur tbf.org.tr : gardés sur le Mac, pas publiés
+data/sources/

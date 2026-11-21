@@ -1,0 +1,8 @@
+{
+  "name": "francaises-etranger",
+  "version": "1.0.0",
+  "description": "Les Françaises de coupe d'Europe dans leur championnat à l'étranger, match par match",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" }
+}

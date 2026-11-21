@@ -1,0 +1,6 @@
+{
+  "competitions": [
+    { "code": "TUR", "name": "Kadınlar Basketbol Süper Ligi", "short": "KBSL", "country": "Turquie", "zones": "kbsl" },
+    { "code": "CZE", "name": "Chance ŽBL", "short": "ŽBL", "country": "Tchéquie", "zones": "zbl" }
+  ]
+}

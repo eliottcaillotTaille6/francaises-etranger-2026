@@ -1,0 +1,13 @@
+{
+  "title": "Les Françaises à l'étranger",
+  "season": "2026-27",
+  "update_workflow_url": "https://github.com/eliottcaillotTaille6/francaises-etranger-2026/actions/workflows/update.yml",
+  "highlight": {
+    "points": 20,
+    "players": {}
+  },
+  "clipping": {
+    "label": "Clipper",
+    "url": "http://127.0.0.1:8765/"
+  }
+}

@@ -1,0 +1,292 @@
+[
+ {
+  "id": "marina-ewodo",
+  "name": "Marina Ewodo",
+  "club": "SBS Ostrava",
+  "club_country": "CZE",
+  "position": "Forward",
+  "height_cm": 185,
+  "dob": "1998-06-24",
+  "fiba_person_id": 211037,
+  "country_label": "Tchéquie",
+  "active": true,
+  "competitions": [
+   "CZE"
+  ]
+ },
+ {
+  "id": "aminata-gueye",
+  "name": "Aminata Gueye",
+  "club": "ZVVZ USK Praha",
+  "club_country": "CZE",
+  "position": "Center",
+  "height_cm": 190,
+  "dob": "2002-07-10",
+  "fiba_person_id": 269523,
+  "country_label": "Tchéquie",
+  "active": true,
+  "note": "arrivée de Zaragoza (annonce ŽBL du 25/06/2026), ajoutée à la demande de l'éditeur",
+  "zbl_player_url": "https://zbl.basketball/hrac/145374",
+  "competitions": [
+   "CZE"
+  ]
+ },
+ {
+  "id": "migna-toure",
+  "name": "Migna Toure",
+  "club": "ZVVZ USK Praha",
+  "club_country": "CZE",
+  "position": "Shooting Guard",
+  "height_cm": 183,
+  "dob": "1994-12-19",
+  "fiba_person_id": 175762,
+  "country_label": "Tchéquie",
+  "active": true,
+  "aliases": [
+   "Mamignan Toure"
+  ],
+  "competitions": [
+   "CZE"
+  ]
+ },
+ {
+  "id": "pauline-astier",
+  "name": "Pauline Astier",
+  "club": "ZVVZ USK Praha",
+  "club_country": "CZE",
+  "position": "Guard",
+  "height_cm": 179,
+  "dob": "2002-02-15",
+  "fiba_person_id": 254398,
+  "country_label": "Tchéquie",
+  "active": true,
+  "competitions": [
+   "CZE"
+  ]
+ },
+ {
+  "id": "ornella-bankole",
+  "name": "Ornella Bankole",
+  "club": "Casademont Zaragoza",
+  "club_country": "ESP",
+  "position": "Shooting Guard",
+  "height_cm": 181,
+  "dob": "1997-09-17",
+  "fiba_person_id": 196660,
+  "country_label": "Espagne",
+  "active": true,
+  "competitions": [
+   "ESP"
+  ]
+ },
+ {
+  "id": "marie-mane",
+  "name": "Marie Mane",
+  "club": "Hozono Global Jairis",
+  "club_country": "ESP",
+  "position": "Forward",
+  "height_cm": 183,
+  "dob": "1995-12-12",
+  "fiba_person_id": 191621,
+  "country_label": "Espagne",
+  "active": true,
+  "competitions": [
+   "ESP"
+  ]
+ },
+ {
+  "id": "sara-roumy",
+  "name": "Sara Roumy",
+  "club": "MEINS Avenida",
+  "club_country": "ESP",
+  "position": "Shooting Guard",
+  "height_cm": 181,
+  "dob": "2003-11-07",
+  "fiba_person_id": 255153,
+  "country_label": "Espagne",
+  "active": true,
+  "competitions": [
+   "ESP"
+  ]
+ },
+ {
+  "id": "axelle-merceron",
+  "name": "Axelle Merceron",
+  "club": "Spar Girona",
+  "club_country": "ESP",
+  "position": "Power Forward",
+  "height_cm": 189,
+  "dob": "2003-04-25",
+  "fiba_person_id": 297847,
+  "country_label": "Espagne",
+  "active": true,
+  "competitions": [
+   "ESP"
+  ]
+ },
+ {
+  "id": "ana-tadic",
+  "name": "Ana Tadic",
+  "club": "Athinaikos Qualco",
+  "club_country": "GRE",
+  "position": "Center",
+  "height_cm": 198,
+  "dob": "1998-09-21",
+  "fiba_person_id": 196698,
+  "country_label": "Grèce",
+  "active": true,
+  "competitions": [
+   "GRE"
+  ]
+ },
+ {
+  "id": "yohana-ewodo",
+  "name": "Yohana Ewodo",
+  "club": "Olympiacos SFP",
+  "club_country": "GRE",
+  "position": "Small Forward",
+  "height_cm": 184,
+  "dob": "2001-02-21",
+  "fiba_person_id": 226148,
+  "country_label": "Grèce",
+  "active": true,
+  "competitions": [
+   "GRE"
+  ]
+ },
+ {
+  "id": "alexia-chery",
+  "name": "Alexia Chery",
+  "club": "Umana Reyer Venezia",
+  "club_country": "ITA",
+  "position": "Power Forward",
+  "height_cm": 190,
+  "dob": "1998-09-05",
+  "fiba_person_id": 204402,
+  "country_label": "Italie",
+  "active": true,
+  "competitions": [
+   "ITA"
+  ]
+ },
+ {
+  "id": "zoe-wadoux",
+  "name": "Zoe Wadoux",
+  "club": "Kibirkstis-TOKS",
+  "club_country": "LTU",
+  "position": "Shooting Guard",
+  "height_cm": 178,
+  "dob": "2001-01-07",
+  "fiba_person_id": 226199,
+  "country_label": "Lituanie",
+  "active": true,
+  "competitions": [
+   "LTU"
+  ]
+ },
+ {
+  "id": "marieme-badiane",
+  "name": "Marieme Badiane",
+  "club": "Besiktas BOA",
+  "club_country": "TUR",
+  "position": "Center",
+  "height_cm": 190,
+  "dob": "1994-11-24",
+  "fiba_person_id": 183622,
+  "country_label": "Turquie",
+  "active": true,
+  "competitions": [
+   "TUR"
+  ]
+ },
+ {
+  "id": "carla-leite",
+  "name": "Carla Leite",
+  "club": "CIMSA CBK Mersin",
+  "club_country": "TUR",
+  "position": "Point Guard",
+  "height_cm": 175,
+  "dob": "2004-04-16",
+  "fiba_person_id": 297990,
+  "country_label": "Turquie",
+  "active": true,
+  "competitions": [
+   "TUR"
+  ]
+ },
+ {
+  "id": "kariata-diaby",
+  "name": "Kariata Diaby",
+  "club": "CIMSA CBK Mersin",
+  "club_country": "TUR",
+  "position": "Center",
+  "height_cm": 193,
+  "dob": "1995-06-29",
+  "fiba_person_id": 205973,
+  "country_label": "Turquie",
+  "active": true,
+  "competitions": [
+   "TUR"
+  ]
+ },
+ {
+  "id": "leila-lacan",
+  "name": "Leila Lacan",
+  "club": "Fenerbahce Tarfin",
+  "club_country": "TUR",
+  "position": "Guard",
+  "height_cm": 182,
+  "dob": "2004-06-02",
+  "fiba_person_id": 271135,
+  "country_label": "Turquie",
+  "active": true,
+  "competitions": [
+   "TUR"
+  ]
+ },
+ {
+  "id": "nell-angloma",
+  "name": "Nell Angloma",
+  "club": "Fenerbahce Tarfin",
+  "club_country": "TUR",
+  "position": "Shooting Guard",
+  "height_cm": 185,
+  "dob": "2006-06-12",
+  "fiba_person_id": 298543,
+  "country_label": "Turquie",
+  "active": true,
+  "competitions": [
+   "TUR"
+  ]
+ },
+ {
+  "id": "tima-pouye",
+  "name": "Tima Pouye",
+  "club": "Fenerbahce Tarfin",
+  "club_country": "TUR",
+  "position": "Shooting Guard",
+  "height_cm": 175,
+  "dob": "1999-04-07",
+  "fiba_person_id": 211043,
+  "country_label": "Turquie",
+  "active": true,
+  "competitions": [
+   "TUR"
+  ]
+ },
+ {
+  "id": "marine-fauthoux",
+  "name": "Marine Fauthoux",
+  "club": "Galatasaray Cagdas Faktoring",
+  "club_country": "TUR",
+  "position": "Point Guard",
+  "height_cm": 176,
+  "dob": "2001-01-23",
+  "fiba_person_id": 226150,
+  "country_label": "Turquie",
+  "active": true,
+  "competitions": [
+   "TUR"
+  ]
+ }
+]
