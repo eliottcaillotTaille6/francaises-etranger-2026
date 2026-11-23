@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23T10:19:29.616Z",
+ "updated": "2026-11-23T10:24:15.181Z",
  "season": "2026-27",
  "games": [
   {
@@ -762,6 +762,13 @@
    },
    "competition": "TUR",
    "lines": {
+    "janelle-salaun": {
+     "player_id": "janelle-salaun",
+     "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    },
     "marine-fauthoux": {
      "player_id": "marine-fauthoux",
      "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
@@ -1849,6 +1856,13 @@
      "status": "absent",
      "stats": null
     },
+    "janelle-salaun": {
+     "player_id": "janelle-salaun",
+     "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    },
     "marine-fauthoux": {
      "player_id": "marine-fauthoux",
      "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
@@ -2407,6 +2421,13 @@
    },
    "competition": "TUR",
    "lines": {
+    "janelle-salaun": {
+     "player_id": "janelle-salaun",
+     "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    },
     "marine-fauthoux": {
      "player_id": "marine-fauthoux",
      "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
@@ -2854,6 +2875,13 @@
    },
    "competition": "TUR",
    "lines": {
+    "janelle-salaun": {
+     "player_id": "janelle-salaun",
+     "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    },
     "marine-fauthoux": {
      "player_id": "marine-fauthoux",
      "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
@@ -3438,6 +3466,13 @@
       "to": 1,
       "pf": 0
      }
+    },
+    "janelle-salaun": {
+     "player_id": "janelle-salaun",
+     "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
+     "side": "away",
+     "status": "absent",
+     "stats": null
     }
    },
    "validated": true,
@@ -3837,6 +3872,13 @@
       "to": 1,
       "pf": 2
      }
+    },
+    "janelle-salaun": {
+     "player_id": "janelle-salaun",
+     "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
+     "side": "home",
+     "status": "absent",
+     "stats": null
     }
    },
    "validated": true,
@@ -4127,6 +4169,32 @@
    },
    "competition": "TUR",
    "lines": {
+    "janelle-salaun": {
+     "player_id": "janelle-salaun",
+     "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
+     "side": "away",
+     "jersey": "13",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 18.5,
+      "pts": 18,
+      "fgm": 7,
+      "fga": 9,
+      "tpm": 4,
+      "tpa": 5,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 5,
+      "reb": 7,
+      "ast": 2,
+      "stl": 3,
+      "blk": 0,
+      "to": 1,
+      "pf": 1
+     }
+    },
     "marine-fauthoux": {
      "player_id": "marine-fauthoux",
      "team": "GALATASARAY ÇAĞDAŞ FAKTORING",

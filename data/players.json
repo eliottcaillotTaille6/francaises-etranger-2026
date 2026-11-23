@@ -275,6 +275,22 @@
   ]
  },
  {
+  "id": "janelle-salaun",
+  "name": "Janelle Salaün",
+  "club": "Galatasaray Cagdas Faktoring",
+  "club_country": "TUR",
+  "position": null,
+  "height_cm": null,
+  "dob": null,
+  "fiba_person_id": 237521,
+  "country_label": "Turquie",
+  "active": true,
+  "competitions": [
+   "TUR"
+  ],
+  "note": "ajoutée à la main ; premier match en KBSL le 21/11/2026"
+ },
+ {
   "id": "marine-fauthoux",
   "name": "Marine Fauthoux",
   "club": "Galatasaray Cagdas Faktoring",
