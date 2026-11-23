@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23T10:13:39.587Z",
+ "updated": "2026-11-23T10:19:29.616Z",
  "season": "2026-27",
  "games": [
   {
@@ -4258,12 +4258,116 @@
    }
   },
   {
+   "id": "ESP-2522831",
+   "league": "ESP",
+   "round": 8,
+   "date": "2026-11-22",
+   "tipoff_utc": "2026-11-22T11:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "KUTXABANK ARASKI",
+    "score": 54
+   },
+   "away": {
+    "name": "MEINS AVENIDA",
+    "score": 69
+   },
+   "played": true,
+   "feb_id": "2522831",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522831"
+   },
+   "competition": "ESP",
+   "lines": {
+    "sara-roumy": {
+     "player_id": "sara-roumy",
+     "team": "MEINS AVENIDA",
+     "side": "away",
+     "jersey": "9",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 34.2,
+      "pts": 10,
+      "fgm": 4,
+      "fga": 11,
+      "tpm": 1,
+      "tpa": 5,
+      "ftm": 1,
+      "fta": 1,
+      "oreb": 2,
+      "dreb": 2,
+      "reb": 4,
+      "ast": 3,
+      "stl": 0,
+      "blk": 0,
+      "to": 2,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
+   "id": "ESP-2522833",
+   "league": "ESP",
+   "round": 8,
+   "date": "2026-11-22",
+   "tipoff_utc": "2026-11-22T11:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "MIRAI EUSKOTREN",
+    "score": 68
+   },
+   "away": {
+    "name": "CASADEMONT ZARAGOZA",
+    "score": 70
+   },
+   "played": true,
+   "feb_id": "2522833",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522833"
+   },
+   "competition": "ESP",
+   "lines": {
+    "ornella-bankole": {
+     "player_id": "ornella-bankole",
+     "team": "CASADEMONT ZARAGOZA",
+     "side": "away",
+     "jersey": "3",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 31.7,
+      "pts": 11,
+      "fgm": 2,
+      "fga": 8,
+      "tpm": 2,
+      "tpa": 3,
+      "ftm": 5,
+      "fta": 5,
+      "oreb": 1,
+      "dreb": 9,
+      "reb": 10,
+      "ast": 0,
+      "stl": 2,
+      "blk": 0,
+      "to": 2,
+      "pf": 4
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
    "id": "ESP-2522834",
    "league": "ESP",
    "round": 8,
    "date": "2026-11-22",
    "tipoff_utc": "2026-11-22T11:00:00.000Z",
-   "time_unknown": false,
+   "time_unknown": true,
    "home": {
     "name": "DURÁN MAQUINARIA ENSINO",
     "score": 65
@@ -4304,6 +4408,39 @@
       "to": 2,
       "pf": 1
      }
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
+   "id": "ESP-2522836",
+   "league": "ESP",
+   "round": 8,
+   "date": "2026-11-22",
+   "tipoff_utc": "2026-11-22T11:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "HOZONO GLOBAL JAIRIS",
+    "score": 84
+   },
+   "away": {
+    "name": "MOVISTAR ESTUDIANTES",
+    "score": 70
+   },
+   "played": true,
+   "feb_id": "2522836",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522836"
+   },
+   "competition": "ESP",
+   "lines": {
+    "marie-mane": {
+     "player_id": "marie-mane",
+     "team": "HOZONO GLOBAL JAIRIS",
+     "side": "home",
+     "status": "absent",
+     "stats": null
     }
    },
    "validated": true,
@@ -4440,143 +4577,6 @@
       "to": 1,
       "blk": 1,
       "pf": 1
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null
-  },
-  {
-   "id": "ESP-2522836",
-   "league": "ESP",
-   "round": 8,
-   "date": "2026-11-22",
-   "tipoff_utc": "2026-11-22T16:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "HOZONO GLOBAL JAIRIS",
-    "score": 84
-   },
-   "away": {
-    "name": "MOVISTAR ESTUDIANTES",
-    "score": 70
-   },
-   "played": true,
-   "feb_id": "2522836",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522836"
-   },
-   "competition": "ESP",
-   "lines": {
-    "marie-mane": {
-     "player_id": "marie-mane",
-     "team": "HOZONO GLOBAL JAIRIS",
-     "side": "home",
-     "status": "absent",
-     "stats": null
-    }
-   },
-   "validated": true,
-   "youtube": null
-  },
-  {
-   "id": "ESP-2522831",
-   "league": "ESP",
-   "round": 8,
-   "date": "2026-11-22",
-   "tipoff_utc": "2026-11-22T17:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "KUTXABANK ARASKI",
-    "score": 54
-   },
-   "away": {
-    "name": "MEINS AVENIDA",
-    "score": 69
-   },
-   "played": true,
-   "feb_id": "2522831",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522831"
-   },
-   "competition": "ESP",
-   "lines": {
-    "sara-roumy": {
-     "player_id": "sara-roumy",
-     "team": "MEINS AVENIDA",
-     "side": "away",
-     "jersey": "9",
-     "starter": true,
-     "status": "played",
-     "stats": {
-      "min": 34.2,
-      "pts": 10,
-      "fgm": 4,
-      "fga": 11,
-      "tpm": 1,
-      "tpa": 5,
-      "ftm": 1,
-      "fta": 1,
-      "oreb": 2,
-      "dreb": 2,
-      "reb": 4,
-      "ast": 3,
-      "stl": 0,
-      "blk": 0,
-      "to": 2,
-      "pf": 3
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null
-  },
-  {
-   "id": "ESP-2522833",
-   "league": "ESP",
-   "round": 8,
-   "date": "2026-11-22",
-   "tipoff_utc": "2026-11-22T17:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "MIRAI EUSKOTREN",
-    "score": 68
-   },
-   "away": {
-    "name": "CASADEMONT ZARAGOZA",
-    "score": 70
-   },
-   "played": true,
-   "feb_id": "2522833",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522833"
-   },
-   "competition": "ESP",
-   "lines": {
-    "ornella-bankole": {
-     "player_id": "ornella-bankole",
-     "team": "CASADEMONT ZARAGOZA",
-     "side": "away",
-     "jersey": "3",
-     "starter": true,
-     "status": "played",
-     "stats": {
-      "min": 31.7,
-      "pts": 11,
-      "fgm": 2,
-      "fga": 8,
-      "tpm": 2,
-      "tpa": 3,
-      "ftm": 5,
-      "fta": 5,
-      "oreb": 1,
-      "dreb": 9,
-      "reb": 10,
-      "ast": 0,
-      "stl": 2,
-      "blk": 0,
-      "to": 2,
-      "pf": 4
      }
     }
    },
