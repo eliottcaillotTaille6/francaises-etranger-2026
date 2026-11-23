@@ -35,8 +35,12 @@ async function sheet(id) {
 
 const found = { ...known };
 const report = [];
+// journée déjà complète (tous ses matchs reliés, ainsi que ceux de la journée suivante, souvent créés en même temps) :
+// pas besoin de relire les feuilles voisines
+const complete = (round) => [round, round + 1].every((r) => schedule.filter((g) => g.round === r).every((g) => found[g.code] || known[g.code]));
 for (const [code, seed] of Object.entries(seeds)) {
   const g0 = schedule.find((g) => g.code === code);
+  if (g0 && complete(g0.round) && known[code]) continue;
   for (let id = seed - WINDOW; id <= seed + WINDOW; id++) {
     if (Object.values(found).includes(id)) continue;
     const d = await sheet(id);

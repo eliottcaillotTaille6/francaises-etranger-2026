@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21T23:04:05.421Z",
+ "updated": "2026-11-23T10:13:39.587Z",
  "season": "2026-27",
  "games": [
   {
@@ -335,6 +335,195 @@
    }
   },
   {
+   "id": "ESP-2522778",
+   "league": "ESP",
+   "round": 1,
+   "date": "2026-10-03",
+   "tipoff_utc": "2026-10-03T10:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "MOVISTAR ESTUDIANTES",
+    "score": 82
+   },
+   "away": {
+    "name": "SPAR GIRONA",
+    "score": 79
+   },
+   "played": true,
+   "feb_id": "2522778",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522778"
+   },
+   "competition": "ESP",
+   "lines": {
+    "axelle-merceron": {
+     "player_id": "axelle-merceron",
+     "team": "SPAR GIRONA",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
+   "id": "ESP-2522779",
+   "league": "ESP",
+   "round": 1,
+   "date": "2026-10-03",
+   "tipoff_utc": "2026-10-03T10:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "INNOVA-TSN LEGANÉS",
+    "score": 66
+   },
+   "away": {
+    "name": "HOZONO GLOBAL JAIRIS",
+    "score": 63
+   },
+   "played": true,
+   "feb_id": "2522779",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522779"
+   },
+   "competition": "ESP",
+   "lines": {
+    "marie-mane": {
+     "player_id": "marie-mane",
+     "team": "HOZONO GLOBAL JAIRIS",
+     "side": "away",
+     "jersey": "1",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 21.7,
+      "pts": 6,
+      "fgm": 2,
+      "fga": 4,
+      "tpm": 2,
+      "tpa": 4,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 2,
+      "reb": 2,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 1,
+      "pf": 4
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
+   "id": "ESP-2522781",
+   "league": "ESP",
+   "round": 1,
+   "date": "2026-10-03",
+   "tipoff_utc": "2026-10-03T10:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "MEINS AVENIDA",
+    "score": 73
+   },
+   "away": {
+    "name": "CADI LA SEU",
+    "score": 57
+   },
+   "played": true,
+   "feb_id": "2522781",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522781"
+   },
+   "competition": "ESP",
+   "lines": {
+    "sara-roumy": {
+     "player_id": "sara-roumy",
+     "team": "MEINS AVENIDA",
+     "side": "home",
+     "jersey": "9",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 20.6,
+      "pts": 8,
+      "fgm": 3,
+      "fga": 10,
+      "tpm": 2,
+      "tpa": 6,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 1,
+      "reb": 3,
+      "ast": 2,
+      "stl": 1,
+      "blk": 0,
+      "to": 1,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
+   "id": "ESP-2522782",
+   "league": "ESP",
+   "round": 1,
+   "date": "2026-10-03",
+   "tipoff_utc": "2026-10-03T10:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "CASADEMONT ZARAGOZA",
+    "score": 68
+   },
+   "away": {
+    "name": "IMPULSO 360 ESTEPONA",
+    "score": 41
+   },
+   "played": true,
+   "feb_id": "2522782",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522782"
+   },
+   "competition": "ESP",
+   "lines": {
+    "ornella-bankole": {
+     "player_id": "ornella-bankole",
+     "team": "CASADEMONT ZARAGOZA",
+     "side": "home",
+     "jersey": "3",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 16.9,
+      "pts": 9,
+      "fgm": 2,
+      "fga": 5,
+      "tpm": 1,
+      "tpa": 3,
+      "ftm": 4,
+      "fta": 4,
+      "oreb": 2,
+      "dreb": 6,
+      "reb": 8,
+      "ast": 1,
+      "stl": 1,
+      "blk": 0,
+      "to": 0,
+      "pf": 0
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
    "id": "TUR-1BA3536",
    "league": "TUR",
    "round": 2,
@@ -491,195 +680,6 @@
     "title": "Nesibe Aydın Gençlik ve Spor - Fenerbahçe Opet | Halkbank Women's Basketball Super League Week 2",
     "channel": "TBF (YouTube)"
    }
-  },
-  {
-   "id": "ESP-2522779",
-   "league": "ESP",
-   "round": 1,
-   "date": "2026-10-03",
-   "tipoff_utc": "2026-10-03T15:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "INNOVA-TSN LEGANÉS",
-    "score": 66
-   },
-   "away": {
-    "name": "HOZONO GLOBAL JAIRIS",
-    "score": 63
-   },
-   "played": true,
-   "feb_id": "2522779",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522779"
-   },
-   "competition": "ESP",
-   "lines": {
-    "marie-mane": {
-     "player_id": "marie-mane",
-     "team": "HOZONO GLOBAL JAIRIS",
-     "side": "away",
-     "jersey": "1",
-     "starter": true,
-     "status": "played",
-     "stats": {
-      "min": 21.7,
-      "pts": 6,
-      "fgm": 2,
-      "fga": 4,
-      "tpm": 2,
-      "tpa": 4,
-      "ftm": 0,
-      "fta": 0,
-      "oreb": 0,
-      "dreb": 2,
-      "reb": 2,
-      "ast": 0,
-      "stl": 0,
-      "blk": 0,
-      "to": 1,
-      "pf": 4
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null
-  },
-  {
-   "id": "ESP-2522778",
-   "league": "ESP",
-   "round": 1,
-   "date": "2026-10-03",
-   "tipoff_utc": "2026-10-03T16:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "MOVISTAR ESTUDIANTES",
-    "score": 82
-   },
-   "away": {
-    "name": "SPAR GIRONA",
-    "score": 79
-   },
-   "played": true,
-   "feb_id": "2522778",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522778"
-   },
-   "competition": "ESP",
-   "lines": {
-    "axelle-merceron": {
-     "player_id": "axelle-merceron",
-     "team": "SPAR GIRONA",
-     "side": "away",
-     "status": "absent",
-     "stats": null
-    }
-   },
-   "validated": true,
-   "youtube": null
-  },
-  {
-   "id": "ESP-2522781",
-   "league": "ESP",
-   "round": 1,
-   "date": "2026-10-03",
-   "tipoff_utc": "2026-10-03T16:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "MEINS AVENIDA",
-    "score": 73
-   },
-   "away": {
-    "name": "CADI LA SEU",
-    "score": 57
-   },
-   "played": true,
-   "feb_id": "2522781",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522781"
-   },
-   "competition": "ESP",
-   "lines": {
-    "sara-roumy": {
-     "player_id": "sara-roumy",
-     "team": "MEINS AVENIDA",
-     "side": "home",
-     "jersey": "9",
-     "starter": true,
-     "status": "played",
-     "stats": {
-      "min": 20.6,
-      "pts": 8,
-      "fgm": 3,
-      "fga": 10,
-      "tpm": 2,
-      "tpa": 6,
-      "ftm": 0,
-      "fta": 0,
-      "oreb": 2,
-      "dreb": 1,
-      "reb": 3,
-      "ast": 2,
-      "stl": 1,
-      "blk": 0,
-      "to": 1,
-      "pf": 3
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null
-  },
-  {
-   "id": "ESP-2522782",
-   "league": "ESP",
-   "round": 1,
-   "date": "2026-10-04",
-   "tipoff_utc": "2026-10-04T10:15:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "CASADEMONT ZARAGOZA",
-    "score": 68
-   },
-   "away": {
-    "name": "IMPULSO 360 ESTEPONA",
-    "score": 41
-   },
-   "played": true,
-   "feb_id": "2522782",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522782"
-   },
-   "competition": "ESP",
-   "lines": {
-    "ornella-bankole": {
-     "player_id": "ornella-bankole",
-     "team": "CASADEMONT ZARAGOZA",
-     "side": "home",
-     "jersey": "3",
-     "starter": false,
-     "status": "played",
-     "stats": {
-      "min": 16.9,
-      "pts": 9,
-      "fgm": 2,
-      "fga": 5,
-      "tpm": 1,
-      "tpa": 3,
-      "ftm": 4,
-      "fta": 4,
-      "oreb": 2,
-      "dreb": 6,
-      "reb": 8,
-      "ast": 1,
-      "stl": 1,
-      "blk": 0,
-      "to": 0,
-      "pf": 0
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null
   },
   {
    "id": "LTU-3",
@@ -1104,12 +1104,97 @@
    }
   },
   {
+   "id": "ESP-2522784",
+   "league": "ESP",
+   "round": 2,
+   "date": "2026-10-09",
+   "tipoff_utc": "2026-10-09T10:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "SPAR GIRONA",
+    "score": 83
+   },
+   "away": {
+    "name": "AZULMARINO MALLORCA PALMA",
+    "score": 89
+   },
+   "played": true,
+   "feb_id": "2522784",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522784"
+   },
+   "competition": "ESP",
+   "lines": {
+    "axelle-merceron": {
+     "player_id": "axelle-merceron",
+     "team": "SPAR GIRONA",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
+   "id": "ESP-2522788",
+   "league": "ESP",
+   "round": 2,
+   "date": "2026-10-09",
+   "tipoff_utc": "2026-10-09T10:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "HOZONO GLOBAL JAIRIS",
+    "score": 74
+   },
+   "away": {
+    "name": "BAXI FERROL",
+    "score": 61
+   },
+   "played": true,
+   "feb_id": "2522788",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522788"
+   },
+   "competition": "ESP",
+   "lines": {
+    "marie-mane": {
+     "player_id": "marie-mane",
+     "team": "HOZONO GLOBAL JAIRIS",
+     "side": "home",
+     "jersey": "1",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 22.2,
+      "pts": 0,
+      "fgm": 0,
+      "fga": 8,
+      "tpm": 0,
+      "tpa": 7,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 2,
+      "reb": 3,
+      "ast": 1,
+      "stl": 1,
+      "blk": 0,
+      "to": 1,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
    "id": "ESP-2522789",
    "league": "ESP",
    "round": 2,
-   "date": "2026-10-07",
-   "tipoff_utc": "2026-10-07T18:00:00.000Z",
-   "time_unknown": false,
+   "date": "2026-10-09",
+   "tipoff_utc": "2026-10-09T10:00:00.000Z",
+   "time_unknown": true,
    "home": {
     "name": "VALENCIA B.C.",
     "score": 82
@@ -1159,9 +1244,9 @@
    "id": "ESP-2522790",
    "league": "ESP",
    "round": 2,
-   "date": "2026-10-07",
-   "tipoff_utc": "2026-10-07T18:00:00.000Z",
-   "time_unknown": false,
+   "date": "2026-10-09",
+   "tipoff_utc": "2026-10-09T10:00:00.000Z",
+   "time_unknown": true,
    "home": {
     "name": "INVERSUS GERNIKA BIZKAIA",
     "score": 72
@@ -1201,91 +1286,6 @@
       "blk": 0,
       "to": 0,
       "pf": 0
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null
-  },
-  {
-   "id": "ESP-2522784",
-   "league": "ESP",
-   "round": 2,
-   "date": "2026-10-08",
-   "tipoff_utc": "2026-10-08T18:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "SPAR GIRONA",
-    "score": 83
-   },
-   "away": {
-    "name": "AZULMARINO MALLORCA PALMA",
-    "score": 89
-   },
-   "played": true,
-   "feb_id": "2522784",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522784"
-   },
-   "competition": "ESP",
-   "lines": {
-    "axelle-merceron": {
-     "player_id": "axelle-merceron",
-     "team": "SPAR GIRONA",
-     "side": "home",
-     "status": "absent",
-     "stats": null
-    }
-   },
-   "validated": true,
-   "youtube": null
-  },
-  {
-   "id": "ESP-2522788",
-   "league": "ESP",
-   "round": 2,
-   "date": "2026-10-08",
-   "tipoff_utc": "2026-10-08T19:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "HOZONO GLOBAL JAIRIS",
-    "score": 74
-   },
-   "away": {
-    "name": "BAXI FERROL",
-    "score": 61
-   },
-   "played": true,
-   "feb_id": "2522788",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522788"
-   },
-   "competition": "ESP",
-   "lines": {
-    "marie-mane": {
-     "player_id": "marie-mane",
-     "team": "HOZONO GLOBAL JAIRIS",
-     "side": "home",
-     "jersey": "1",
-     "starter": true,
-     "status": "played",
-     "stats": {
-      "min": 22.2,
-      "pts": 0,
-      "fgm": 0,
-      "fga": 8,
-      "tpm": 0,
-      "tpa": 7,
-      "ftm": 0,
-      "fta": 0,
-      "oreb": 1,
-      "dreb": 2,
-      "reb": 3,
-      "ast": 1,
-      "stl": 1,
-      "blk": 0,
-      "to": 1,
-      "pf": 3
      }
     }
    },
@@ -1630,52 +1630,59 @@
    }
   },
   {
-   "id": "ESP-2522798",
+   "id": "ESP-2522793",
    "league": "ESP",
    "round": 3,
    "date": "2026-10-11",
    "tipoff_utc": "2026-10-11T10:00:00.000Z",
-   "time_unknown": false,
+   "time_unknown": true,
    "home": {
-    "name": "MEINS AVENIDA",
-    "score": 86
+    "name": "SPAR GIRONA",
+    "score": 48
    },
    "away": {
-    "name": "INVERSUS GERNIKA BIZKAIA",
-    "score": 58
+    "name": "HOZONO GLOBAL JAIRIS",
+    "score": 64
    },
    "played": true,
-   "feb_id": "2522798",
+   "feb_id": "2522793",
    "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522798"
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522793"
    },
    "competition": "ESP",
    "lines": {
-    "sara-roumy": {
-     "player_id": "sara-roumy",
-     "team": "MEINS AVENIDA",
-     "side": "home",
-     "jersey": "9",
+    "marie-mane": {
+     "player_id": "marie-mane",
+     "team": "HOZONO GLOBAL JAIRIS",
+     "side": "away",
+     "jersey": "1",
      "starter": true,
      "status": "played",
      "stats": {
-      "min": 26.6,
-      "pts": 7,
-      "fgm": 3,
-      "fga": 9,
+      "min": 22,
+      "pts": 3,
+      "fgm": 1,
+      "fga": 6,
       "tpm": 1,
-      "tpa": 4,
+      "tpa": 5,
       "ftm": 0,
       "fta": 0,
-      "oreb": 3,
+      "oreb": 0,
       "dreb": 1,
-      "reb": 4,
-      "ast": 4,
-      "stl": 0,
-      "blk": 0,
+      "reb": 1,
+      "ast": 0,
+      "stl": 1,
+      "blk": 1,
       "to": 0,
-      "pf": 0
+      "pf": 3
      }
+    },
+    "axelle-merceron": {
+     "player_id": "axelle-merceron",
+     "team": "SPAR GIRONA",
+     "side": "home",
+     "status": "absent",
+     "stats": null
     }
    },
    "validated": true,
@@ -1686,8 +1693,8 @@
    "league": "ESP",
    "round": 3,
    "date": "2026-10-11",
-   "tipoff_utc": "2026-10-11T10:30:00.000Z",
-   "time_unknown": false,
+   "tipoff_utc": "2026-10-11T10:00:00.000Z",
+   "time_unknown": true,
    "home": {
     "name": "CELTA FEMXA ZORKA",
     "score": 52
@@ -1727,6 +1734,58 @@
       "blk": 0,
       "to": 2,
       "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
+   "id": "ESP-2522798",
+   "league": "ESP",
+   "round": 3,
+   "date": "2026-10-11",
+   "tipoff_utc": "2026-10-11T10:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "MEINS AVENIDA",
+    "score": 86
+   },
+   "away": {
+    "name": "INVERSUS GERNIKA BIZKAIA",
+    "score": 58
+   },
+   "played": true,
+   "feb_id": "2522798",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522798"
+   },
+   "competition": "ESP",
+   "lines": {
+    "sara-roumy": {
+     "player_id": "sara-roumy",
+     "team": "MEINS AVENIDA",
+     "side": "home",
+     "jersey": "9",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 26.6,
+      "pts": 7,
+      "fgm": 3,
+      "fga": 9,
+      "tpm": 1,
+      "tpa": 4,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 3,
+      "dreb": 1,
+      "reb": 4,
+      "ast": 4,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 0
      }
     }
    },
@@ -1807,59 +1866,189 @@
    }
   },
   {
-   "id": "ESP-2522793",
+   "id": "ESP-2522799",
    "league": "ESP",
-   "round": 3,
-   "date": "2026-10-11",
-   "tipoff_utc": "2026-10-11T16:30:00.000Z",
-   "time_unknown": false,
+   "round": 4,
+   "date": "2026-10-17",
+   "tipoff_utc": "2026-10-17T10:00:00.000Z",
+   "time_unknown": true,
    "home": {
-    "name": "SPAR GIRONA",
-    "score": 48
+    "name": "KUTXABANK ARASKI",
+    "score": 57
    },
    "away": {
-    "name": "HOZONO GLOBAL JAIRIS",
-    "score": 64
+    "name": "SPAR GIRONA",
+    "score": 67
    },
    "played": true,
-   "feb_id": "2522793",
+   "feb_id": "2522799",
    "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522793"
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522799"
+   },
+   "competition": "ESP",
+   "lines": {
+    "axelle-merceron": {
+     "player_id": "axelle-merceron",
+     "team": "SPAR GIRONA",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
+   "id": "ESP-2522802",
+   "league": "ESP",
+   "round": 4,
+   "date": "2026-10-17",
+   "tipoff_utc": "2026-10-17T10:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "IMPULSO 360 ESTEPONA",
+    "score": 81
+   },
+   "away": {
+    "name": "MEINS AVENIDA",
+    "score": 67
+   },
+   "played": true,
+   "feb_id": "2522802",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522802"
+   },
+   "competition": "ESP",
+   "lines": {
+    "sara-roumy": {
+     "player_id": "sara-roumy",
+     "team": "MEINS AVENIDA",
+     "side": "away",
+     "jersey": "9",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 29.4,
+      "pts": 2,
+      "fgm": 0,
+      "fga": 5,
+      "tpm": 0,
+      "tpa": 5,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 3,
+      "stl": 2,
+      "blk": 0,
+      "to": 3,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
+   "id": "ESP-2522803",
+   "league": "ESP",
+   "round": 4,
+   "date": "2026-10-17",
+   "tipoff_utc": "2026-10-17T10:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "HOZONO GLOBAL JAIRIS",
+    "score": 77
+   },
+   "away": {
+    "name": "CELTA FEMXA ZORKA",
+    "score": 57
+   },
+   "played": true,
+   "feb_id": "2522803",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522803"
    },
    "competition": "ESP",
    "lines": {
     "marie-mane": {
      "player_id": "marie-mane",
      "team": "HOZONO GLOBAL JAIRIS",
-     "side": "away",
+     "side": "home",
      "jersey": "1",
      "starter": true,
      "status": "played",
      "stats": {
-      "min": 22,
+      "min": 21.7,
       "pts": 3,
       "fgm": 1,
-      "fga": 6,
+      "fga": 5,
       "tpm": 1,
-      "tpa": 5,
+      "tpa": 3,
       "ftm": 0,
       "fta": 0,
-      "oreb": 0,
-      "dreb": 1,
-      "reb": 1,
-      "ast": 0,
-      "stl": 1,
-      "blk": 1,
+      "oreb": 1,
+      "dreb": 2,
+      "reb": 3,
+      "ast": 1,
+      "stl": 0,
+      "blk": 0,
       "to": 0,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
+   "id": "ESP-2522806",
+   "league": "ESP",
+   "round": 4,
+   "date": "2026-10-17",
+   "tipoff_utc": "2026-10-17T10:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "CASADEMONT ZARAGOZA",
+    "score": 95
+   },
+   "away": {
+    "name": "DURÁN MAQUINARIA ENSINO",
+    "score": 64
+   },
+   "played": true,
+   "feb_id": "2522806",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522806"
+   },
+   "competition": "ESP",
+   "lines": {
+    "ornella-bankole": {
+     "player_id": "ornella-bankole",
+     "team": "CASADEMONT ZARAGOZA",
+     "side": "home",
+     "jersey": "3",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 14.7,
+      "pts": 6,
+      "fgm": 1,
+      "fga": 4,
+      "tpm": 1,
+      "tpa": 4,
+      "ftm": 3,
+      "fta": 4,
+      "oreb": 1,
+      "dreb": 3,
+      "reb": 4,
+      "ast": 6,
+      "stl": 1,
+      "blk": 0,
+      "to": 1,
       "pf": 3
      }
-    },
-    "axelle-merceron": {
-     "player_id": "axelle-merceron",
-     "team": "SPAR GIRONA",
-     "side": "home",
-     "status": "absent",
-     "stats": null
     }
    },
    "validated": true,
@@ -2102,58 +2291,6 @@
    "youtube": null
   },
   {
-   "id": "ESP-2522806",
-   "league": "ESP",
-   "round": 4,
-   "date": "2026-10-17",
-   "tipoff_utc": "2026-10-17T15:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "CASADEMONT ZARAGOZA",
-    "score": 95
-   },
-   "away": {
-    "name": "DURÁN MAQUINARIA ENSINO",
-    "score": 64
-   },
-   "played": true,
-   "feb_id": "2522806",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522806"
-   },
-   "competition": "ESP",
-   "lines": {
-    "ornella-bankole": {
-     "player_id": "ornella-bankole",
-     "team": "CASADEMONT ZARAGOZA",
-     "side": "home",
-     "jersey": "3",
-     "starter": true,
-     "status": "played",
-     "stats": {
-      "min": 14.7,
-      "pts": 6,
-      "fgm": 1,
-      "fga": 4,
-      "tpm": 1,
-      "tpa": 4,
-      "ftm": 3,
-      "fta": 4,
-      "oreb": 1,
-      "dreb": 3,
-      "reb": 4,
-      "ast": 6,
-      "stl": 1,
-      "blk": 0,
-      "to": 1,
-      "pf": 3
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null
-  },
-  {
    "id": "CZE-546899",
    "league": "CZE",
    "round": 5,
@@ -2245,143 +2382,6 @@
     "page": "http://embed.tvcom.cz/7218dacd-f0cc-4af4-b4f7-c0684722e586/",
     "channel": "tvcom.cz"
    }
-  },
-  {
-   "id": "ESP-2522799",
-   "league": "ESP",
-   "round": 4,
-   "date": "2026-10-17",
-   "tipoff_utc": "2026-10-17T17:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "KUTXABANK ARASKI",
-    "score": 57
-   },
-   "away": {
-    "name": "SPAR GIRONA",
-    "score": 67
-   },
-   "played": true,
-   "feb_id": "2522799",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522799"
-   },
-   "competition": "ESP",
-   "lines": {
-    "axelle-merceron": {
-     "player_id": "axelle-merceron",
-     "team": "SPAR GIRONA",
-     "side": "away",
-     "status": "absent",
-     "stats": null
-    }
-   },
-   "validated": true,
-   "youtube": null
-  },
-  {
-   "id": "ESP-2522802",
-   "league": "ESP",
-   "round": 4,
-   "date": "2026-10-17",
-   "tipoff_utc": "2026-10-17T17:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "IMPULSO 360 ESTEPONA",
-    "score": 81
-   },
-   "away": {
-    "name": "MEINS AVENIDA",
-    "score": 67
-   },
-   "played": true,
-   "feb_id": "2522802",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522802"
-   },
-   "competition": "ESP",
-   "lines": {
-    "sara-roumy": {
-     "player_id": "sara-roumy",
-     "team": "MEINS AVENIDA",
-     "side": "away",
-     "jersey": "9",
-     "starter": true,
-     "status": "played",
-     "stats": {
-      "min": 29.4,
-      "pts": 2,
-      "fgm": 0,
-      "fga": 5,
-      "tpm": 0,
-      "tpa": 5,
-      "ftm": 2,
-      "fta": 2,
-      "oreb": 0,
-      "dreb": 1,
-      "reb": 1,
-      "ast": 3,
-      "stl": 2,
-      "blk": 0,
-      "to": 3,
-      "pf": 3
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null
-  },
-  {
-   "id": "ESP-2522803",
-   "league": "ESP",
-   "round": 4,
-   "date": "2026-10-18",
-   "tipoff_utc": "2026-10-18T10:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "HOZONO GLOBAL JAIRIS",
-    "score": 77
-   },
-   "away": {
-    "name": "CELTA FEMXA ZORKA",
-    "score": 57
-   },
-   "played": true,
-   "feb_id": "2522803",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522803"
-   },
-   "competition": "ESP",
-   "lines": {
-    "marie-mane": {
-     "player_id": "marie-mane",
-     "team": "HOZONO GLOBAL JAIRIS",
-     "side": "home",
-     "jersey": "1",
-     "starter": true,
-     "status": "played",
-     "stats": {
-      "min": 21.7,
-      "pts": 3,
-      "fgm": 1,
-      "fga": 5,
-      "tpm": 1,
-      "tpa": 3,
-      "ftm": 0,
-      "fta": 0,
-      "oreb": 1,
-      "dreb": 2,
-      "reb": 3,
-      "ast": 1,
-      "stl": 0,
-      "blk": 0,
-      "to": 0,
-      "pf": 2
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null
   },
   {
    "id": "TUR-1BA3547",
@@ -2482,6 +2482,169 @@
     "page": "http://embed.tvcom.cz/9f7ecb39-87dc-4012-96c7-398b5c890db9/",
     "channel": "tvcom.cz"
    }
+  },
+  {
+   "id": "ESP-2522807",
+   "league": "ESP",
+   "round": 5,
+   "date": "2026-10-24",
+   "tipoff_utc": "2026-10-24T10:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "AZULMARINO MALLORCA PALMA",
+    "score": 67
+   },
+   "away": {
+    "name": "HOZONO GLOBAL JAIRIS",
+    "score": 69
+   },
+   "played": true,
+   "feb_id": "2522807",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522807"
+   },
+   "competition": "ESP",
+   "lines": {
+    "marie-mane": {
+     "player_id": "marie-mane",
+     "team": "HOZONO GLOBAL JAIRIS",
+     "side": "away",
+     "jersey": "1",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 31.3,
+      "pts": 0,
+      "fgm": 0,
+      "fga": 4,
+      "tpm": 0,
+      "tpa": 2,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 1,
+      "reb": 3,
+      "ast": 1,
+      "stl": 1,
+      "blk": 0,
+      "to": 1,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
+   "id": "ESP-2522809",
+   "league": "ESP",
+   "round": 5,
+   "date": "2026-10-24",
+   "tipoff_utc": "2026-10-24T10:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "SPAR GIRONA",
+    "score": 53
+   },
+   "away": {
+    "name": "MIRAI EUSKOTREN",
+    "score": 56
+   },
+   "played": true,
+   "feb_id": "2522809",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522809"
+   },
+   "competition": "ESP",
+   "lines": {
+    "axelle-merceron": {
+     "player_id": "axelle-merceron",
+     "team": "SPAR GIRONA",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
+   "id": "ESP-2522814",
+   "league": "ESP",
+   "round": 5,
+   "date": "2026-10-24",
+   "tipoff_utc": "2026-10-24T10:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "MEINS AVENIDA",
+    "score": 71
+   },
+   "away": {
+    "name": "CASADEMONT ZARAGOZA",
+    "score": 83
+   },
+   "played": true,
+   "feb_id": "2522814",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522814"
+   },
+   "competition": "ESP",
+   "lines": {
+    "sara-roumy": {
+     "player_id": "sara-roumy",
+     "team": "MEINS AVENIDA",
+     "side": "home",
+     "jersey": "9",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 21.8,
+      "pts": 2,
+      "fgm": 1,
+      "fga": 6,
+      "tpm": 0,
+      "tpa": 4,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 0,
+      "reb": 1,
+      "ast": 0,
+      "stl": 1,
+      "blk": 0,
+      "to": 1,
+      "pf": 2
+     }
+    },
+    "ornella-bankole": {
+     "player_id": "ornella-bankole",
+     "team": "CASADEMONT ZARAGOZA",
+     "side": "away",
+     "jersey": "3",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 13.8,
+      "pts": 10,
+      "fgm": 4,
+      "fga": 9,
+      "tpm": 1,
+      "tpa": 2,
+      "ftm": 1,
+      "fta": 4,
+      "oreb": 3,
+      "dreb": 3,
+      "reb": 6,
+      "ast": 1,
+      "stl": 2,
+      "blk": 0,
+      "to": 0,
+      "pf": 4
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
   },
   {
    "id": "TUR-1BA3549",
@@ -2668,136 +2831,6 @@
    "youtube": null
   },
   {
-   "id": "ESP-2522807",
-   "league": "ESP",
-   "round": 5,
-   "date": "2026-10-24",
-   "tipoff_utc": "2026-10-24T15:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "AZULMARINO MALLORCA PALMA",
-    "score": 67
-   },
-   "away": {
-    "name": "HOZONO GLOBAL JAIRIS",
-    "score": 69
-   },
-   "played": true,
-   "feb_id": "2522807",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522807"
-   },
-   "competition": "ESP",
-   "lines": {
-    "marie-mane": {
-     "player_id": "marie-mane",
-     "team": "HOZONO GLOBAL JAIRIS",
-     "side": "away",
-     "jersey": "1",
-     "starter": true,
-     "status": "played",
-     "stats": {
-      "min": 31.3,
-      "pts": 0,
-      "fgm": 0,
-      "fga": 4,
-      "tpm": 0,
-      "tpa": 2,
-      "ftm": 0,
-      "fta": 0,
-      "oreb": 2,
-      "dreb": 1,
-      "reb": 3,
-      "ast": 1,
-      "stl": 1,
-      "blk": 0,
-      "to": 1,
-      "pf": 3
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null
-  },
-  {
-   "id": "ESP-2522814",
-   "league": "ESP",
-   "round": 5,
-   "date": "2026-10-25",
-   "tipoff_utc": "2026-10-25T11:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "MEINS AVENIDA",
-    "score": 71
-   },
-   "away": {
-    "name": "CASADEMONT ZARAGOZA",
-    "score": 83
-   },
-   "played": true,
-   "feb_id": "2522814",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522814"
-   },
-   "competition": "ESP",
-   "lines": {
-    "sara-roumy": {
-     "player_id": "sara-roumy",
-     "team": "MEINS AVENIDA",
-     "side": "home",
-     "jersey": "9",
-     "starter": true,
-     "status": "played",
-     "stats": {
-      "min": 21.8,
-      "pts": 2,
-      "fgm": 1,
-      "fga": 6,
-      "tpm": 0,
-      "tpa": 4,
-      "ftm": 0,
-      "fta": 0,
-      "oreb": 1,
-      "dreb": 0,
-      "reb": 1,
-      "ast": 0,
-      "stl": 1,
-      "blk": 0,
-      "to": 1,
-      "pf": 2
-     }
-    },
-    "ornella-bankole": {
-     "player_id": "ornella-bankole",
-     "team": "CASADEMONT ZARAGOZA",
-     "side": "away",
-     "jersey": "3",
-     "starter": true,
-     "status": "played",
-     "stats": {
-      "min": 13.8,
-      "pts": 10,
-      "fgm": 4,
-      "fga": 9,
-      "tpm": 1,
-      "tpa": 2,
-      "ftm": 1,
-      "fta": 4,
-      "oreb": 3,
-      "dreb": 3,
-      "reb": 6,
-      "ast": 1,
-      "stl": 2,
-      "blk": 0,
-      "to": 0,
-      "pf": 4
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null
-  },
-  {
    "id": "TUR-1BA3552",
    "league": "TUR",
    "round": 5,
@@ -2931,39 +2964,6 @@
    }
   },
   {
-   "id": "ESP-2522809",
-   "league": "ESP",
-   "round": 5,
-   "date": "2026-10-25",
-   "tipoff_utc": "2026-10-25T17:30:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "SPAR GIRONA",
-    "score": 53
-   },
-   "away": {
-    "name": "MIRAI EUSKOTREN",
-    "score": 56
-   },
-   "played": true,
-   "feb_id": "2522809",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522809"
-   },
-   "competition": "ESP",
-   "lines": {
-    "axelle-merceron": {
-     "player_id": "axelle-merceron",
-     "team": "SPAR GIRONA",
-     "side": "home",
-     "status": "absent",
-     "stats": null
-    }
-   },
-   "validated": true,
-   "youtube": null
-  },
-  {
    "id": "TUR-1BA3555",
    "league": "TUR",
    "round": 6,
@@ -3021,6 +3021,169 @@
     "title": "Beşiktaş BOA – OGM Ormanspor Halkbank Women's Basketball Super League Week 6",
     "channel": "TBF (YouTube)"
    }
+  },
+  {
+   "id": "ESP-2522818",
+   "league": "ESP",
+   "round": 6,
+   "date": "2026-10-31",
+   "tipoff_utc": "2026-10-31T11:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "IMPULSO 360 ESTEPONA",
+    "score": 70
+   },
+   "away": {
+    "name": "SPAR GIRONA",
+    "score": 55
+   },
+   "played": true,
+   "feb_id": "2522818",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522818"
+   },
+   "competition": "ESP",
+   "lines": {
+    "axelle-merceron": {
+     "player_id": "axelle-merceron",
+     "team": "SPAR GIRONA",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
+   "id": "ESP-2522819",
+   "league": "ESP",
+   "round": 6,
+   "date": "2026-10-31",
+   "tipoff_utc": "2026-10-31T11:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "HOZONO GLOBAL JAIRIS",
+    "score": 94
+   },
+   "away": {
+    "name": "MEINS AVENIDA",
+    "score": 76
+   },
+   "played": true,
+   "feb_id": "2522819",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522819"
+   },
+   "competition": "ESP",
+   "lines": {
+    "marie-mane": {
+     "player_id": "marie-mane",
+     "team": "HOZONO GLOBAL JAIRIS",
+     "side": "home",
+     "jersey": "1",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 22.3,
+      "pts": 7,
+      "fgm": 3,
+      "fga": 6,
+      "tpm": 1,
+      "tpa": 4,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 0,
+      "ast": 1,
+      "stl": 1,
+      "blk": 0,
+      "to": 0,
+      "pf": 2
+     }
+    },
+    "sara-roumy": {
+     "player_id": "sara-roumy",
+     "team": "MEINS AVENIDA",
+     "side": "away",
+     "jersey": "9",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 28.8,
+      "pts": 12,
+      "fgm": 4,
+      "fga": 7,
+      "tpm": 3,
+      "tpa": 5,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 2,
+      "reb": 2,
+      "ast": 3,
+      "stl": 1,
+      "blk": 0,
+      "to": 2,
+      "pf": 1
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
+   "id": "ESP-2522822",
+   "league": "ESP",
+   "round": 6,
+   "date": "2026-10-31",
+   "tipoff_utc": "2026-10-31T11:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "CASADEMONT ZARAGOZA",
+    "score": 76
+   },
+   "away": {
+    "name": "INNOVA-TSN LEGANÉS",
+    "score": 51
+   },
+   "played": true,
+   "feb_id": "2522822",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522822"
+   },
+   "competition": "ESP",
+   "lines": {
+    "ornella-bankole": {
+     "player_id": "ornella-bankole",
+     "team": "CASADEMONT ZARAGOZA",
+     "side": "home",
+     "jersey": "3",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 23.1,
+      "pts": 7,
+      "fgm": 3,
+      "fga": 5,
+      "tpm": 1,
+      "tpa": 2,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 4,
+      "reb": 4,
+      "ast": 1,
+      "stl": 0,
+      "blk": 0,
+      "to": 2,
+      "pf": 4
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
   },
   {
    "id": "TUR-1BA3557",
@@ -3227,169 +3390,6 @@
    }
   },
   {
-   "id": "ESP-2522818",
-   "league": "ESP",
-   "round": 6,
-   "date": "2026-10-31",
-   "tipoff_utc": "2026-10-31T18:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "IMPULSO 360 ESTEPONA",
-    "score": 70
-   },
-   "away": {
-    "name": "SPAR GIRONA",
-    "score": 55
-   },
-   "played": true,
-   "feb_id": "2522818",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522818"
-   },
-   "competition": "ESP",
-   "lines": {
-    "axelle-merceron": {
-     "player_id": "axelle-merceron",
-     "team": "SPAR GIRONA",
-     "side": "away",
-     "status": "absent",
-     "stats": null
-    }
-   },
-   "validated": true,
-   "youtube": null
-  },
-  {
-   "id": "ESP-2522819",
-   "league": "ESP",
-   "round": 6,
-   "date": "2026-11-01",
-   "tipoff_utc": "2026-11-01T11:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "HOZONO GLOBAL JAIRIS",
-    "score": 94
-   },
-   "away": {
-    "name": "MEINS AVENIDA",
-    "score": 76
-   },
-   "played": true,
-   "feb_id": "2522819",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522819"
-   },
-   "competition": "ESP",
-   "lines": {
-    "marie-mane": {
-     "player_id": "marie-mane",
-     "team": "HOZONO GLOBAL JAIRIS",
-     "side": "home",
-     "jersey": "1",
-     "starter": true,
-     "status": "played",
-     "stats": {
-      "min": 22.3,
-      "pts": 7,
-      "fgm": 3,
-      "fga": 6,
-      "tpm": 1,
-      "tpa": 4,
-      "ftm": 0,
-      "fta": 0,
-      "oreb": 0,
-      "dreb": 0,
-      "reb": 0,
-      "ast": 1,
-      "stl": 1,
-      "blk": 0,
-      "to": 0,
-      "pf": 2
-     }
-    },
-    "sara-roumy": {
-     "player_id": "sara-roumy",
-     "team": "MEINS AVENIDA",
-     "side": "away",
-     "jersey": "9",
-     "starter": true,
-     "status": "played",
-     "stats": {
-      "min": 28.8,
-      "pts": 12,
-      "fgm": 4,
-      "fga": 7,
-      "tpm": 3,
-      "tpa": 5,
-      "ftm": 1,
-      "fta": 2,
-      "oreb": 0,
-      "dreb": 2,
-      "reb": 2,
-      "ast": 3,
-      "stl": 1,
-      "blk": 0,
-      "to": 2,
-      "pf": 1
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null
-  },
-  {
-   "id": "ESP-2522822",
-   "league": "ESP",
-   "round": 6,
-   "date": "2026-11-01",
-   "tipoff_utc": "2026-11-01T11:15:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "CASADEMONT ZARAGOZA",
-    "score": 76
-   },
-   "away": {
-    "name": "INNOVA-TSN LEGANÉS",
-    "score": 51
-   },
-   "played": true,
-   "feb_id": "2522822",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522822"
-   },
-   "competition": "ESP",
-   "lines": {
-    "ornella-bankole": {
-     "player_id": "ornella-bankole",
-     "team": "CASADEMONT ZARAGOZA",
-     "side": "home",
-     "jersey": "3",
-     "starter": true,
-     "status": "played",
-     "stats": {
-      "min": 23.1,
-      "pts": 7,
-      "fgm": 3,
-      "fga": 5,
-      "tpm": 1,
-      "tpa": 2,
-      "ftm": 0,
-      "fta": 0,
-      "oreb": 0,
-      "dreb": 4,
-      "reb": 4,
-      "ast": 1,
-      "stl": 0,
-      "blk": 0,
-      "to": 2,
-      "pf": 4
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null
-  },
-  {
    "id": "TUR-1BA3554",
    "league": "TUR",
    "round": 6,
@@ -3448,8 +3448,8 @@
    "league": "ESP",
    "round": 7,
    "date": "2026-11-06",
-   "tipoff_utc": "2026-11-06T18:00:00.000Z",
-   "time_unknown": false,
+   "tipoff_utc": "2026-11-06T11:00:00.000Z",
+   "time_unknown": true,
    "home": {
     "name": "SPAR GIRONA",
     "score": 78
@@ -3477,12 +3477,64 @@
    "youtube": null
   },
   {
+   "id": "ESP-2522825",
+   "league": "ESP",
+   "round": 7,
+   "date": "2026-11-06",
+   "tipoff_utc": "2026-11-06T11:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "CADI LA SEU",
+    "score": 55
+   },
+   "away": {
+    "name": "HOZONO GLOBAL JAIRIS",
+    "score": 67
+   },
+   "played": true,
+   "feb_id": "2522825",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522825"
+   },
+   "competition": "ESP",
+   "lines": {
+    "marie-mane": {
+     "player_id": "marie-mane",
+     "team": "HOZONO GLOBAL JAIRIS",
+     "side": "away",
+     "jersey": "1",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 14.3,
+      "pts": 0,
+      "fgm": 0,
+      "fga": 4,
+      "tpm": 0,
+      "tpa": 4,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 0,
+      "reb": 1,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
    "id": "ESP-2522827",
    "league": "ESP",
    "round": 7,
    "date": "2026-11-06",
-   "tipoff_utc": "2026-11-06T18:00:00.000Z",
-   "time_unknown": false,
+   "tipoff_utc": "2026-11-06T11:00:00.000Z",
+   "time_unknown": true,
    "home": {
     "name": "MOVISTAR ESTUDIANTES",
     "score": 67
@@ -3533,8 +3585,8 @@
    "league": "ESP",
    "round": 7,
    "date": "2026-11-06",
-   "tipoff_utc": "2026-11-06T19:00:00.000Z",
-   "time_unknown": false,
+   "tipoff_utc": "2026-11-06T11:00:00.000Z",
+   "time_unknown": true,
    "home": {
     "name": "MEINS AVENIDA",
     "score": 70
@@ -3573,58 +3625,6 @@
       "stl": 2,
       "blk": 0,
       "to": 1,
-      "pf": 3
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null
-  },
-  {
-   "id": "ESP-2522825",
-   "league": "ESP",
-   "round": 7,
-   "date": "2026-11-06",
-   "tipoff_utc": "2026-11-06T20:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "CADI LA SEU",
-    "score": 55
-   },
-   "away": {
-    "name": "HOZONO GLOBAL JAIRIS",
-    "score": 67
-   },
-   "played": true,
-   "feb_id": "2522825",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522825"
-   },
-   "competition": "ESP",
-   "lines": {
-    "marie-mane": {
-     "player_id": "marie-mane",
-     "team": "HOZONO GLOBAL JAIRIS",
-     "side": "away",
-     "jersey": "1",
-     "starter": false,
-     "status": "played",
-     "stats": {
-      "min": 14.3,
-      "pts": 0,
-      "fgm": 0,
-      "fga": 4,
-      "tpm": 0,
-      "tpa": 4,
-      "ftm": 0,
-      "fta": 0,
-      "oreb": 1,
-      "dreb": 0,
-      "reb": 1,
-      "ast": 0,
-      "stl": 0,
-      "blk": 0,
-      "to": 0,
       "pf": 3
      }
     }
@@ -4211,72 +4211,51 @@
    "tipoff_utc": "2026-11-22T10:00:00.000Z",
    "home": {
     "name": "FENERBAHÇE TARFİN",
-    "score": null
+    "score": 101
    },
    "away": {
     "name": "OGM ORMANSPOR",
-    "score": null
+    "score": 48
    },
-   "played": false,
-   "genius_id": null,
+   "played": true,
+   "genius_id": 2948660,
    "genius_code": "TBF",
    "tv": "Youtube / TBF TV",
    "venue": "Fenerbahçe Metro Enerji Spor Salonu",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2948660/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
-   "youtube": null
-  },
-  {
-   "id": "ESP-2522831",
-   "league": "ESP",
-   "round": 8,
-   "date": "2026-11-22",
-   "tipoff_utc": "2026-11-22T11:00:00.000Z",
-   "time_unknown": true,
-   "home": {
-    "name": "KUTXABANK ARASKI",
-    "score": null
+   "lines": {
+    "leila-lacan": {
+     "player_id": "leila-lacan",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    },
+    "nell-angloma": {
+     "player_id": "nell-angloma",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    },
+    "tima-pouye": {
+     "player_id": "tima-pouye",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    }
    },
-   "away": {
-    "name": "MEINS AVENIDA",
-    "score": null
-   },
-   "played": false,
-   "feb_id": "2522831",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522831"
-   },
-   "competition": "ESP",
-   "lines": {},
-   "validated": false,
-   "youtube": null
-  },
-  {
-   "id": "ESP-2522833",
-   "league": "ESP",
-   "round": 8,
-   "date": "2026-11-22",
-   "tipoff_utc": "2026-11-22T11:00:00.000Z",
-   "time_unknown": true,
-   "home": {
-    "name": "MIRAI EUSKOTREN",
-    "score": null
-   },
-   "away": {
-    "name": "CASADEMONT ZARAGOZA",
-    "score": null
-   },
-   "played": false,
-   "feb_id": "2522833",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522833"
-   },
-   "competition": "ESP",
-   "lines": {},
-   "validated": false,
-   "youtube": null
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=bD604k_RLlE",
+    "kind": "full",
+    "title": "Fenerbahçe Tarfin vs. OGM Ormanspor - Halkbank Women's Basketball Super League Week 8",
+    "channel": "TBF (YouTube)"
+   }
   },
   {
    "id": "ESP-2522834",
@@ -4284,48 +4263,50 @@
    "round": 8,
    "date": "2026-11-22",
    "tipoff_utc": "2026-11-22T11:00:00.000Z",
-   "time_unknown": true,
+   "time_unknown": false,
    "home": {
     "name": "DURÁN MAQUINARIA ENSINO",
-    "score": null
+    "score": 65
    },
    "away": {
     "name": "SPAR GIRONA",
-    "score": null
+    "score": 107
    },
-   "played": false,
+   "played": true,
    "feb_id": "2522834",
    "links": {
     "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522834"
    },
    "competition": "ESP",
-   "lines": {},
-   "validated": false,
-   "youtube": null
-  },
-  {
-   "id": "ESP-2522836",
-   "league": "ESP",
-   "round": 8,
-   "date": "2026-11-22",
-   "tipoff_utc": "2026-11-22T11:00:00.000Z",
-   "time_unknown": true,
-   "home": {
-    "name": "HOZONO GLOBAL JAIRIS",
-    "score": null
+   "lines": {
+    "axelle-merceron": {
+     "player_id": "axelle-merceron",
+     "team": "SPAR GIRONA",
+     "side": "away",
+     "jersey": "44",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 20.8,
+      "pts": 20,
+      "fgm": 8,
+      "fga": 9,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 4,
+      "fta": 5,
+      "oreb": 3,
+      "dreb": 1,
+      "reb": 4,
+      "ast": 0,
+      "stl": 1,
+      "blk": 1,
+      "to": 2,
+      "pf": 1
+     }
+    }
    },
-   "away": {
-    "name": "MOVISTAR ESTUDIANTES",
-    "score": null
-   },
-   "played": false,
-   "feb_id": "2522836",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522836"
-   },
-   "competition": "ESP",
-   "lines": {},
-   "validated": false,
+   "validated": true,
    "youtube": null
   },
   {
@@ -4336,22 +4317,82 @@
    "tipoff_utc": "2026-11-22T11:00:00.000Z",
    "home": {
     "name": "MELİKGAZİ BASKETBOL",
-    "score": null
+    "score": 58
    },
    "away": {
     "name": "ÇİMSA ÇBK MERSİN",
-    "score": null
+    "score": 101
    },
-   "played": false,
-   "genius_id": null,
+   "played": true,
+   "genius_id": 2948663,
    "genius_code": "TBF",
    "tv": "HT SPOR",
    "venue": "Kadir Has Kongre Merkezi Spor Salonu",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2948663/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
-   "youtube": null
+   "lines": {
+    "kariata-diaby": {
+     "player_id": "kariata-diaby",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "away",
+     "jersey": "29",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 22.6,
+      "pts": 15,
+      "fgm": 7,
+      "fga": 10,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 1,
+      "fta": 1,
+      "oreb": 2,
+      "dreb": 6,
+      "reb": 8,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 2,
+      "pf": 3
+     }
+    },
+    "carla-leite": {
+     "player_id": "carla-leite",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "away",
+     "jersey": "0",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 25.5,
+      "pts": 19,
+      "fgm": 8,
+      "fga": 13,
+      "tpm": 0,
+      "tpa": 4,
+      "ftm": 3,
+      "fta": 3,
+      "oreb": 0,
+      "dreb": 3,
+      "reb": 3,
+      "ast": 5,
+      "stl": 1,
+      "blk": 0,
+      "to": 3,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=IMTv7yCYedw",
+    "kind": "full",
+    "title": "Melikgazi Basketbol - Çimsa ÇBK Mersin | Halkbank Kadınlar Basketbol Süper Ligi",
+    "channel": "HT Spor (YouTube)"
+   }
   },
   {
    "id": "LTU-44",
@@ -4361,21 +4402,185 @@
    "tipoff_utc": "2026-11-22T13:00:00.000Z",
    "home": {
     "name": "Alytaus ALYTUS-GUT.LT",
-    "score": null
+    "score": 40
    },
    "away": {
     "name": "Vilniaus Kibirkštis-TOKS",
-    "score": null
+    "score": 121
    },
-   "played": false,
+   "played": true,
    "venue": "Alytaus Sporto ir rekreacijos centras (Naujoji g. 52, Alytus)",
    "links": {
     "game": "https://lmklyga.lt/matches/44/",
     "pbp": "https://lmklyga.lt/matches/44/"
    },
    "competition": "LTU",
-   "lines": {},
-   "validated": false,
+   "lines": {
+    "zoe-wadoux": {
+     "player_id": "zoe-wadoux",
+     "team": "Vilniaus Kibirkštis-TOKS",
+     "side": "away",
+     "jersey": "3",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 18,
+      "pts": 12,
+      "fgm": 4,
+      "fga": 7,
+      "tpm": 4,
+      "tpa": 7,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 1,
+      "ast": 4,
+      "stl": 0,
+      "to": 1,
+      "blk": 1,
+      "pf": 1
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
+   "id": "ESP-2522836",
+   "league": "ESP",
+   "round": 8,
+   "date": "2026-11-22",
+   "tipoff_utc": "2026-11-22T16:00:00.000Z",
+   "time_unknown": false,
+   "home": {
+    "name": "HOZONO GLOBAL JAIRIS",
+    "score": 84
+   },
+   "away": {
+    "name": "MOVISTAR ESTUDIANTES",
+    "score": 70
+   },
+   "played": true,
+   "feb_id": "2522836",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522836"
+   },
+   "competition": "ESP",
+   "lines": {
+    "marie-mane": {
+     "player_id": "marie-mane",
+     "team": "HOZONO GLOBAL JAIRIS",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
+   "id": "ESP-2522831",
+   "league": "ESP",
+   "round": 8,
+   "date": "2026-11-22",
+   "tipoff_utc": "2026-11-22T17:00:00.000Z",
+   "time_unknown": false,
+   "home": {
+    "name": "KUTXABANK ARASKI",
+    "score": 54
+   },
+   "away": {
+    "name": "MEINS AVENIDA",
+    "score": 69
+   },
+   "played": true,
+   "feb_id": "2522831",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522831"
+   },
+   "competition": "ESP",
+   "lines": {
+    "sara-roumy": {
+     "player_id": "sara-roumy",
+     "team": "MEINS AVENIDA",
+     "side": "away",
+     "jersey": "9",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 34.2,
+      "pts": 10,
+      "fgm": 4,
+      "fga": 11,
+      "tpm": 1,
+      "tpa": 5,
+      "ftm": 1,
+      "fta": 1,
+      "oreb": 2,
+      "dreb": 2,
+      "reb": 4,
+      "ast": 3,
+      "stl": 0,
+      "blk": 0,
+      "to": 2,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
+   "id": "ESP-2522833",
+   "league": "ESP",
+   "round": 8,
+   "date": "2026-11-22",
+   "tipoff_utc": "2026-11-22T17:00:00.000Z",
+   "time_unknown": false,
+   "home": {
+    "name": "MIRAI EUSKOTREN",
+    "score": 68
+   },
+   "away": {
+    "name": "CASADEMONT ZARAGOZA",
+    "score": 70
+   },
+   "played": true,
+   "feb_id": "2522833",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522833"
+   },
+   "competition": "ESP",
+   "lines": {
+    "ornella-bankole": {
+     "player_id": "ornella-bankole",
+     "team": "CASADEMONT ZARAGOZA",
+     "side": "away",
+     "jersey": "3",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 31.7,
+      "pts": 11,
+      "fgm": 2,
+      "fga": 8,
+      "tpm": 2,
+      "tpa": 3,
+      "ftm": 5,
+      "fta": 5,
+      "oreb": 1,
+      "dreb": 9,
+      "reb": 10,
+      "ast": 0,
+      "stl": 2,
+      "blk": 0,
+      "to": 2,
+      "pf": 4
+     }
+    }
+   },
+   "validated": true,
    "youtube": null
   },
   {
@@ -5436,11 +5641,12 @@
     "score": null
    },
    "played": false,
-   "genius_id": null,
+   "genius_id": 2959212,
    "genius_code": "CBFFE",
    "tvcom": "9fbf67f2-4369-438b-baa3-79f717ff1ff0",
    "links": {
-    "game": "https://zbl.basketball/zapas/546873"
+    "game": "https://zbl.basketball/zapas/546873",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2959212/"
    },
    "competition": "CZE",
    "lines": {},

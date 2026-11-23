@@ -1,0 +1,91 @@
+name: Mise à jour
+
+on:
+  schedule:
+    # Dimanche 23 h et lundi 8 h (heure de Paris), après les matchs du week-end.
+    # Lancement normal : par le Mac de l'éditeur (agent com.clipspaniers.prefetch-etranger), ponctuel ; ces horaires
+    # GitHub (souvent en retard) restent en secours. Deux horaires UTC par créneau (heure d'été / d'hiver), le job
+    # « gate » ne garde que le bon.
+    - cron: "0 21 * * 0"
+    - cron: "0 22 * * 0"
+    - cron: "0 6 * * 1"
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["public/**", "config/site.json", "config/competitions.json", "data/players.json"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-and-deploy
+  cancel-in-progress: false
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - id: check
+        run: |
+          zone=$(TZ=Europe/Paris date +%Z)
+          run=true
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            case "${{ github.event.schedule }}|$zone" in
+              "0 21 * * 0|CEST"|"0 22 * * 0|CET"|"0 6 * * 1|CEST"|"0 7 * * 1|CET") run=true ;;
+              *) run=false ;;
+            esac
+          fi
+          echo "Heure de Paris ($zone), lancement : $run"
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+
+  update:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # Cache HTTP : feuilles de match déjà validées, pages des calendriers (6 h)
+      - uses: actions/cache@v4
+        with:
+          path: .cache/http
+          key: http-${{ github.run_id }}
+          restore-keys: http-
+
+      - name: Calendriers, feuilles de match et vidéos
+        if: github.event_name != 'push'
+        run: node scripts/update.mjs
+
+      - name: Commit des données
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "francaises-etranger-bot"
+          git config user.email "francaises-etranger-bot@users.noreply.github.com"
+          git add data/games.json data/tbf-ids.json data/missing-games.md
+          git diff --cached --quiet || git commit -m "Données du $(TZ=Europe/Paris date +%F)"
+          git push
+
+      - run: node scripts/build-site.mjs
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
