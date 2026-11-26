@@ -53,7 +53,7 @@ function parseRound(html, round) {
 export async function games() {
   const all = [];
   for (let k = 1; k <= ROUNDS; k++) {
-    const html = await fetchText(`${SITE}/zapasy?d_od=&d_do=&k=${k}`, { ttl: 6 * 3600 });
+    const html = await fetchText(`${SITE}/zapasy?d_od=&d_do=&k=${k}`, { ttl: 600 });
     all.push(...parseRound(html, k));
   }
   if (all.length < ROUNDS * 4) throw new Error(`ŽBL : seulement ${all.length} matchs lus (format de zbl.basketball changé ?)`);

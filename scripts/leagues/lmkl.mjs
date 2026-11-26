@@ -27,7 +27,7 @@ function vilniusToUtc(ymd, hhmm) {
 }
 
 export async function games() {
-  const html = await fetchText(`${SITE}/lmkl-rezultatai/?fseason=2026&fstage=1`, { ttl: 3 * 3600 });
+  const html = await fetchText(`${SITE}/lmkl-rezultatai/?fseason=2026&fstage=1`, { ttl: 600 });
   const seen = new Map();
   for (const m of html.matchAll(/\{"id":\d+,"season":2026,.*?"overview_url":"[^"]*"\}/g)) {
     let o;

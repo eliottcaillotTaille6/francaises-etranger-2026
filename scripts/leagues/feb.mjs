@@ -26,7 +26,7 @@ function madridToUtc(y, m, d, hh, mm) {
 }
 
 export async function games() {
-  const html = await fetchText(CAL, { ttl: 3 * 3600 });
+  const html = await fetchText(CAL, { ttl: 600 });
   const out = [];
   for (const block of html.split('<h1 class="titulo-modulo">').slice(1)) {
     const hd = /Jornada\s+(\d+)\s+(\d{2})\/(\d{2})\/(\d{4})/.exec(block);
