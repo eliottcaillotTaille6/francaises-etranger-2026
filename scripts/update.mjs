@@ -57,7 +57,7 @@ for (const L of LEAGUES) {
     const ours = clubs.filter((cl) => sameClub(cl, c.home.name) || sameClub(cl, c.away.name));
     if (!ours.length) continue;
     const prev = known.get(c.id);
-    const g = { ...c, competition: L.code, lines: prev?.lines ?? {}, validated: prev?.validated ?? false, youtube: prev?.youtube ?? null };
+    const g = { ...c, competition: L.code, lines: prev?.lines ?? {}, validated: prev?.validated ?? false, youtube: prev?.youtube ?? null, highlights: prev?.highlights ?? null };
     // feuille de match : seulement les matchs joués, une fois validés on n'y revient plus
     const started = Date.parse(c.tipoff_utc) < Date.now() - 2 * 3600e3;
     if (c.genius_id && started && !(prev?.validated && prev.home.score === c.home.score && prev.away.score === c.away.score && c.home.score != null)) {
@@ -125,6 +125,14 @@ for (const L of LEAGUES) {
         if (g.youtube) videos++;
       } catch (e) {
         errors.push(`${L.name} vidéo ${c.home.name} – ${c.away.name} : ${e.message}`);
+      }
+    }
+    // pas de match complet : résumé du club de la Française (Tchéquie, voir leagues/zbl.mjs)
+    if (g.played && !g.youtube && !g.highlights && L.highlights) {
+      try {
+        g.highlights = await L.highlights(g);
+      } catch (e) {
+        errors.push(`${L.name} résumé ${c.home.name} – ${c.away.name} : ${e.message}`);
       }
     }
     out.push(g);

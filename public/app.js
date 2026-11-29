@@ -52,15 +52,16 @@ function youtubeLinks(g) {
   return [{ label: yt.label ?? 'YouTube', url: `${yt.search_url ?? 'https://www.youtube.com/results?search_query='}${encodeURIComponent(query)}`, title: 'Recherche sur la chaîne YouTube officielle' }];
 }
 
-// Bouton « Clipper » (mode éditeur) : ouvre l'outil de clipping local avec le match complet (jamais le
-// résumé : l'analyse ne retrouve dans un résumé que les paniers montrés), la page FIBA du match
-// (play-by-play), le nom et le numéro de la joueuse. Pas de match complet : pas de bouton.
+// Bouton « Clipper » (mode éditeur) : ouvre l'outil de clipping local avec le match complet, la page FIBA du match
+// (play-by-play), le nom et le numéro de la joueuse. Sans match complet : le résumé publié par le club de la
+// Française (Tchéquie), où l'analyse ne retrouve que les paniers montrés. Ni l'un ni l'autre : pas de bouton.
 function clipLink(g, l) {
   const clip = state.config.clipping;
   if (!ADMIN || !clip?.url || !l || l.status !== 'played') return null;
-  if (!g.youtube?.url || g.youtube.kind !== 'full' || !(g.links?.livestats ?? g.links?.pbp)) return null;
+  const video = g.youtube?.url && g.youtube.kind === 'full' ? g.youtube : g.highlights?.url ? g.highlights : null;
+  if (!video || !(g.links?.livestats ?? g.links?.pbp)) return null;
   const q = new URLSearchParams({
-    video: g.youtube.url,
+    video: video.url,
     pbp: g.links.livestats ?? g.links.pbp, // feuille FIBA LiveStats, ou page du match qui publie le play-by-play (LMKL)
     name: state.byId.get(l.player_id)?.name ?? '',
     number: l.jersey ?? '',
@@ -68,7 +69,8 @@ function clipLink(g, l) {
     zones: state.comps[g.competition]?.zones ?? '', // habillage TV du championnat : zones posées et analyse lancée
     t: Date.now().toString(36), // adresse unique : Chrome ne ressert jamais une ancienne page de l'outil
   });
-  return { label: clip.label ?? 'Clipper', url: `${clip.url}?${q}`, title: 'Match complet : ouvrir dans l\'outil de clipping (vidéo, play-by-play, joueuse et zones préremplis, analyse lancée)' };
+  const what = video === g.youtube ? 'Match complet' : `Résumé du club (${video.title})`;
+  return { label: clip.label ?? 'Clipper', url: `${clip.url}?${q}`, title: `${what} : ouvrir dans l'outil de clipping (vidéo, play-by-play, joueuse et zones préremplis, analyse lancée)` };
 }
 
 // Double-double avec les passes (10 ou plus) : second bouton « Clipper passes », même lien avec
