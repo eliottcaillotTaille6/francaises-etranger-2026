@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:15:31.675Z",
+ "updated": "2026-11-29T18:29:23.504Z",
  "season": "2026-27",
  "games": [
   {
@@ -4756,6 +4756,84 @@
    "youtube": null
   },
   {
+   "id": "ESP-2522846",
+   "league": "ESP",
+   "round": 9,
+   "date": "2026-11-28",
+   "tipoff_utc": "2026-11-28T11:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "CASADEMONT ZARAGOZA",
+    "score": 74
+   },
+   "away": {
+    "name": "HOZONO GLOBAL JAIRIS",
+    "score": 69
+   },
+   "played": true,
+   "feb_id": "2522846",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522846"
+   },
+   "competition": "ESP",
+   "lines": {
+    "ornella-bankole": {
+     "player_id": "ornella-bankole",
+     "team": "CASADEMONT ZARAGOZA",
+     "side": "home",
+     "jersey": "3",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 25.7,
+      "pts": 6,
+      "fgm": 2,
+      "fga": 5,
+      "tpm": 0,
+      "tpa": 2,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 6,
+      "reb": 7,
+      "ast": 2,
+      "stl": 0,
+      "blk": 0,
+      "to": 3,
+      "pf": 1
+     }
+    },
+    "marie-mane": {
+     "player_id": "marie-mane",
+     "team": "HOZONO GLOBAL JAIRIS",
+     "side": "away",
+     "jersey": "1",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 20.6,
+      "pts": 8,
+      "fgm": 3,
+      "fga": 8,
+      "tpm": 2,
+      "tpa": 6,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 1,
+      "reb": 3,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 1,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null
+  },
+  {
    "id": "LTU-48",
    "league": "LTU",
    "round": 10,
@@ -5019,84 +5097,6 @@
      "side": "away",
      "status": "absent",
      "stats": null
-    }
-   },
-   "validated": true,
-   "youtube": null
-  },
-  {
-   "id": "ESP-2522846",
-   "league": "ESP",
-   "round": 9,
-   "date": "2026-11-29",
-   "tipoff_utc": "2026-11-29T11:15:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "CASADEMONT ZARAGOZA",
-    "score": 74
-   },
-   "away": {
-    "name": "HOZONO GLOBAL JAIRIS",
-    "score": 69
-   },
-   "played": true,
-   "feb_id": "2522846",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522846"
-   },
-   "competition": "ESP",
-   "lines": {
-    "ornella-bankole": {
-     "player_id": "ornella-bankole",
-     "team": "CASADEMONT ZARAGOZA",
-     "side": "home",
-     "jersey": "3",
-     "starter": false,
-     "status": "played",
-     "stats": {
-      "min": 25.7,
-      "pts": 6,
-      "fgm": 2,
-      "fga": 5,
-      "tpm": 0,
-      "tpa": 2,
-      "ftm": 2,
-      "fta": 2,
-      "oreb": 1,
-      "dreb": 6,
-      "reb": 7,
-      "ast": 2,
-      "stl": 0,
-      "blk": 0,
-      "to": 3,
-      "pf": 1
-     }
-    },
-    "marie-mane": {
-     "player_id": "marie-mane",
-     "team": "HOZONO GLOBAL JAIRIS",
-     "side": "away",
-     "jersey": "1",
-     "starter": false,
-     "status": "played",
-     "stats": {
-      "min": 20.6,
-      "pts": 8,
-      "fgm": 3,
-      "fga": 8,
-      "tpm": 2,
-      "tpa": 6,
-      "ftm": 0,
-      "fta": 0,
-      "oreb": 2,
-      "dreb": 1,
-      "reb": 3,
-      "ast": 0,
-      "stl": 0,
-      "blk": 0,
-      "to": 1,
-      "pf": 2
-     }
     }
    },
    "validated": true,
