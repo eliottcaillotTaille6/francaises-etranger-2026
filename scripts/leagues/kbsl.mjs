@@ -77,7 +77,7 @@ function results(html) {
 export async function video(g) {
   const query = `${g.home.name} ${g.away.name} Kadınlar Basketbol Süper Ligi ${g.round}.Hafta`;
   const html = await fetchText(`https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`, {
-    ttl: 1800, headers: { 'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'en-US,en;q=0.8', Cookie: 'CONSENT=YES+1; SOCS=CAI' },
+    ttl: 300, headers: { 'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'en-US,en;q=0.8', Cookie: 'CONSENT=YES+1; SOCS=CAI' },
   });
   // publiée entre le jour du match et 3 jours après (le même « A - B » existe aussi la saison précédente)
   const since = (Date.now() - Date.parse(`${g.date}T12:00:00Z`)) / 86400000;

@@ -104,7 +104,7 @@ function ageDays(text) {
 export async function video(g) {
   const query = `LMKL ${g.home.name} ${g.away.name}`;
   const html = await fetchText(`https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`, {
-    ttl: 1800, headers: { 'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'en-US,en;q=0.8', Cookie: 'CONSENT=YES+1; SOCS=CAI' },
+    ttl: 300, headers: { 'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'en-US,en;q=0.8', Cookie: 'CONSENT=YES+1; SOCS=CAI' },
   });
   const m = /var ytInitialData = (\{.*?\});<\/script>/s.exec(html);
   if (!m) return null;
