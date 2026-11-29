@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:29:23.504Z",
+ "updated": "2026-11-29T18:34:26.548Z",
  "season": "2026-27",
  "games": [
   {
@@ -5206,7 +5206,12 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=IyatsX_Uvvw",
+    "kind": "full",
+    "title": "Çimsa ÇBK Mersin - Beşiktaş BOA | Halkbank Kadınlar Basketbol Süper Ligi",
+    "channel": "HT Spor (YouTube)"
+   }
   },
   {
    "id": "CZE-546837",
