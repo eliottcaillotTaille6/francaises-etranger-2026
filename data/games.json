@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:03:36.632Z",
+ "updated": "2026-11-29T22:30:46.476Z",
  "season": "2026-27",
  "games": [
   {
@@ -74,7 +74,8 @@
     "title": "DSK Basketball Brandýs - ZVVZ USK Praha (Chance ŽBL, Základní část, 1. kolo)",
     "page": "http://embed.tvcom.cz/9adbbb7d-69c1-4045-91b7-f0cf14687129/",
     "channel": "tvcom.cz"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "TUR-1BA3529",
@@ -147,7 +148,8 @@
     "kind": "full",
     "title": "Fenerbahçe Tarfin - Emlak Konut | Halkbank Kadınlar Basketbol Süper Ligi",
     "channel": "HT Spor (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "CZE-546887",
@@ -207,7 +209,8 @@
     "title": "Basket Ostrava - SBŠ Ostrava (Chance ŽBL, Základní část, 1. kolo)",
     "page": "http://embed.tvcom.cz/3b3ce2c8-f8a6-47aa-810d-18f06007abbc/",
     "channel": "tvcom.cz"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "TUR-1BA3530",
@@ -273,7 +276,8 @@
     "kind": "full",
     "title": "Botaş - Çimsa ÇBK Mersin | Halkbank Kadınlar Basketbol Süper Ligi",
     "channel": "HT Spor (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "TUR-1BA3533",
@@ -332,7 +336,8 @@
     "kind": "full",
     "title": "Beşiktaş BOA vs. Melikgazi Kayseri Basketbol - Halkbank Women's Basketball Super League Week 1",
     "channel": "TBF (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "ESP-2522778",
@@ -365,7 +370,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522779",
@@ -417,7 +423,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522781",
@@ -469,7 +476,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522782",
@@ -521,7 +529,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3536",
@@ -587,7 +596,8 @@
     "kind": "full",
     "title": "Çimsa ÇBK Mersin - OGM Ormanspor | Halkbank Kadınlar Basketbol Süper Ligi",
     "channel": "HT Spor (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "TUR-1BA3538",
@@ -679,7 +689,8 @@
     "kind": "full",
     "title": "Nesibe Aydın Gençlik ve Spor - Fenerbahçe Opet | Halkbank Women's Basketball Super League Week 2",
     "channel": "TBF (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "LTU-3",
@@ -736,7 +747,8 @@
     "kind": "full",
     "title": "LMKL: Vilniaus „Kibirkštis-TOKS“ – Šiaulių „Šiauliai-Vilmers“",
     "channel": "LMKL (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "TUR-1BA3535",
@@ -783,7 +795,8 @@
     "kind": "full",
     "title": "İstanbul Gençlik Spor - Galatasaray Çağdaş Faktoring | Halkbank Kadınlar Basketbol Süper Ligi",
     "channel": "HT Spor (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "CZE-546847",
@@ -857,7 +870,8 @@
     "title": "ZVVZ USK Praha - Basket Ostrava (Chance ŽBL, Základní část, 2. kolo)",
     "page": "http://embed.tvcom.cz/c121cadc-24b0-4c8e-af5f-7e9dfd1649c6/",
     "channel": "tvcom.cz"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "CZE-546855",
@@ -917,7 +931,8 @@
     "title": "SBŠ Ostrava - KARA TRUTNOV (Chance ŽBL, Základní část, 2. kolo)",
     "page": "http://embed.tvcom.cz/e1e318ac-327a-4600-bab5-f5b5cc66d048/",
     "channel": "tvcom.cz"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "LTU-9",
@@ -974,7 +989,8 @@
     "kind": "full",
     "title": "LMKL: Vilniaus „Kibirkštis-TOKS“ –Klaipėdos „Neptūnas-Victoria“",
     "channel": "LMKL (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "CZE-546889",
@@ -1034,7 +1050,8 @@
     "title": "Sokol Hradec Králové - SBŠ Ostrava (Chance ŽBL, Základní část, 3. kolo)",
     "page": "http://embed.tvcom.cz/b2363bb4-f451-4d3c-a016-6306273f1818/",
     "channel": "tvcom.cz"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "CZE-546897",
@@ -1108,7 +1125,8 @@
     "title": "KARA TRUTNOV - ZVVZ USK Praha (Chance ŽBL, Základní část, 3. kolo)",
     "page": "http://embed.tvcom.cz/827737d5-9250-416c-82f4-764a8a8cf429/",
     "channel": "tvcom.cz"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "ESP-2522784",
@@ -1141,7 +1159,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522788",
@@ -1193,7 +1212,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522789",
@@ -1245,7 +1265,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522790",
@@ -1297,7 +1318,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3539",
@@ -1356,7 +1378,8 @@
     "kind": "full",
     "title": "Turgutlu Belediyespor - Beşiktaş BOA | Halkbank Kadınlar Basketbol Süper Ligi",
     "channel": "HT Spor (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "TUR-1BA3540",
@@ -1448,7 +1471,8 @@
     "kind": "full",
     "title": "Fenerbahçe Tarfin – Melikgazi Kayseri Basketbol Halkbank Kadınlar Basketbol Süper Ligi 3.Hafta",
     "channel": "TBF (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "CZE-546865",
@@ -1522,7 +1546,8 @@
     "title": "ZVVZ USK Praha - Sokol Hradec Králové (Chance ŽBL, Základní část, 4. kolo)",
     "page": "http://embed.tvcom.cz/f392bdc4-9c6d-482a-99d7-79d9163aac3b/",
     "channel": "tvcom.cz"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "LTU-11",
@@ -1574,7 +1599,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "CZE-546890",
@@ -1634,7 +1660,8 @@
     "title": "KP Brno - SBŠ Ostrava (Chance ŽBL, Základní část, 13. kolo)",
     "page": "http://embed.tvcom.cz/75d42e4f-a06e-448f-adb1-8b16d02ad6c9/",
     "channel": "tvcom.cz"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "ESP-2522793",
@@ -1693,7 +1720,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522797",
@@ -1745,7 +1773,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522798",
@@ -1797,7 +1826,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3543",
@@ -1877,7 +1907,8 @@
     "kind": "full",
     "title": "Galatasaray Çağdaş Faktoring - Çimsa ÇBK Mersin | Halkbank Kadınlar Basketbol Süper Ligi",
     "channel": "HT Spor (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "ESP-2522799",
@@ -1910,7 +1941,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522802",
@@ -1962,7 +1994,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522803",
@@ -2014,7 +2047,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522806",
@@ -2066,7 +2100,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "LTU-21",
@@ -2123,7 +2158,8 @@
     "kind": "full",
     "title": "LMKL: Vilniaus „Kibirkštis-TOKS“ – Rygos TTT juniores",
     "channel": "LMKL (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "TUR-1BA3545",
@@ -2222,7 +2258,8 @@
     "kind": "full",
     "title": "Beşiktaş BOA - Fenerbahçe Tarfin | Halkbank Kadınlar Basketbol Süper Ligi",
     "channel": "HT Spor (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "TUR-1BA3546",
@@ -2302,7 +2339,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "CZE-546899",
@@ -2395,7 +2433,8 @@
     "title": "KP Brno - ZVVZ USK Praha (Chance ŽBL, Základní část, 5. kolo)",
     "page": "http://embed.tvcom.cz/7218dacd-f0cc-4af4-b4f7-c0684722e586/",
     "channel": "tvcom.cz"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "TUR-1BA3547",
@@ -2442,7 +2481,8 @@
     "kind": "full",
     "title": "Emlak Konut - Galatasaray Çağdaş Faktoring | Halkbank Kadınlar Basketbol Süper Ligi",
     "channel": "HT Spor (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "CZE-546891",
@@ -2502,7 +2542,8 @@
     "title": "Slovanka - SBŠ Ostrava (Chance ŽBL, Základní část, 5. kolo)",
     "page": "http://embed.tvcom.cz/9f7ecb39-87dc-4012-96c7-398b5c890db9/",
     "channel": "tvcom.cz"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "ESP-2522807",
@@ -2554,7 +2595,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522809",
@@ -2587,7 +2629,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522814",
@@ -2665,7 +2708,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3549",
@@ -2738,7 +2782,8 @@
     "kind": "full",
     "title": "Fenerbahçe Tarfin - Turgutlu Belediyespor | Halkbank Kadınlar Basketbol Süper Ligi",
     "channel": "HT Spor (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "TUR-1BA3550",
@@ -2797,7 +2842,8 @@
     "kind": "full",
     "title": "Botaş – Beşiktaş BOA Halkbank Kadınlar Basketbol Süper Ligi 5.Hafta",
     "channel": "TBF (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "LTU-26",
@@ -2849,7 +2895,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3552",
@@ -2896,7 +2943,8 @@
     "kind": "full",
     "title": "Galatasaray Çağdaş Faktoring – Nesibe Aydın Okulları Halkbank Kadınlar Basketbol Süper Ligi 5.Hafta",
     "channel": "TBF (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "CZE-546883",
@@ -2989,7 +3037,8 @@
     "title": "Slovanka - ZVVZ USK Praha (Chance ŽBL, Základní část, 15. kolo)",
     "page": "http://embed.tvcom.cz/c494dc7f-d416-4168-bbd2-ca1e6d057aad/",
     "channel": "tvcom.cz"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "TUR-1BA3555",
@@ -3048,7 +3097,8 @@
     "kind": "full",
     "title": "Beşiktaş BOA – OGM Ormanspor Halkbank Women's Basketball Super League Week 6",
     "channel": "TBF (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "ESP-2522818",
@@ -3081,7 +3131,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522819",
@@ -3159,7 +3210,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522822",
@@ -3211,7 +3263,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3557",
@@ -3296,7 +3349,8 @@
     "kind": "full",
     "title": "Emlak Konut vs. Çimsa ÇBK Mersin – Halkbank Women's Basketball Super League Week 6",
     "channel": "TBF (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "CZE-546901",
@@ -3415,7 +3469,8 @@
     "title": "SBŠ Ostrava - ZVVZ USK Praha (Chance ŽBL, Základní část, 7. kolo)",
     "page": "http://embed.tvcom.cz/85bd8193-515d-41f8-8729-4b6377339538/",
     "channel": "tvcom.cz"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "TUR-1BA3554",
@@ -3476,7 +3531,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522824",
@@ -3509,7 +3565,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522825",
@@ -3561,7 +3618,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522827",
@@ -3613,7 +3671,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522830",
@@ -3665,7 +3724,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "LTU-37",
@@ -3722,7 +3782,8 @@
     "kind": "full",
     "title": "LMKL: Vilniaus „Kibirkštis-TOKS“ – Rygos Stradinio universitetas",
     "channel": "LMKL (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "TUR-1BA3559",
@@ -3795,7 +3856,8 @@
     "kind": "full",
     "title": "Botaş vs. Fenerbahçe Tarfin - Halkbank Women's Basketball Super League Week 7",
     "channel": "TBF (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "TUR-1BA3561",
@@ -3887,7 +3949,8 @@
     "kind": "full",
     "title": "Galatasaray Çağdaş Faktoring - Beşiktaş BOA | Halkbank Kadınlar Basketbol Süper Ligi",
     "channel": "HT Spor (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "TUR-1BA3563",
@@ -3972,7 +4035,8 @@
     "kind": "full",
     "title": "Çimsa ÇBK Mersin - Nesibe Aydın Okulları Halkbank Kadınlar Basketbol Süper Ligi 7.Hafta",
     "channel": "TBF (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "CZE-546902",
@@ -4084,7 +4148,8 @@
     "title": "BK Levhartice Chomutov - ZVVZ USK Praha (Chance ŽBL, Základní část, 8. kolo)",
     "page": "http://embed.tvcom.cz/9a6efe6f-ca2f-47f6-a2a8-c03d4861cb32/",
     "channel": "tvcom.cz"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "TUR-1BA3565",
@@ -4143,7 +4208,8 @@
     "kind": "full",
     "title": "Beşiktaş BOA - İstanbul Gençlik Spor | Halkbank Kadınlar Basketbol Süper Ligi",
     "channel": "HT Spor (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "TUR-1BA3566",
@@ -4209,7 +4275,8 @@
     "kind": "full",
     "title": "Turgutlu Belediyespor - Galatasaray Çağdaş Faktorıng Halkbank Kadınlar Basketbol Süper Ligi 8.Hafta",
     "channel": "TBF (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "CZE-546885",
@@ -4269,7 +4336,8 @@
     "title": "Žabiny Brno - SBŠ Ostrava (Chance ŽBL, Základní část, 8. kolo)",
     "page": "http://embed.tvcom.cz/0b873b2b-ff34-43df-8b18-1d7db75e7fec/",
     "channel": "tvcom.cz"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "TUR-1BA3567",
@@ -4323,7 +4391,8 @@
     "kind": "full",
     "title": "Fenerbahçe Tarfin vs. OGM Ormanspor - Halkbank Women's Basketball Super League Week 8",
     "channel": "TBF (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "ESP-2522831",
@@ -4375,7 +4444,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522833",
@@ -4427,7 +4497,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522834",
@@ -4479,7 +4550,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522836",
@@ -4512,7 +4584,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3564",
@@ -4597,7 +4670,8 @@
     "kind": "full",
     "title": "Melikgazi Basketbol - Çimsa ÇBK Mersin | Halkbank Kadınlar Basketbol Süper Ligi",
     "channel": "HT Spor (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "LTU-44",
@@ -4649,7 +4723,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522840",
@@ -4701,7 +4776,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522844",
@@ -4753,7 +4829,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522846",
@@ -4831,7 +4908,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "LTU-48",
@@ -4888,7 +4966,8 @@
     "kind": "full",
     "title": "LMKL: Kauno „Aistės-LSMU“ – Vilniaus „Kibirkštis-TOKS“",
     "channel": "LMKL (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "TUR-1BA3570",
@@ -5013,7 +5092,8 @@
     "kind": "full",
     "title": "Galatasaray Çağdaş Faktoring - Fenerbahçe Tarfin | Halkbank Kadınlar Basketbol Süper Ligi",
     "channel": "HT Spor (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "CZE-546894",
@@ -5100,7 +5180,8 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3572",
@@ -5211,7 +5292,8 @@
     "kind": "full",
     "title": "Çimsa ÇBK Mersin - Beşiktaş BOA | Halkbank Kadınlar Basketbol Süper Ligi",
     "channel": "HT Spor (YouTube)"
-   }
+   },
+   "highlights": null
   },
   {
    "id": "CZE-546837",
@@ -5265,7 +5347,13 @@
     }
    },
    "validated": true,
-   "youtube": null
+   "youtube": null,
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=Gjp_1fkNiSM",
+    "kind": "highlights",
+    "title": "Review: SBŠ Ostrava vs. DSK Basketball Brandýs",
+    "channel": "SBŠ Ostrava (YouTube)"
+   }
   },
   {
    "id": "ESP-2522850",
@@ -5290,7 +5378,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522852",
@@ -5315,7 +5404,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522854",
@@ -5340,7 +5430,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3577",
@@ -5365,7 +5456,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3578",
@@ -5390,7 +5482,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "LTU-53",
@@ -5415,7 +5508,8 @@
    "competition": "LTU",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3576",
@@ -5440,7 +5534,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "CZE-546838",
@@ -5467,7 +5562,8 @@
    "competition": "CZE",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "CZE-546846",
@@ -5494,7 +5590,8 @@
    "competition": "CZE",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3575",
@@ -5519,7 +5616,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522856",
@@ -5544,7 +5642,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522857",
@@ -5569,7 +5668,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522861",
@@ -5594,7 +5694,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "CZE-546896",
@@ -5621,7 +5722,8 @@
    "competition": "CZE",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "CZE-546888",
@@ -5648,7 +5750,8 @@
    "competition": "CZE",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "LTU-33",
@@ -5673,7 +5776,8 @@
    "competition": "LTU",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3581",
@@ -5698,7 +5802,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "CZE-546856",
@@ -5725,7 +5830,8 @@
    "competition": "CZE",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522865",
@@ -5750,7 +5856,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522866",
@@ -5775,7 +5882,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522868",
@@ -5800,7 +5908,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522869",
@@ -5825,7 +5934,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3583",
@@ -5850,7 +5960,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3579",
@@ -5875,7 +5986,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "LTU-178",
@@ -5900,7 +6012,8 @@
    "competition": "LTU",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "CZE-546864",
@@ -5927,7 +6040,8 @@
    "competition": "CZE",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "CZE-546898",
@@ -5954,7 +6068,8 @@
    "competition": "CZE",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522872",
@@ -5979,7 +6094,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522875",
@@ -6004,7 +6120,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522876",
@@ -6029,7 +6146,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522878",
@@ -6054,7 +6172,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3586",
@@ -6079,7 +6198,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3587",
@@ -6104,7 +6224,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "CZE-546873",
@@ -6131,7 +6252,8 @@
    "competition": "CZE",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3584",
@@ -6156,7 +6278,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "LTU-183",
@@ -6181,7 +6304,8 @@
    "competition": "LTU",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522879",
@@ -6206,7 +6330,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522881",
@@ -6231,7 +6356,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522882",
@@ -6256,7 +6382,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522885",
@@ -6281,7 +6408,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "LTU-186",
@@ -6306,7 +6434,8 @@
    "competition": "LTU",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522888",
@@ -6331,7 +6460,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522891",
@@ -6356,7 +6486,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522893",
@@ -6381,7 +6512,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522894",
@@ -6406,7 +6538,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3591",
@@ -6431,7 +6564,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3593",
@@ -6456,7 +6590,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3590",
@@ -6481,7 +6616,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3598",
@@ -6506,7 +6642,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "CZE-546892",
@@ -6532,7 +6669,8 @@
    "competition": "CZE",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522899",
@@ -6557,7 +6695,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522900",
@@ -6582,7 +6721,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522901",
@@ -6607,7 +6747,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522902",
@@ -6632,7 +6773,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "LTU-190",
@@ -6657,7 +6799,8 @@
    "competition": "LTU",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3595",
@@ -6682,7 +6825,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3594",
@@ -6707,7 +6851,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "CZE-546893",
@@ -6733,7 +6878,8 @@
    "competition": "CZE",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522904",
@@ -6758,7 +6904,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522907",
@@ -6783,7 +6930,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522909",
@@ -6808,7 +6956,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522910",
@@ -6833,7 +6982,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "LTU-193",
@@ -6858,7 +7008,8 @@
    "competition": "LTU",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3600",
@@ -6883,7 +7034,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3602",
@@ -6908,7 +7060,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "CZE-546874",
@@ -6934,7 +7087,8 @@
    "competition": "CZE",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3601",
@@ -6959,7 +7113,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "CZE-546882",
@@ -6985,7 +7140,8 @@
    "competition": "CZE",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522912",
@@ -7010,7 +7166,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522915",
@@ -7035,7 +7192,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522917",
@@ -7060,7 +7218,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522918",
@@ -7085,7 +7244,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3607",
@@ -7110,7 +7270,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "CZE-546900",
@@ -7137,7 +7298,8 @@
    "competition": "CZE",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3604",
@@ -7162,7 +7324,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "LTU-199",
@@ -7187,7 +7350,8 @@
    "competition": "LTU",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3605",
@@ -7212,7 +7376,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "CZE-546910",
@@ -7238,7 +7403,8 @@
    "competition": "CZE",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "LTU-206",
@@ -7263,7 +7429,8 @@
    "competition": "LTU",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522920",
@@ -7288,7 +7455,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522925",
@@ -7313,7 +7481,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522926",
@@ -7338,7 +7507,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3609",
@@ -7363,7 +7533,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3610",
@@ -7388,7 +7559,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3612",
@@ -7413,7 +7585,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "CZE-546911",
@@ -7439,7 +7612,8 @@
    "competition": "CZE",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "LTU-210",
@@ -7464,7 +7638,8 @@
    "competition": "LTU",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "CZE-546828",
@@ -7490,7 +7665,8 @@
    "competition": "CZE",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522929",
@@ -7515,7 +7691,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522930",
@@ -7540,7 +7717,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522931",
@@ -7565,7 +7743,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522934",
@@ -7590,7 +7769,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3614",
@@ -7615,7 +7795,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "LTU-216",
@@ -7640,7 +7821,8 @@
    "competition": "LTU",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3618",
@@ -7665,7 +7847,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "CZE-546829",
@@ -7691,7 +7874,8 @@
    "competition": "CZE",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3616",
@@ -7716,7 +7900,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522936",
@@ -7741,7 +7926,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522940",
@@ -7766,7 +7952,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522942",
@@ -7791,7 +7978,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3621",
@@ -7816,7 +8004,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3619",
@@ -7841,7 +8030,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3622",
@@ -7866,7 +8056,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "CZE-546886",
@@ -7892,7 +8083,8 @@
    "competition": "CZE",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3620",
@@ -7917,7 +8109,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3625",
@@ -7942,7 +8135,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522944",
@@ -7967,7 +8161,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522949",
@@ -7992,7 +8187,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522950",
@@ -8017,7 +8213,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3627",
@@ -8042,7 +8239,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522952",
@@ -8067,7 +8265,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522953",
@@ -8092,7 +8291,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522957",
@@ -8117,7 +8317,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3630",
@@ -8142,7 +8343,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3633",
@@ -8167,7 +8369,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3631",
@@ -8192,7 +8395,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3632",
@@ -8217,7 +8421,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "LTU-229",
@@ -8242,7 +8447,8 @@
    "competition": "LTU",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522975",
@@ -8267,7 +8473,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522980",
@@ -8292,7 +8499,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522982",
@@ -8317,7 +8525,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3636",
@@ -8342,7 +8551,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3634",
@@ -8367,7 +8577,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "TUR-1BA3638",
@@ -8392,7 +8603,8 @@
    "competition": "TUR",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522969",
@@ -8417,7 +8629,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522972",
@@ -8442,7 +8655,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522973",
@@ -8467,7 +8681,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522974",
@@ -8492,7 +8707,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522960",
@@ -8517,7 +8733,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522962",
@@ -8542,7 +8759,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522963",
@@ -8567,7 +8785,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522966",
@@ -8592,7 +8811,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522984",
@@ -8617,7 +8837,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522986",
@@ -8642,7 +8863,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522989",
@@ -8667,7 +8889,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522990",
@@ -8692,7 +8915,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522991",
@@ -8717,7 +8941,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522992",
@@ -8742,7 +8967,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522996",
@@ -8767,7 +8993,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522998",
@@ -8792,7 +9019,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2522999",
@@ -8817,7 +9045,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2523002",
@@ -8842,7 +9071,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2523004",
@@ -8867,7 +9097,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2523009",
@@ -8892,7 +9123,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2523011",
@@ -8917,7 +9149,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2523013",
@@ -8942,7 +9175,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   },
   {
    "id": "ESP-2523014",
@@ -8967,7 +9201,8 @@
    "competition": "ESP",
    "lines": {},
    "validated": false,
-   "youtube": null
+   "youtube": null,
+   "highlights": null
   }
  ]
 }
