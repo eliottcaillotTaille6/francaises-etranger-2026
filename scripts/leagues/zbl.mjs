@@ -3,6 +3,7 @@
 // LiveStats (CBFFE) et le lecteur tvcom.cz du match. Vidéo : l'API publique du lecteur tvcom (celle que la page du
 // lecteur appelle) donne le flux du match, en accès libre une fois diffusé (« archive »).
 import { fetchText, fetchJSON } from '../lib/http.mjs';
+import * as ytapi from '../lib/ytapi.mjs';
 import { sheetUrl, norm } from '../lib/genius.mjs';
 
 export const code = 'CZE';
@@ -74,7 +75,7 @@ export async function video(g) {
 // Chaînes vérifiées le 29/11/2026 : SBŠ Ostrava publie « Review: SBŠ Ostrava vs. <adversaire> » après chaque match ;
 // ZVVZ USK Praha (@zvvzuskpraha4497) ne publie pas de résumés de match.
 const CLUB_CHANNELS = {
-  'SBŠ Ostrava': { channel: '@sbsostrava1999', title: /^Review:/i },
+  'SBŠ Ostrava': { channel: '@sbsostrava1999', id: 'UCSTOgxVzCaMfXJoOOYs78Ow', title: /^Review:/i },
 };
 const UA = { 'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'en-US,en;q=0.8', Cookie: 'CONSENT=YES+1; SOCS=CAI' };
 const GENERIC = new Set(['BASKETBALL', 'BASKET', 'ZVVZ', 'SBS', 'CHANCE', 'REVIEW', 'ZENY']);
@@ -116,9 +117,13 @@ export async function highlights(g) {
   const clubs = [...new Set(Object.values(g.lines ?? {}).map((l) => l.team))].filter((t) => CLUB_CHANNELS[t]);
   const since = (Date.now() - Date.parse(`${g.date}T12:00:00Z`)) / 86400000;
   for (const club of clubs) {
-    const { channel, title } = CLUB_CHANNELS[club];
+    const { channel, id, title } = CLUB_CHANNELS[club];
     const opponent = club === g.home.name ? g.away.name : g.home.name;
-    const hit = (await channelVideos(channel)).find((v) => title.test(v.title) && mentions(v.title, opponent)
+    const vids = ytapi.hasApi() && id   // API YouTube : vidéos du club des 10 derniers jours
+      ? (await ytapi.channelVideos(id, `${new Date(Date.now() - 10 * 86400000).toISOString().slice(0, 10)}T00:00:00Z`))
+        .map((v) => ({ ...v, age: { min: v.age_days, max: v.age_days } }))
+      : await channelVideos(channel);
+    const hit = vids.find((v) => title.test(v.title) && mentions(v.title, opponent)
       && v.age && v.age.max >= since - 1 && v.age.min <= since + 3);
     if (hit) return { url: `https://www.youtube.com/watch?v=${hit.id}`, kind: 'highlights', title: hit.title, channel: `${club} (YouTube)` };
   }

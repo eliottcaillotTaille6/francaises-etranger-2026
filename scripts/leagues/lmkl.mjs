@@ -7,6 +7,7 @@
 // - Vidéo : chaîne YouTube de la ligue (« LMKL: Domicile – Extérieur »), en pratique les matchs à domicile des
 //   grands clubs ; retenue si les deux équipes sont dans le titre (domicile en premier) et qu'elle est publiée dans
 //   les jours du match.
+import * as ytapi from '../lib/ytapi.mjs';
 import { fetchText } from '../lib/http.mjs';
 import { norm } from '../lib/genius.mjs';
 
@@ -103,12 +104,16 @@ function ageDays(text) {
 
 export async function video(g) {
   const query = `LMKL ${g.home.name} ${g.away.name}`;
-  const html = await fetchText(`https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`, {
+  const viaApi = ytapi.hasApi();   // API YouTube : vidéos de la chaîne LMKL des 10 derniers jours
+  const html = viaApi ? '' : await fetchText(`https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`, {
     ttl: 300, headers: { 'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'en-US,en;q=0.8', Cookie: 'CONSENT=YES+1; SOCS=CAI' },
   });
-  const m = /var ytInitialData = (\{.*?\});<\/script>/s.exec(html);
-  if (!m) return null;
-  const vids = [];
+  const m = viaApi ? null : /var ytInitialData = (\{.*?\});<\/script>/s.exec(html);
+  if (!m && !viaApi) return null;
+  const vids = viaApi
+    ? (await ytapi.channelVideos('UCabAC2dAifpseXOnwiHq6Bw', `${new Date(Date.now() - 10 * 86400000).toISOString().slice(0, 10)}T00:00:00Z`))
+      .map((v) => ({ ...v, channel: CHANNEL, age: { min: v.age_days, max: v.age_days } }))
+    : [];
   const walk = (o) => {
     if (Array.isArray(o)) return o.forEach(walk);
     if (!o || typeof o !== 'object') return;
@@ -121,7 +126,7 @@ export async function video(g) {
     }
     Object.values(o).forEach(walk);
   };
-  walk(JSON.parse(m[1]));
+  if (m) walk(JSON.parse(m[1]));
   const since = (Date.now() - Date.parse(`${g.date}T12:00:00Z`)) / 86400000;
   const hit = vids.find((v) => {
     if (v.channel !== CHANNEL || !(v.duration_s >= 45 * 60) || !/^LMKL:/i.test(v.title)) return false;

@@ -6,6 +6,9 @@
 //   les deux équipes (domicile en premier), la compétition, la journée pour TBF, et publiée dans les jours du match.
 import fs from 'node:fs';
 import { fetchText } from '../lib/http.mjs';
+import * as ytapi from '../lib/ytapi.mjs';
+
+const CHANNEL_IDS = { TBF: 'UC0BH4JA92bO7AOtqOWBNqdg', 'HT Spor': 'UCK3mI2lsk3LSo8PBUc8JTSw' };   // API YouTube
 import { sheetUrl, norm } from '../lib/genius.mjs';
 
 export const code = 'TUR';
@@ -76,7 +79,9 @@ function results(html) {
 
 export async function video(g) {
   const query = `${g.home.name} ${g.away.name} Kadınlar Basketbol Süper Ligi ${g.round}.Hafta`;
-  const html = await fetchText(`https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`, {
+  // API YouTube : vidéos des chaînes TBF et HT Spor des 10 derniers jours (titres complets, durées exactes)
+  const viaApi = ytapi.hasApi();
+  const html = viaApi ? '' : await fetchText(`https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`, {
     ttl: 300, headers: { 'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'en-US,en;q=0.8', Cookie: 'CONSENT=YES+1; SOCS=CAI' },
   });
   // publiée entre le jour du match et 3 jours après (le même « A - B » existe aussi la saison précédente)
@@ -108,6 +113,17 @@ export async function video(g) {
     return t ? { ...v, title: t.replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"') } : v;
   };
   let hit = null;
+  if (viaApi) {
+    const since = `${new Date(Date.now() - 10 * 86400000).toISOString().slice(0, 10)}T00:00:00Z`;
+    for (const [channel, id] of Object.entries(CHANNEL_IDS)) {
+      for (const v of await ytapi.channelVideos(id, since)) {
+        const c = { ...v, channel, age: { min: v.age_days, max: v.age_days } };
+        if (ok(c)) { hit = c; break; }
+      }
+      if (hit) break;
+    }
+    return hit ? { url: `https://www.youtube.com/watch?v=${hit.id}`, kind: 'full', title: hit.title, channel: `${hit.channel} (YouTube)` } : null;
+  }
   for (const v of results(html).slice(0, 8)) {
     if (!['TBF', 'HT Spor'].includes(v.channel)) continue;
     const c = await full(v);
