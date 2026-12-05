@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:44:26.013Z",
+ "updated": "2026-12-05T17:52:36.395Z",
  "season": "2026-27",
  "games": [
   {
@@ -5572,7 +5572,12 @@
     }
    },
    "validated": true,
-   "youtube": null,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=PBwwWzyxk_E",
+    "kind": "full",
+    "title": "BOTAŞ - Galatasaray Çağdaş Faktoring | Halkbank Kadınlar Basketbol Süper Ligi",
+    "channel": "HT Spor (YouTube)"
+   },
    "highlights": null
   },
   {
@@ -5625,7 +5630,12 @@
     }
    },
    "validated": true,
-   "youtube": null,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=bmSUMBvDzlQ",
+    "kind": "full",
+    "title": "LMKL: Vilniaus „Kibirkštis-TOKS“ – LCC tarptautinis universitetas",
+    "channel": "LMKL (YouTube)"
+   },
    "highlights": null
   },
   {
@@ -5706,7 +5716,12 @@
     }
    },
    "validated": true,
-   "youtube": null,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=w5UKhxTVS14",
+    "kind": "full",
+    "title": "Turgutlu Belediyespor - Çimsa ÇBK Mersin Halkbank Kadınlar Basketbol Süper Ligi 10.Hafta",
+    "channel": "TBF (YouTube)"
+   },
    "highlights": null
   },
   {
