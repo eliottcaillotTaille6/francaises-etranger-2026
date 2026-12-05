@@ -2,10 +2,12 @@ name: Mise à jour
 
 on:
   schedule:
-    # Dimanche 23 h et lundi 8 h (heure de Paris), après les matchs du week-end.
+    # Samedi 20 h, dimanche 23 h et lundi 8 h (heure de Paris), après les matchs du week-end.
     # Lancement normal : par le Mac de l'éditeur (agent com.clipspaniers.prefetch-etranger), ponctuel ; ces horaires
     # GitHub (souvent en retard) restent en secours. Deux horaires UTC par créneau (heure d'été / d'hiver), le job
     # « gate » ne garde que le bon.
+    - cron: "0 18 * * 6"
+    - cron: "0 19 * * 6"
     - cron: "0 21 * * 0"
     - cron: "0 22 * * 0"
     - cron: "0 6 * * 1"
@@ -36,7 +38,7 @@ jobs:
           run=true
           if [ "${{ github.event_name }}" = "schedule" ]; then
             case "${{ github.event.schedule }}|$zone" in
-              "0 21 * * 0|CEST"|"0 22 * * 0|CET"|"0 6 * * 1|CEST"|"0 7 * * 1|CET") run=true ;;
+              "0 18 * * 6|CEST"|"0 19 * * 6|CET"|"0 21 * * 0|CEST"|"0 22 * * 0|CET"|"0 6 * * 1|CEST"|"0 7 * * 1|CET") run=true ;;
               *) run=false ;;
             esac
           fi
