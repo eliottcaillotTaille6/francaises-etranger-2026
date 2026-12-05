@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:17:39.185Z",
+ "updated": "2026-12-05T17:40:11.347Z",
  "season": "2026-27",
  "games": [
   {
@@ -5447,22 +5447,51 @@
    "tipoff_utc": "2026-12-05T11:00:00.000Z",
    "home": {
     "name": "FENERBAHÇE TARFİN",
-    "score": null
+    "score": 96
    },
    "away": {
     "name": "İSTANBUL GENÇLİK SPOR",
-    "score": null
+    "score": 76
    },
-   "played": false,
-   "genius_id": null,
+   "played": true,
+   "genius_id": 2963394,
    "genius_code": "TBF",
    "tv": "Youtube / TBF TV",
    "venue": "Fenerbahçe Metro Enerji Spor Salonu",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2963394/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
+   "lines": {
+    "leila-lacan": {
+     "player_id": "leila-lacan",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    },
+    "nell-angloma": {
+     "player_id": "nell-angloma",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    },
+    "tima-pouye": {
+     "player_id": "tima-pouye",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=adpEdTsrBCo",
+    "kind": "full",
+    "title": "Fenerbahçe Tarfin - İstanbul Gençlik Spor Halkbank Kadınlar Basketbol Süper Ligi 10.Hafta",
+    "channel": "TBF (YouTube)"
+   },
    "highlights": null
   },
   {
@@ -5473,21 +5502,57 @@
    "tipoff_utc": "2026-12-05T11:00:00.000Z",
    "home": {
     "name": "BOTAŞ",
-    "score": null
+    "score": 67
    },
    "away": {
     "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
-    "score": null
+    "score": 97
    },
-   "played": false,
-   "genius_id": null,
+   "played": true,
+   "genius_id": 2963395,
    "genius_code": "TBF",
    "tv": "HT SPOR",
    "venue": "Sincan Spor Salonu",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2963395/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
+   "lines": {
+    "marine-fauthoux": {
+     "player_id": "marine-fauthoux",
+     "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
+     "side": "away",
+     "jersey": "4",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 21.4,
+      "pts": 4,
+      "fgm": 2,
+      "fga": 6,
+      "tpm": 0,
+      "tpa": 3,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 3,
+      "reb": 3,
+      "ast": 7,
+      "stl": 2,
+      "blk": 1,
+      "to": 2,
+      "pf": 2
+     }
+    },
+    "janelle-salaun": {
+     "player_id": "janelle-salaun",
+     "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
    "youtube": null,
    "highlights": null
   },
@@ -5552,21 +5617,76 @@
    "tipoff_utc": "2026-12-05T15:00:00.000Z",
    "home": {
     "name": "TURGUTLU BELEDİYESPOR",
-    "score": null
+    "score": 34
    },
    "away": {
     "name": "ÇİMSA ÇBK MERSİN",
-    "score": null
+    "score": 89
    },
-   "played": false,
-   "genius_id": null,
+   "played": true,
+   "genius_id": 2963396,
    "genius_code": "TBF",
    "tv": "Youtube / TBF TV",
    "venue": "Yıldırım Beyazıt Spor Salonu",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2963396/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
+   "lines": {
+    "kariata-diaby": {
+     "player_id": "kariata-diaby",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "away",
+     "jersey": "29",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 28.3,
+      "pts": 25,
+      "fgm": 11,
+      "fga": 17,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 3,
+      "fta": 4,
+      "oreb": 7,
+      "dreb": 9,
+      "reb": 16,
+      "ast": 2,
+      "stl": 2,
+      "blk": 0,
+      "to": 0,
+      "pf": 2
+     }
+    },
+    "carla-leite": {
+     "player_id": "carla-leite",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "away",
+     "jersey": "0",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 24.7,
+      "pts": 20,
+      "fgm": 5,
+      "fga": 12,
+      "tpm": 2,
+      "tpa": 4,
+      "ftm": 8,
+      "fta": 8,
+      "oreb": 2,
+      "dreb": 2,
+      "reb": 4,
+      "ast": 7,
+      "stl": 2,
+      "blk": 0,
+      "to": 1,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
    "youtube": null,
    "highlights": null
   },
