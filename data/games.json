@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:52:36.395Z",
+ "updated": "2026-12-05T19:04:37.364Z",
  "season": "2026-27",
  "games": [
   {
@@ -5388,32 +5388,6 @@
    "highlights": null
   },
   {
-   "id": "ESP-2522852",
-   "league": "ESP",
-   "round": 10,
-   "date": "2026-12-05",
-   "tipoff_utc": "2026-12-05T11:00:00.000Z",
-   "time_unknown": true,
-   "home": {
-    "name": "MEINS AVENIDA",
-    "score": null
-   },
-   "away": {
-    "name": "INNOVA-TSN LEGANÉS",
-    "score": null
-   },
-   "played": false,
-   "feb_id": "2522852",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522852"
-   },
-   "competition": "ESP",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
-   "highlights": null
-  },
-  {
    "id": "ESP-2522854",
    "league": "ESP",
    "round": 10,
@@ -5722,6 +5696,59 @@
     "title": "Turgutlu Belediyespor - Çimsa ÇBK Mersin Halkbank Kadınlar Basketbol Süper Ligi 10.Hafta",
     "channel": "TBF (YouTube)"
    },
+   "highlights": null
+  },
+  {
+   "id": "ESP-2522852",
+   "league": "ESP",
+   "round": 10,
+   "date": "2026-12-05",
+   "tipoff_utc": "2026-12-05T16:00:00.000Z",
+   "time_unknown": false,
+   "home": {
+    "name": "MEINS AVENIDA",
+    "score": 75
+   },
+   "away": {
+    "name": "INNOVA-TSN LEGANÉS",
+    "score": 68
+   },
+   "played": true,
+   "feb_id": "2522852",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522852"
+   },
+   "competition": "ESP",
+   "lines": {
+    "sara-roumy": {
+     "player_id": "sara-roumy",
+     "team": "MEINS AVENIDA",
+     "side": "home",
+     "jersey": "9",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 28.7,
+      "pts": 6,
+      "fgm": 2,
+      "fga": 7,
+      "tpm": 0,
+      "tpa": 4,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 2,
+      "reb": 2,
+      "ast": 1,
+      "stl": 1,
+      "blk": 1,
+      "to": 1,
+      "pf": 0
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
    "highlights": null
   },
   {
