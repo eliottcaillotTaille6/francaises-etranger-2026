@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:40:11.347Z",
+ "updated": "2026-12-05T17:44:26.013Z",
  "season": "2026-27",
  "games": [
   {
@@ -5548,11 +5548,30 @@
      "player_id": "janelle-salaun",
      "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
      "side": "away",
-     "status": "absent",
-     "stats": null
+     "jersey": "13",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 19.5,
+      "pts": 20,
+      "fgm": 7,
+      "fga": 8,
+      "tpm": 6,
+      "tpa": 7,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 3,
+      "reb": 5,
+      "ast": 2,
+      "stl": 1,
+      "blk": 0,
+      "to": 2,
+      "pf": 0
+     }
     }
    },
-   "validated": false,
+   "validated": true,
    "youtube": null,
    "highlights": null
   },
