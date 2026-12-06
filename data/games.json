@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:47:52.444Z",
+ "updated": "2026-12-06T22:05:36.259Z",
  "season": "2026-27",
  "games": [
   {
@@ -5362,32 +5362,6 @@
    }
   },
   {
-   "id": "ESP-2522850",
-   "league": "ESP",
-   "round": 10,
-   "date": "2026-12-05",
-   "tipoff_utc": "2026-12-05T11:00:00.000Z",
-   "time_unknown": true,
-   "home": {
-    "name": "HOZONO GLOBAL JAIRIS",
-    "score": null
-   },
-   "away": {
-    "name": "DURÁN MAQUINARIA ENSINO",
-    "score": null
-   },
-   "played": false,
-   "feb_id": "2522850",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522850"
-   },
-   "competition": "ESP",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
-   "highlights": null
-  },
-  {
    "id": "ESP-2522852",
    "league": "ESP",
    "round": 10,
@@ -5437,32 +5411,6 @@
     }
    },
    "validated": true,
-   "youtube": null,
-   "highlights": null
-  },
-  {
-   "id": "ESP-2522854",
-   "league": "ESP",
-   "round": 10,
-   "date": "2026-12-05",
-   "tipoff_utc": "2026-12-05T11:00:00.000Z",
-   "time_unknown": true,
-   "home": {
-    "name": "CASADEMONT ZARAGOZA",
-    "score": null
-   },
-   "away": {
-    "name": "SPAR GIRONA",
-    "score": null
-   },
-   "played": false,
-   "feb_id": "2522854",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522854"
-   },
-   "competition": "ESP",
-   "lines": {},
-   "validated": false,
    "youtube": null,
    "highlights": null
   },
@@ -5853,13 +5801,13 @@
    "tipoff_utc": "2026-12-06T09:30:00.000Z",
    "home": {
     "name": "SBŠ Ostrava",
-    "score": null
+    "score": 95
    },
    "away": {
     "name": "Basket Ostrava",
-    "score": null
+    "score": 77
    },
-   "played": false,
+   "played": true,
    "genius_id": 2953343,
    "genius_code": "CBFFE",
    "tvcom": "c0e50d0e-fba6-46ae-b53b-bd3105a8c8d4",
@@ -5868,8 +5816,167 @@
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2953343/"
    },
    "competition": "CZE",
-   "lines": {},
-   "validated": false,
+   "lines": {
+    "marina-ewodo": {
+     "player_id": "marina-ewodo",
+     "team": "SBŠ Ostrava",
+     "side": "home",
+     "jersey": "14",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 28.1,
+      "pts": 17,
+      "fgm": 6,
+      "fga": 9,
+      "tpm": 2,
+      "tpa": 3,
+      "ftm": 3,
+      "fta": 4,
+      "oreb": 4,
+      "dreb": 6,
+      "reb": 10,
+      "ast": 1,
+      "stl": 3,
+      "blk": 0,
+      "to": 4,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "ESP-2522850",
+   "league": "ESP",
+   "round": 10,
+   "date": "2026-12-06",
+   "tipoff_utc": "2026-12-06T11:00:00.000Z",
+   "time_unknown": false,
+   "home": {
+    "name": "HOZONO GLOBAL JAIRIS",
+    "score": 84
+   },
+   "away": {
+    "name": "DURÁN MAQUINARIA ENSINO",
+    "score": 64
+   },
+   "played": true,
+   "feb_id": "2522850",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522850"
+   },
+   "competition": "ESP",
+   "lines": {
+    "marie-mane": {
+     "player_id": "marie-mane",
+     "team": "HOZONO GLOBAL JAIRIS",
+     "side": "home",
+     "jersey": "1",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 18.7,
+      "pts": 15,
+      "fgm": 4,
+      "fga": 6,
+      "tpm": 4,
+      "tpa": 6,
+      "ftm": 3,
+      "fta": 3,
+      "oreb": 1,
+      "dreb": 1,
+      "reb": 2,
+      "ast": 1,
+      "stl": 0,
+      "blk": 0,
+      "to": 3,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "ESP-2522854",
+   "league": "ESP",
+   "round": 10,
+   "date": "2026-12-06",
+   "tipoff_utc": "2026-12-06T11:15:00.000Z",
+   "time_unknown": false,
+   "home": {
+    "name": "CASADEMONT ZARAGOZA",
+    "score": 89
+   },
+   "away": {
+    "name": "SPAR GIRONA",
+    "score": 84
+   },
+   "played": true,
+   "feb_id": "2522854",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522854"
+   },
+   "competition": "ESP",
+   "lines": {
+    "ornella-bankole": {
+     "player_id": "ornella-bankole",
+     "team": "CASADEMONT ZARAGOZA",
+     "side": "home",
+     "jersey": "3",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 18.3,
+      "pts": 5,
+      "fgm": 1,
+      "fga": 4,
+      "tpm": 1,
+      "tpa": 2,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 1,
+      "pf": 2
+     }
+    },
+    "axelle-merceron": {
+     "player_id": "axelle-merceron",
+     "team": "SPAR GIRONA",
+     "side": "away",
+     "jersey": "44",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 30.3,
+      "pts": 9,
+      "fgm": 3,
+      "fga": 7,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 3,
+      "fta": 4,
+      "oreb": 3,
+      "dreb": 5,
+      "reb": 8,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 1,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
    "youtube": null,
    "highlights": null
   },
@@ -5881,22 +5988,56 @@
    "tipoff_utc": "2026-12-06T14:00:00.000Z",
    "home": {
     "name": "BEŞİKTAŞ BOA",
-    "score": null
+    "score": 63
    },
    "away": {
     "name": "EMLAK KONUT",
-    "score": null
+    "score": 80
    },
-   "played": false,
-   "genius_id": null,
+   "played": true,
+   "genius_id": 2963398,
    "genius_code": "TBF",
    "tv": "Youtube / TBF TV",
    "venue": "Beşiktaş Akatlar Spor Kompleksi",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2963398/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
+   "lines": {
+    "marieme-badiane": {
+     "player_id": "marieme-badiane",
+     "team": "BEŞİKTAŞ BOA",
+     "side": "home",
+     "jersey": "25",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 30.5,
+      "pts": 18,
+      "fgm": 6,
+      "fga": 12,
+      "tpm": 2,
+      "tpa": 4,
+      "ftm": 4,
+      "fta": 5,
+      "oreb": 2,
+      "dreb": 4,
+      "reb": 6,
+      "ast": 4,
+      "stl": 0,
+      "blk": 2,
+      "to": 2,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=UcHb5rE3yOM",
+    "kind": "full",
+    "title": "Beşiktaş BOA - Emlak Konut Halkbank Kadınlar Basketbol Süper Ligi 10.Hafta",
+    "channel": "TBF (YouTube)"
+   },
    "highlights": null
   },
   {
@@ -6940,11 +7081,12 @@
     "score": null
    },
    "played": false,
-   "genius_id": null,
+   "genius_id": 2964871,
    "genius_code": "CBFFE",
    "tvcom": "993252b1-47c9-4782-8397-856d22ca26f2",
    "links": {
-    "game": "https://zbl.basketball/zapas/546892"
+    "game": "https://zbl.basketball/zapas/546892",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2964871/"
    },
    "competition": "CZE",
    "lines": {},
@@ -7713,6 +7855,33 @@
    "highlights": null
   },
   {
+   "id": "CZE-546911",
+   "league": "CZE",
+   "round": 17,
+   "date": "2027-01-22",
+   "tipoff_utc": "2027-01-22T15:00:00.000Z",
+   "home": {
+    "name": "ZVVZ USK Praha",
+    "score": null
+   },
+   "away": {
+    "name": "Levhartice Chomutov",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "CBFFE",
+   "tvcom": "5a2947b4-9c72-4d82-aca6-34a5d0230f00",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546911"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
    "id": "ESP-2522920",
    "league": "ESP",
    "round": 19,
@@ -7863,33 +8032,6 @@
    "venue": "Servet Tazegül Spor Salonu",
    "links": {},
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
-   "highlights": null
-  },
-  {
-   "id": "CZE-546911",
-   "league": "CZE",
-   "round": 17,
-   "date": "2027-01-23",
-   "tipoff_utc": "2027-01-23T15:00:00.000Z",
-   "home": {
-    "name": "ZVVZ USK Praha",
-    "score": null
-   },
-   "away": {
-    "name": "Levhartice Chomutov",
-    "score": null
-   },
-   "played": false,
-   "genius_id": null,
-   "genius_code": "CBFFE",
-   "tvcom": "5a2947b4-9c72-4d82-aca6-34a5d0230f00",
-   "links": {
-    "game": "https://zbl.basketball/zapas/546911"
-   },
-   "competition": "CZE",
    "lines": {},
    "validated": false,
    "youtube": null,
