@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:04:37.364Z",
+ "updated": "2026-12-06T00:47:52.444Z",
  "season": "2026-27",
  "games": [
   {
@@ -5388,6 +5388,59 @@
    "highlights": null
   },
   {
+   "id": "ESP-2522852",
+   "league": "ESP",
+   "round": 10,
+   "date": "2026-12-05",
+   "tipoff_utc": "2026-12-05T11:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "MEINS AVENIDA",
+    "score": 75
+   },
+   "away": {
+    "name": "INNOVA-TSN LEGANÉS",
+    "score": 68
+   },
+   "played": true,
+   "feb_id": "2522852",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522852"
+   },
+   "competition": "ESP",
+   "lines": {
+    "sara-roumy": {
+     "player_id": "sara-roumy",
+     "team": "MEINS AVENIDA",
+     "side": "home",
+     "jersey": "9",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 28.7,
+      "pts": 6,
+      "fgm": 2,
+      "fga": 7,
+      "tpm": 0,
+      "tpa": 4,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 2,
+      "reb": 2,
+      "ast": 1,
+      "stl": 1,
+      "blk": 1,
+      "to": 1,
+      "pf": 0
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": null
+  },
+  {
    "id": "ESP-2522854",
    "league": "ESP",
    "round": 10,
@@ -5699,59 +5752,6 @@
    "highlights": null
   },
   {
-   "id": "ESP-2522852",
-   "league": "ESP",
-   "round": 10,
-   "date": "2026-12-05",
-   "tipoff_utc": "2026-12-05T16:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "MEINS AVENIDA",
-    "score": 75
-   },
-   "away": {
-    "name": "INNOVA-TSN LEGANÉS",
-    "score": 68
-   },
-   "played": true,
-   "feb_id": "2522852",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522852"
-   },
-   "competition": "ESP",
-   "lines": {
-    "sara-roumy": {
-     "player_id": "sara-roumy",
-     "team": "MEINS AVENIDA",
-     "side": "home",
-     "jersey": "9",
-     "starter": true,
-     "status": "played",
-     "stats": {
-      "min": 28.7,
-      "pts": 6,
-      "fgm": 2,
-      "fga": 7,
-      "tpm": 0,
-      "tpa": 4,
-      "ftm": 2,
-      "fta": 2,
-      "oreb": 0,
-      "dreb": 2,
-      "reb": 2,
-      "ast": 1,
-      "stl": 1,
-      "blk": 1,
-      "to": 1,
-      "pf": 0
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null,
-   "highlights": null
-  },
-  {
    "id": "CZE-546838",
    "league": "CZE",
    "round": 10,
@@ -5759,13 +5759,13 @@
    "tipoff_utc": "2026-12-05T18:00:00.000Z",
    "home": {
     "name": "ZVVZ USK Praha",
-    "score": null
+    "score": 96
    },
    "away": {
     "name": "DSK Basketball Brandýs",
-    "score": null
+    "score": 61
    },
-   "played": false,
+   "played": true,
    "genius_id": 2953279,
    "genius_code": "CBFFE",
    "tvcom": "4acc8e21-1de8-48dd-a5d8-a559be88681f",
@@ -5774,9 +5774,75 @@
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2953279/"
    },
    "competition": "CZE",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
+   "lines": {
+    "pauline-astier": {
+     "player_id": "pauline-astier",
+     "team": "ZVVZ USK Praha",
+     "side": "home",
+     "jersey": "18",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 13.4,
+      "pts": 9,
+      "fgm": 3,
+      "fga": 4,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 3,
+      "fta": 5,
+      "oreb": 0,
+      "dreb": 2,
+      "reb": 2,
+      "ast": 6,
+      "stl": 1,
+      "blk": 0,
+      "to": 0,
+      "pf": 1
+     }
+    },
+    "migna-toure": {
+     "player_id": "migna-toure",
+     "team": "ZVVZ USK Praha",
+     "side": "home",
+     "jersey": "28",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 11.9,
+      "pts": 2,
+      "fgm": 1,
+      "fga": 3,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 0,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 2,
+      "reb": 2,
+      "ast": 1,
+      "stl": 2,
+      "blk": 0,
+      "to": 0,
+      "pf": 1
+     }
+    },
+    "aminata-gueye": {
+     "player_id": "aminata-gueye",
+     "team": "ZVVZ USK Praha",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/12/5/268812.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "ZVVZ USK Praha - DSK Basketball Brandýs (Chance ŽBL, Základní část, 10. kolo)",
+    "page": "http://embed.tvcom.cz/4acc8e21-1de8-48dd-a5d8-a559be88681f/",
+    "channel": "tvcom.cz"
+   },
    "highlights": null
   },
   {
