@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:05:36.259Z",
+ "updated": "2026-12-07T03:02:29.516Z",
  "season": "2026-27",
  "games": [
   {
@@ -5362,6 +5362,59 @@
    }
   },
   {
+   "id": "ESP-2522850",
+   "league": "ESP",
+   "round": 10,
+   "date": "2026-12-05",
+   "tipoff_utc": "2026-12-05T11:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "HOZONO GLOBAL JAIRIS",
+    "score": 84
+   },
+   "away": {
+    "name": "DURÁN MAQUINARIA ENSINO",
+    "score": 64
+   },
+   "played": true,
+   "feb_id": "2522850",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522850"
+   },
+   "competition": "ESP",
+   "lines": {
+    "marie-mane": {
+     "player_id": "marie-mane",
+     "team": "HOZONO GLOBAL JAIRIS",
+     "side": "home",
+     "jersey": "1",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 18.7,
+      "pts": 15,
+      "fgm": 4,
+      "fga": 6,
+      "tpm": 4,
+      "tpa": 6,
+      "ftm": 3,
+      "fta": 3,
+      "oreb": 1,
+      "dreb": 1,
+      "reb": 2,
+      "ast": 1,
+      "stl": 0,
+      "blk": 0,
+      "to": 3,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": null
+  },
+  {
    "id": "ESP-2522852",
    "league": "ESP",
    "round": 10,
@@ -5407,6 +5460,85 @@
       "blk": 1,
       "to": 1,
       "pf": 0
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "ESP-2522854",
+   "league": "ESP",
+   "round": 10,
+   "date": "2026-12-05",
+   "tipoff_utc": "2026-12-05T11:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "CASADEMONT ZARAGOZA",
+    "score": 89
+   },
+   "away": {
+    "name": "SPAR GIRONA",
+    "score": 84
+   },
+   "played": true,
+   "feb_id": "2522854",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522854"
+   },
+   "competition": "ESP",
+   "lines": {
+    "ornella-bankole": {
+     "player_id": "ornella-bankole",
+     "team": "CASADEMONT ZARAGOZA",
+     "side": "home",
+     "jersey": "3",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 18.3,
+      "pts": 5,
+      "fgm": 1,
+      "fga": 4,
+      "tpm": 1,
+      "tpa": 2,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 1,
+      "pf": 2
+     }
+    },
+    "axelle-merceron": {
+     "player_id": "axelle-merceron",
+     "team": "SPAR GIRONA",
+     "side": "away",
+     "jersey": "44",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 30.3,
+      "pts": 9,
+      "fgm": 3,
+      "fga": 7,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 3,
+      "fta": 4,
+      "oreb": 3,
+      "dreb": 5,
+      "reb": 8,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 1,
+      "pf": 2
      }
     }
    },
@@ -5840,138 +5972,6 @@
       "stl": 3,
       "blk": 0,
       "to": 4,
-      "pf": 2
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null,
-   "highlights": null
-  },
-  {
-   "id": "ESP-2522850",
-   "league": "ESP",
-   "round": 10,
-   "date": "2026-12-06",
-   "tipoff_utc": "2026-12-06T11:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "HOZONO GLOBAL JAIRIS",
-    "score": 84
-   },
-   "away": {
-    "name": "DURÁN MAQUINARIA ENSINO",
-    "score": 64
-   },
-   "played": true,
-   "feb_id": "2522850",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522850"
-   },
-   "competition": "ESP",
-   "lines": {
-    "marie-mane": {
-     "player_id": "marie-mane",
-     "team": "HOZONO GLOBAL JAIRIS",
-     "side": "home",
-     "jersey": "1",
-     "starter": true,
-     "status": "played",
-     "stats": {
-      "min": 18.7,
-      "pts": 15,
-      "fgm": 4,
-      "fga": 6,
-      "tpm": 4,
-      "tpa": 6,
-      "ftm": 3,
-      "fta": 3,
-      "oreb": 1,
-      "dreb": 1,
-      "reb": 2,
-      "ast": 1,
-      "stl": 0,
-      "blk": 0,
-      "to": 3,
-      "pf": 2
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null,
-   "highlights": null
-  },
-  {
-   "id": "ESP-2522854",
-   "league": "ESP",
-   "round": 10,
-   "date": "2026-12-06",
-   "tipoff_utc": "2026-12-06T11:15:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "CASADEMONT ZARAGOZA",
-    "score": 89
-   },
-   "away": {
-    "name": "SPAR GIRONA",
-    "score": 84
-   },
-   "played": true,
-   "feb_id": "2522854",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522854"
-   },
-   "competition": "ESP",
-   "lines": {
-    "ornella-bankole": {
-     "player_id": "ornella-bankole",
-     "team": "CASADEMONT ZARAGOZA",
-     "side": "home",
-     "jersey": "3",
-     "starter": false,
-     "status": "played",
-     "stats": {
-      "min": 18.3,
-      "pts": 5,
-      "fgm": 1,
-      "fga": 4,
-      "tpm": 1,
-      "tpa": 2,
-      "ftm": 2,
-      "fta": 2,
-      "oreb": 0,
-      "dreb": 1,
-      "reb": 1,
-      "ast": 0,
-      "stl": 0,
-      "blk": 0,
-      "to": 1,
-      "pf": 2
-     }
-    },
-    "axelle-merceron": {
-     "player_id": "axelle-merceron",
-     "team": "SPAR GIRONA",
-     "side": "away",
-     "jersey": "44",
-     "starter": false,
-     "status": "played",
-     "stats": {
-      "min": 30.3,
-      "pts": 9,
-      "fgm": 3,
-      "fga": 7,
-      "tpm": 0,
-      "tpa": 1,
-      "ftm": 3,
-      "fta": 4,
-      "oreb": 3,
-      "dreb": 5,
-      "reb": 8,
-      "ast": 0,
-      "stl": 0,
-      "blk": 0,
-      "to": 1,
       "pf": 2
      }
     }
