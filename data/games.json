@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:14:18.367Z",
+ "updated": "2026-12-12T16:19:32.131Z",
  "season": "2026-27",
  "games": [
   {
@@ -6041,6 +6041,191 @@
    "highlights": null
   },
   {
+   "id": "ESP-2522856",
+   "league": "ESP",
+   "round": 11,
+   "date": "2026-12-09",
+   "tipoff_utc": "2026-12-09T11:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "AZULMARINO MALLORCA PALMA",
+    "score": 97
+   },
+   "away": {
+    "name": "CASADEMONT ZARAGOZA",
+    "score": 91
+   },
+   "played": true,
+   "feb_id": "2522856",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522856"
+   },
+   "competition": "ESP",
+   "lines": {
+    "ornella-bankole": {
+     "player_id": "ornella-bankole",
+     "team": "CASADEMONT ZARAGOZA",
+     "side": "away",
+     "jersey": "3",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 20,
+      "pts": 6,
+      "fgm": 2,
+      "fga": 6,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 2,
+      "reb": 2,
+      "ast": 2,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "ESP-2522857",
+   "league": "ESP",
+   "round": 11,
+   "date": "2026-12-09",
+   "tipoff_utc": "2026-12-09T11:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "SPAR GIRONA",
+    "score": 95
+   },
+   "away": {
+    "name": "MEINS AVENIDA",
+    "score": 75
+   },
+   "played": true,
+   "feb_id": "2522857",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522857"
+   },
+   "competition": "ESP",
+   "lines": {
+    "axelle-merceron": {
+     "player_id": "axelle-merceron",
+     "team": "SPAR GIRONA",
+     "side": "home",
+     "jersey": "44",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 17.3,
+      "pts": 15,
+      "fgm": 7,
+      "fga": 9,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 1,
+      "fta": 1,
+      "oreb": 1,
+      "dreb": 5,
+      "reb": 6,
+      "ast": 1,
+      "stl": 0,
+      "blk": 1,
+      "to": 0,
+      "pf": 1
+     }
+    },
+    "sara-roumy": {
+     "player_id": "sara-roumy",
+     "team": "MEINS AVENIDA",
+     "side": "away",
+     "jersey": "9",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 22.4,
+      "pts": 10,
+      "fgm": 3,
+      "fga": 9,
+      "tpm": 1,
+      "tpa": 4,
+      "ftm": 3,
+      "fta": 3,
+      "oreb": 1,
+      "dreb": 3,
+      "reb": 4,
+      "ast": 3,
+      "stl": 1,
+      "blk": 0,
+      "to": 0,
+      "pf": 1
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "ESP-2522861",
+   "league": "ESP",
+   "round": 11,
+   "date": "2026-12-09",
+   "tipoff_utc": "2026-12-09T11:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "HOZONO GLOBAL JAIRIS",
+    "score": 83
+   },
+   "away": {
+    "name": "IMPULSO 360 ESTEPONA",
+    "score": 62
+   },
+   "played": true,
+   "feb_id": "2522861",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522861"
+   },
+   "competition": "ESP",
+   "lines": {
+    "marie-mane": {
+     "player_id": "marie-mane",
+     "team": "HOZONO GLOBAL JAIRIS",
+     "side": "home",
+     "jersey": "1",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 13.3,
+      "pts": 9,
+      "fgm": 3,
+      "fga": 4,
+      "tpm": 3,
+      "tpa": 4,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 1,
+      "stl": 1,
+      "blk": 0,
+      "to": 1,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": null
+  },
+  {
    "id": "CZE-546896",
    "league": "CZE",
    "round": 11,
@@ -6196,191 +6381,6 @@
    "highlights": null
   },
   {
-   "id": "ESP-2522857",
-   "league": "ESP",
-   "round": 11,
-   "date": "2026-12-09",
-   "tipoff_utc": "2026-12-09T18:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "SPAR GIRONA",
-    "score": 95
-   },
-   "away": {
-    "name": "MEINS AVENIDA",
-    "score": 75
-   },
-   "played": true,
-   "feb_id": "2522857",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522857"
-   },
-   "competition": "ESP",
-   "lines": {
-    "axelle-merceron": {
-     "player_id": "axelle-merceron",
-     "team": "SPAR GIRONA",
-     "side": "home",
-     "jersey": "44",
-     "starter": false,
-     "status": "played",
-     "stats": {
-      "min": 17.3,
-      "pts": 15,
-      "fgm": 7,
-      "fga": 9,
-      "tpm": 0,
-      "tpa": 0,
-      "ftm": 1,
-      "fta": 1,
-      "oreb": 1,
-      "dreb": 5,
-      "reb": 6,
-      "ast": 1,
-      "stl": 0,
-      "blk": 1,
-      "to": 0,
-      "pf": 1
-     }
-    },
-    "sara-roumy": {
-     "player_id": "sara-roumy",
-     "team": "MEINS AVENIDA",
-     "side": "away",
-     "jersey": "9",
-     "starter": true,
-     "status": "played",
-     "stats": {
-      "min": 22.4,
-      "pts": 10,
-      "fgm": 3,
-      "fga": 9,
-      "tpm": 1,
-      "tpa": 4,
-      "ftm": 3,
-      "fta": 3,
-      "oreb": 1,
-      "dreb": 3,
-      "reb": 4,
-      "ast": 3,
-      "stl": 1,
-      "blk": 0,
-      "to": 0,
-      "pf": 1
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null,
-   "highlights": null
-  },
-  {
-   "id": "ESP-2522856",
-   "league": "ESP",
-   "round": 11,
-   "date": "2026-12-09",
-   "tipoff_utc": "2026-12-09T18:30:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "AZULMARINO MALLORCA PALMA",
-    "score": 97
-   },
-   "away": {
-    "name": "CASADEMONT ZARAGOZA",
-    "score": 91
-   },
-   "played": true,
-   "feb_id": "2522856",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522856"
-   },
-   "competition": "ESP",
-   "lines": {
-    "ornella-bankole": {
-     "player_id": "ornella-bankole",
-     "team": "CASADEMONT ZARAGOZA",
-     "side": "away",
-     "jersey": "3",
-     "starter": false,
-     "status": "played",
-     "stats": {
-      "min": 20,
-      "pts": 6,
-      "fgm": 2,
-      "fga": 6,
-      "tpm": 0,
-      "tpa": 0,
-      "ftm": 2,
-      "fta": 2,
-      "oreb": 0,
-      "dreb": 2,
-      "reb": 2,
-      "ast": 2,
-      "stl": 0,
-      "blk": 0,
-      "to": 0,
-      "pf": 2
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null,
-   "highlights": null
-  },
-  {
-   "id": "ESP-2522861",
-   "league": "ESP",
-   "round": 11,
-   "date": "2026-12-09",
-   "tipoff_utc": "2026-12-09T19:00:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "HOZONO GLOBAL JAIRIS",
-    "score": 83
-   },
-   "away": {
-    "name": "IMPULSO 360 ESTEPONA",
-    "score": 62
-   },
-   "played": true,
-   "feb_id": "2522861",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522861"
-   },
-   "competition": "ESP",
-   "lines": {
-    "marie-mane": {
-     "player_id": "marie-mane",
-     "team": "HOZONO GLOBAL JAIRIS",
-     "side": "home",
-     "jersey": "1",
-     "starter": false,
-     "status": "played",
-     "stats": {
-      "min": 13.3,
-      "pts": 9,
-      "fgm": 3,
-      "fga": 4,
-      "tpm": 3,
-      "tpa": 4,
-      "ftm": 0,
-      "fta": 0,
-      "oreb": 0,
-      "dreb": 1,
-      "reb": 1,
-      "ast": 1,
-      "stl": 1,
-      "blk": 0,
-      "to": 1,
-      "pf": 2
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null,
-   "highlights": null
-  },
-  {
    "id": "LTU-33",
    "league": "LTU",
    "round": 7,
@@ -6446,22 +6446,141 @@
    "tipoff_utc": "2026-12-12T11:00:00.000Z",
    "home": {
     "name": "ÇİMSA ÇBK MERSİN",
-    "score": null
+    "score": 81
    },
    "away": {
     "name": "FENERBAHÇE TARFİN",
-    "score": null
+    "score": 89
    },
-   "played": false,
-   "genius_id": null,
+   "played": true,
+   "genius_id": 2963907,
    "genius_code": "TBF",
    "tv": "HT SPOR",
    "venue": "Servet Tazegül Spor Salonu",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2963907/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
+   "lines": {
+    "kariata-diaby": {
+     "player_id": "kariata-diaby",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "home",
+     "jersey": "29",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 26.4,
+      "pts": 16,
+      "fgm": 5,
+      "fga": 9,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 6,
+      "fta": 7,
+      "oreb": 4,
+      "dreb": 4,
+      "reb": 8,
+      "ast": 1,
+      "stl": 1,
+      "blk": 0,
+      "to": 1,
+      "pf": 3
+     }
+    },
+    "carla-leite": {
+     "player_id": "carla-leite",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "home",
+     "jersey": "0",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 31.3,
+      "pts": 18,
+      "fgm": 5,
+      "fga": 13,
+      "tpm": 1,
+      "tpa": 5,
+      "ftm": 7,
+      "fta": 9,
+      "oreb": 1,
+      "dreb": 0,
+      "reb": 1,
+      "ast": 3,
+      "stl": 1,
+      "blk": 0,
+      "to": 3,
+      "pf": 1
+     }
+    },
+    "leila-lacan": {
+     "player_id": "leila-lacan",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "jersey": "71",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 28.4,
+      "pts": 15,
+      "fgm": 6,
+      "fga": 11,
+      "tpm": 1,
+      "tpa": 6,
+      "ftm": 2,
+      "fta": 3,
+      "oreb": 0,
+      "dreb": 5,
+      "reb": 5,
+      "ast": 5,
+      "stl": 2,
+      "blk": 0,
+      "to": 4,
+      "pf": 1
+     }
+    },
+    "nell-angloma": {
+     "player_id": "nell-angloma",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "jersey": "33",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 19.7,
+      "pts": 4,
+      "fgm": 2,
+      "fga": 8,
+      "tpm": 0,
+      "tpa": 3,
+      "ftm": 0,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 4,
+      "reb": 5,
+      "ast": 3,
+      "stl": 2,
+      "blk": 0,
+      "to": 2,
+      "pf": 0
+     }
+    },
+    "tima-pouye": {
+     "player_id": "tima-pouye",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=-nlTpnELSGw",
+    "kind": "full",
+    "title": "Çimsa ÇBK Mersin - Fenerbahçe Tarfin | Halkbank Kadınlar Basketbol Süper Ligi",
+    "channel": "HT Spor (YouTube)"
+   },
    "highlights": null
   },
   {
@@ -6611,11 +6730,13 @@
     "score": null
    },
    "played": false,
-   "genius_id": null,
+   "genius_id": 2963910,
    "genius_code": "TBF",
    "tv": "HT SPOR",
    "venue": "TOBB ETÜ Spor Salonu",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2963910/"
+   },
    "competition": "TUR",
    "lines": {},
    "validated": false,
