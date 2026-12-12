@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:30:05.682Z",
+ "updated": "2026-12-12T16:14:18.367Z",
  "season": "2026-27",
  "games": [
   {
@@ -6041,84 +6041,6 @@
    "highlights": null
   },
   {
-   "id": "ESP-2522856",
-   "league": "ESP",
-   "round": 11,
-   "date": "2026-12-09",
-   "tipoff_utc": "2026-12-09T11:00:00.000Z",
-   "time_unknown": true,
-   "home": {
-    "name": "AZULMARINO MALLORCA PALMA",
-    "score": null
-   },
-   "away": {
-    "name": "CASADEMONT ZARAGOZA",
-    "score": null
-   },
-   "played": false,
-   "feb_id": "2522856",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522856"
-   },
-   "competition": "ESP",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
-   "highlights": null
-  },
-  {
-   "id": "ESP-2522857",
-   "league": "ESP",
-   "round": 11,
-   "date": "2026-12-09",
-   "tipoff_utc": "2026-12-09T11:00:00.000Z",
-   "time_unknown": true,
-   "home": {
-    "name": "SPAR GIRONA",
-    "score": null
-   },
-   "away": {
-    "name": "MEINS AVENIDA",
-    "score": null
-   },
-   "played": false,
-   "feb_id": "2522857",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522857"
-   },
-   "competition": "ESP",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
-   "highlights": null
-  },
-  {
-   "id": "ESP-2522861",
-   "league": "ESP",
-   "round": 11,
-   "date": "2026-12-09",
-   "tipoff_utc": "2026-12-09T11:00:00.000Z",
-   "time_unknown": true,
-   "home": {
-    "name": "HOZONO GLOBAL JAIRIS",
-    "score": null
-   },
-   "away": {
-    "name": "IMPULSO 360 ESTEPONA",
-    "score": null
-   },
-   "played": false,
-   "feb_id": "2522861",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522861"
-   },
-   "competition": "ESP",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
-   "highlights": null
-  },
-  {
    "id": "CZE-546896",
    "league": "CZE",
    "round": 11,
@@ -6126,13 +6048,13 @@
    "tipoff_utc": "2026-12-09T14:00:00.000Z",
    "home": {
     "name": "Basket Ostrava",
-    "score": null
+    "score": 62
    },
    "away": {
     "name": "ZVVZ USK Praha",
-    "score": null
+    "score": 96
    },
-   "played": false,
+   "played": true,
    "genius_id": 2954664,
    "genius_code": "CBFFE",
    "tvcom": "cd08cf0b-46c3-47b3-a8a2-53c0dbf50a64",
@@ -6141,9 +6063,75 @@
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2954664/"
    },
    "competition": "CZE",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
+   "lines": {
+    "pauline-astier": {
+     "player_id": "pauline-astier",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "18",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 14.9,
+      "pts": 8,
+      "fgm": 3,
+      "fga": 4,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 2,
+      "fta": 5,
+      "oreb": 1,
+      "dreb": 3,
+      "reb": 4,
+      "ast": 4,
+      "stl": 2,
+      "blk": 0,
+      "to": 2,
+      "pf": 2
+     }
+    },
+    "migna-toure": {
+     "player_id": "migna-toure",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "28",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 20.4,
+      "pts": 18,
+      "fgm": 7,
+      "fga": 13,
+      "tpm": 3,
+      "tpa": 7,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 3,
+      "reb": 4,
+      "ast": 4,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 1
+     }
+    },
+    "aminata-gueye": {
+     "player_id": "aminata-gueye",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/12/9/268819.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "Basket Ostrava - ZVVZ USK Praha (Chance ŽBL, Základní část, 11. kolo)",
+    "page": "http://embed.tvcom.cz/cd08cf0b-46c3-47b3-a8a2-53c0dbf50a64/",
+    "channel": "tvcom.cz"
+   },
    "highlights": null
   },
   {
@@ -6154,13 +6142,13 @@
    "tipoff_utc": "2026-12-09T18:00:00.000Z",
    "home": {
     "name": "KARA Trutnov",
-    "score": null
+    "score": 66
    },
    "away": {
     "name": "SBŠ Ostrava",
-    "score": null
+    "score": 74
    },
-   "played": false,
+   "played": true,
    "genius_id": 2955130,
    "genius_code": "CBFFE",
    "tvcom": "e511f32f-439b-4c0e-ad83-b03d02c1c634",
@@ -6169,8 +6157,226 @@
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2955130/"
    },
    "competition": "CZE",
-   "lines": {},
-   "validated": false,
+   "lines": {
+    "marina-ewodo": {
+     "player_id": "marina-ewodo",
+     "team": "SBŠ Ostrava",
+     "side": "away",
+     "jersey": "14",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 26.7,
+      "pts": 12,
+      "fgm": 6,
+      "fga": 12,
+      "tpm": 0,
+      "tpa": 4,
+      "ftm": 0,
+      "fta": 1,
+      "oreb": 1,
+      "dreb": 3,
+      "reb": 4,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/12/9/268818.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "KARA TRUTNOV - SBŠ Ostrava (Chance ŽBL, Základní část, 11. kolo)",
+    "page": "http://embed.tvcom.cz/e511f32f-439b-4c0e-ad83-b03d02c1c634/",
+    "channel": "tvcom.cz"
+   },
+   "highlights": null
+  },
+  {
+   "id": "ESP-2522857",
+   "league": "ESP",
+   "round": 11,
+   "date": "2026-12-09",
+   "tipoff_utc": "2026-12-09T18:00:00.000Z",
+   "time_unknown": false,
+   "home": {
+    "name": "SPAR GIRONA",
+    "score": 95
+   },
+   "away": {
+    "name": "MEINS AVENIDA",
+    "score": 75
+   },
+   "played": true,
+   "feb_id": "2522857",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522857"
+   },
+   "competition": "ESP",
+   "lines": {
+    "axelle-merceron": {
+     "player_id": "axelle-merceron",
+     "team": "SPAR GIRONA",
+     "side": "home",
+     "jersey": "44",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 17.3,
+      "pts": 15,
+      "fgm": 7,
+      "fga": 9,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 1,
+      "fta": 1,
+      "oreb": 1,
+      "dreb": 5,
+      "reb": 6,
+      "ast": 1,
+      "stl": 0,
+      "blk": 1,
+      "to": 0,
+      "pf": 1
+     }
+    },
+    "sara-roumy": {
+     "player_id": "sara-roumy",
+     "team": "MEINS AVENIDA",
+     "side": "away",
+     "jersey": "9",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 22.4,
+      "pts": 10,
+      "fgm": 3,
+      "fga": 9,
+      "tpm": 1,
+      "tpa": 4,
+      "ftm": 3,
+      "fta": 3,
+      "oreb": 1,
+      "dreb": 3,
+      "reb": 4,
+      "ast": 3,
+      "stl": 1,
+      "blk": 0,
+      "to": 0,
+      "pf": 1
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "ESP-2522856",
+   "league": "ESP",
+   "round": 11,
+   "date": "2026-12-09",
+   "tipoff_utc": "2026-12-09T18:30:00.000Z",
+   "time_unknown": false,
+   "home": {
+    "name": "AZULMARINO MALLORCA PALMA",
+    "score": 97
+   },
+   "away": {
+    "name": "CASADEMONT ZARAGOZA",
+    "score": 91
+   },
+   "played": true,
+   "feb_id": "2522856",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522856"
+   },
+   "competition": "ESP",
+   "lines": {
+    "ornella-bankole": {
+     "player_id": "ornella-bankole",
+     "team": "CASADEMONT ZARAGOZA",
+     "side": "away",
+     "jersey": "3",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 20,
+      "pts": 6,
+      "fgm": 2,
+      "fga": 6,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 2,
+      "reb": 2,
+      "ast": 2,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "ESP-2522861",
+   "league": "ESP",
+   "round": 11,
+   "date": "2026-12-09",
+   "tipoff_utc": "2026-12-09T19:00:00.000Z",
+   "time_unknown": false,
+   "home": {
+    "name": "HOZONO GLOBAL JAIRIS",
+    "score": 83
+   },
+   "away": {
+    "name": "IMPULSO 360 ESTEPONA",
+    "score": 62
+   },
+   "played": true,
+   "feb_id": "2522861",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522861"
+   },
+   "competition": "ESP",
+   "lines": {
+    "marie-mane": {
+     "player_id": "marie-mane",
+     "team": "HOZONO GLOBAL JAIRIS",
+     "side": "home",
+     "jersey": "1",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 13.3,
+      "pts": 9,
+      "fgm": 3,
+      "fga": 4,
+      "tpm": 3,
+      "tpa": 4,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 1,
+      "stl": 1,
+      "blk": 0,
+      "to": 1,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
    "youtube": null,
    "highlights": null
   },
@@ -6182,22 +6388,54 @@
    "tipoff_utc": "2026-12-10T16:00:00.000Z",
    "home": {
     "name": "Rokiškio Rokiškis 1499",
-    "score": null
+    "score": 43
    },
    "away": {
     "name": "Vilniaus Kibirkštis-TOKS",
-    "score": null
+    "score": 130
    },
-   "played": false,
+   "played": true,
    "venue": "Rokiškio arena (Taikos g. 21A, Rokiškis)",
    "links": {
     "game": "https://lmklyga.lt/matches/33/",
     "pbp": "https://lmklyga.lt/matches/33/"
    },
    "competition": "LTU",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
+   "lines": {
+    "zoe-wadoux": {
+     "player_id": "zoe-wadoux",
+     "team": "Vilniaus Kibirkštis-TOKS",
+     "side": "away",
+     "jersey": "3",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 24,
+      "pts": 21,
+      "fgm": 8,
+      "fga": 15,
+      "tpm": 5,
+      "tpa": 11,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 2,
+      "ast": 5,
+      "stl": 1,
+      "to": 4,
+      "blk": 0,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=LY_7ylzDwtc",
+    "kind": "full",
+    "title": "LMKL: Rokiškio „Rokiškis 1499“ – Vilniaus „Kibirkštis-TOKS“",
+    "channel": "LMKL (YouTube)"
+   },
    "highlights": null
   },
   {
@@ -6411,32 +6649,6 @@
    "highlights": null
   },
   {
-   "id": "LTU-178",
-   "league": "LTU",
-   "round": 12,
-   "date": "2026-12-13",
-   "tipoff_utc": "2026-12-13T14:00:00.000Z",
-   "home": {
-    "name": "Šiaulių Šiauliai-Vilmers",
-    "score": null
-   },
-   "away": {
-    "name": "Vilniaus Kibirkštis-TOKS",
-    "score": null
-   },
-   "played": false,
-   "venue": "Šiaulių arenos treniruočių salė (J. Jablonskio g. 16, Šiauliai)",
-   "links": {
-    "game": "https://lmklyga.lt/matches/178/",
-    "pbp": "https://lmklyga.lt/matches/178/"
-   },
-   "competition": "LTU",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
-   "highlights": null
-  },
-  {
    "id": "CZE-546864",
    "league": "CZE",
    "round": 12,
@@ -6469,7 +6681,7 @@
    "league": "CZE",
    "round": 13,
    "date": "2026-12-18",
-   "tipoff_utc": "2026-12-18T16:30:00.000Z",
+   "tipoff_utc": "2026-12-18T17:00:00.000Z",
    "home": {
     "name": "Sokol Hradec Králové",
     "score": null
@@ -6623,6 +6835,34 @@
    "highlights": null
   },
   {
+   "id": "CZE-546873",
+   "league": "CZE",
+   "round": 4,
+   "date": "2026-12-19",
+   "tipoff_utc": "2026-12-19T13:00:00.000Z",
+   "home": {
+    "name": "SBŠ Ostrava",
+    "score": null
+   },
+   "away": {
+    "name": "KP Brno",
+    "score": null
+   },
+   "played": false,
+   "genius_id": 2959212,
+   "genius_code": "CBFFE",
+   "tvcom": "9fbf67f2-4369-438b-baa3-79f717ff1ff0",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546873",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2959212/"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
    "id": "TUR-1BA3587",
    "league": "TUR",
    "round": 12,
@@ -6649,28 +6889,26 @@
    "highlights": null
   },
   {
-   "id": "CZE-546873",
-   "league": "CZE",
-   "round": 4,
-   "date": "2026-12-19",
-   "tipoff_utc": "2026-12-19T16:00:00.000Z",
+   "id": "LTU-183",
+   "league": "LTU",
+   "round": 13,
+   "date": "2026-12-20",
+   "tipoff_utc": "2026-12-20T12:00:00.000Z",
    "home": {
-    "name": "SBŠ Ostrava",
+    "name": "Rygos TTT Juniors",
     "score": null
    },
    "away": {
-    "name": "KP Brno",
+    "name": "Vilniaus Kibirkštis-TOKS",
     "score": null
    },
    "played": false,
-   "genius_id": 2959212,
-   "genius_code": "CBFFE",
-   "tvcom": "9fbf67f2-4369-438b-baa3-79f717ff1ff0",
+   "venue": "RSU Sports club (Cigorinu street 3, Riga)",
    "links": {
-    "game": "https://zbl.basketball/zapas/546873",
-    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2959212/"
+    "game": "https://lmklyga.lt/matches/183/",
+    "pbp": "https://lmklyga.lt/matches/183/"
    },
-   "competition": "CZE",
+   "competition": "LTU",
    "lines": {},
    "validated": false,
    "youtube": null,
@@ -6697,32 +6935,6 @@
    "venue": "Kadir Has Kongre Merkezi Spor Salonu",
    "links": {},
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
-   "highlights": null
-  },
-  {
-   "id": "LTU-183",
-   "league": "LTU",
-   "round": 13,
-   "date": "2026-12-20",
-   "tipoff_utc": "2026-12-20T17:00:00.000Z",
-   "home": {
-    "name": "Rygos TTT Juniors",
-    "score": null
-   },
-   "away": {
-    "name": "Vilniaus Kibirkštis-TOKS",
-    "score": null
-   },
-   "played": false,
-   "venue": "KSSH (Krišjaņa Barona iela 99c, Latgales priekšpilseta, Riga)",
-   "links": {
-    "game": "https://lmklyga.lt/matches/183/",
-    "pbp": "https://lmklyga.lt/matches/183/"
-   },
-   "competition": "LTU",
    "lines": {},
    "validated": false,
    "youtube": null,
@@ -7291,11 +7503,12 @@
     "score": null
    },
    "played": false,
-   "genius_id": null,
+   "genius_id": 2966207,
    "genius_code": "CBFFE",
    "tvcom": "9ddc93d7-e3f1-400e-a3a3-4a9d98429ca5",
    "links": {
-    "game": "https://zbl.basketball/zapas/546893"
+    "game": "https://zbl.basketball/zapas/546893",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2966207/"
    },
    "competition": "CZE",
    "lines": {},
@@ -7543,7 +7756,7 @@
    "league": "CZE",
    "round": 14,
    "date": "2027-01-10",
-   "tipoff_utc": "2027-01-10T16:00:00.000Z",
+   "tipoff_utc": "2027-01-10T15:00:00.000Z",
    "home": {
     "name": "SBŠ Ostrava",
     "score": null
@@ -8633,6 +8846,32 @@
     "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522950"
    },
    "competition": "ESP",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "LTU-178",
+   "league": "LTU",
+   "round": 12,
+   "date": "2027-02-21",
+   "tipoff_utc": "2027-02-21T14:00:00.000Z",
+   "home": {
+    "name": "Šiaulių Šiauliai-Vilmers",
+    "score": null
+   },
+   "away": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": null
+   },
+   "played": false,
+   "venue": "Šiaulių Arena (J. Jablonskio g. 16, Šiauliai)",
+   "links": {
+    "game": "https://lmklyga.lt/matches/178/",
+    "pbp": "https://lmklyga.lt/matches/178/"
+   },
+   "competition": "LTU",
    "lines": {},
    "validated": false,
    "youtube": null,
