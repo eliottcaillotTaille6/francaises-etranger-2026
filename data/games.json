@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:19:32.131Z",
+ "updated": "2026-12-12T19:04:25.575Z",
  "season": "2026-27",
  "games": [
   {
@@ -6591,13 +6591,13 @@
    "tipoff_utc": "2026-12-12T15:00:00.000Z",
    "home": {
     "name": "ZVVZ USK Praha",
-    "score": null
+    "score": 105
    },
    "away": {
     "name": "KARA Trutnov",
-    "score": null
+    "score": 65
    },
-   "played": false,
+   "played": true,
    "genius_id": 2955884,
    "genius_code": "CBFFE",
    "tvcom": "0e805fab-10fe-4aa4-bf0d-5002faae56fb",
@@ -6606,8 +6606,68 @@
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2955884/"
    },
    "competition": "CZE",
-   "lines": {},
-   "validated": false,
+   "lines": {
+    "pauline-astier": {
+     "player_id": "pauline-astier",
+     "team": "ZVVZ USK Praha",
+     "side": "home",
+     "jersey": "18",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 20.9,
+      "pts": 10,
+      "fgm": 3,
+      "fga": 7,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 4,
+      "fta": 6,
+      "oreb": 1,
+      "dreb": 5,
+      "reb": 6,
+      "ast": 5,
+      "stl": 1,
+      "blk": 0,
+      "to": 3,
+      "pf": 2
+     }
+    },
+    "migna-toure": {
+     "player_id": "migna-toure",
+     "team": "ZVVZ USK Praha",
+     "side": "home",
+     "jersey": "28",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 20,
+      "pts": 9,
+      "fgm": 3,
+      "fga": 10,
+      "tpm": 1,
+      "tpa": 7,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 4,
+      "reb": 4,
+      "ast": 2,
+      "stl": 0,
+      "blk": 0,
+      "to": 3,
+      "pf": 1
+     }
+    },
+    "aminata-gueye": {
+     "player_id": "aminata-gueye",
+     "team": "ZVVZ USK Praha",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
    "youtube": null,
    "highlights": null
   },
@@ -7834,11 +7894,12 @@
     "score": null
    },
    "played": false,
-   "genius_id": null,
+   "genius_id": 2967074,
    "genius_code": "CBFFE",
    "tvcom": "65848e00-cc1f-47ff-bcf1-197904032170",
    "links": {
-    "game": "https://zbl.basketball/zapas/546874"
+    "game": "https://zbl.basketball/zapas/546874",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2967074/"
    },
    "competition": "CZE",
    "lines": {},
