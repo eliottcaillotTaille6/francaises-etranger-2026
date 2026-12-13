@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:57:34.918Z",
+ "updated": "2026-12-13T22:08:00.822Z",
  "season": "2026-27",
  "games": [
   {
@@ -6683,75 +6683,50 @@
    "round": 12,
    "date": "2026-12-13",
    "tipoff_utc": "2026-12-13T11:00:00.000Z",
-   "time_unknown": true,
+   "time_unknown": false,
    "home": {
     "name": "MIRAI EUSKOTREN",
-    "score": null
+    "score": 62
    },
    "away": {
     "name": "HOZONO GLOBAL JAIRIS",
-    "score": null
+    "score": 71
    },
-   "played": false,
+   "played": true,
    "feb_id": "2522865",
    "links": {
     "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522865"
    },
    "competition": "ESP",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
-   "highlights": null
-  },
-  {
-   "id": "ESP-2522866",
-   "league": "ESP",
-   "round": 12,
-   "date": "2026-12-13",
-   "tipoff_utc": "2026-12-13T11:00:00.000Z",
-   "time_unknown": true,
-   "home": {
-    "name": "CADI LA SEU",
-    "score": null
+   "lines": {
+    "marie-mane": {
+     "player_id": "marie-mane",
+     "team": "HOZONO GLOBAL JAIRIS",
+     "side": "away",
+     "jersey": "1",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 24.7,
+      "pts": 5,
+      "fgm": 2,
+      "fga": 5,
+      "tpm": 1,
+      "tpa": 3,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 2,
+      "reb": 3,
+      "ast": 1,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 2
+     }
+    }
    },
-   "away": {
-    "name": "CASADEMONT ZARAGOZA",
-    "score": null
-   },
-   "played": false,
-   "feb_id": "2522866",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522866"
-   },
-   "competition": "ESP",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
-   "highlights": null
-  },
-  {
-   "id": "ESP-2522868",
-   "league": "ESP",
-   "round": 12,
-   "date": "2026-12-13",
-   "tipoff_utc": "2026-12-13T11:00:00.000Z",
-   "time_unknown": true,
-   "home": {
-    "name": "CELTA FEMXA ZORKA",
-    "score": null
-   },
-   "away": {
-    "name": "SPAR GIRONA",
-    "score": null
-   },
-   "played": false,
-   "feb_id": "2522868",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522868"
-   },
-   "competition": "ESP",
-   "lines": {},
-   "validated": false,
+   "validated": true,
    "youtube": null,
    "highlights": null
   },
@@ -6761,23 +6736,31 @@
    "round": 12,
    "date": "2026-12-13",
    "tipoff_utc": "2026-12-13T11:00:00.000Z",
-   "time_unknown": true,
+   "time_unknown": false,
    "home": {
     "name": "MEINS AVENIDA",
-    "score": null
+    "score": 62
    },
    "away": {
     "name": "AZULMARINO MALLORCA PALMA",
-    "score": null
+    "score": 91
    },
-   "played": false,
+   "played": true,
    "feb_id": "2522869",
    "links": {
     "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522869"
    },
    "competition": "ESP",
-   "lines": {},
-   "validated": false,
+   "lines": {
+    "sara-roumy": {
+     "player_id": "sara-roumy",
+     "team": "MEINS AVENIDA",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
    "youtube": null,
    "highlights": null
   },
@@ -6789,13 +6772,13 @@
    "tipoff_utc": "2026-12-13T11:00:00.000Z",
    "home": {
     "name": "NESİBE AYDIN OKULLARI",
-    "score": null
+    "score": 89
    },
    "away": {
     "name": "BEŞİKTAŞ BOA",
-    "score": null
+    "score": 75
    },
-   "played": false,
+   "played": true,
    "genius_id": 2963910,
    "genius_code": "TBF",
    "tv": "HT SPOR",
@@ -6804,8 +6787,141 @@
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2963910/"
    },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
+   "lines": {
+    "marieme-badiane": {
+     "player_id": "marieme-badiane",
+     "team": "BEŞİKTAŞ BOA",
+     "side": "away",
+     "jersey": "25",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 2.9,
+      "pts": 2,
+      "fgm": 1,
+      "fga": 1,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 0
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "ESP-2522866",
+   "league": "ESP",
+   "round": 12,
+   "date": "2026-12-13",
+   "tipoff_utc": "2026-12-13T11:30:00.000Z",
+   "time_unknown": false,
+   "home": {
+    "name": "CADI LA SEU",
+    "score": 51
+   },
+   "away": {
+    "name": "CASADEMONT ZARAGOZA",
+    "score": 63
+   },
+   "played": true,
+   "feb_id": "2522866",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522866"
+   },
+   "competition": "ESP",
+   "lines": {
+    "ornella-bankole": {
+     "player_id": "ornella-bankole",
+     "team": "CASADEMONT ZARAGOZA",
+     "side": "away",
+     "jersey": "3",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 23.6,
+      "pts": 8,
+      "fgm": 3,
+      "fga": 12,
+      "tpm": 0,
+      "tpa": 3,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 2,
+      "reb": 2,
+      "ast": 1,
+      "stl": 1,
+      "blk": 0,
+      "to": 2,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "ESP-2522868",
+   "league": "ESP",
+   "round": 12,
+   "date": "2026-12-13",
+   "tipoff_utc": "2026-12-13T11:30:00.000Z",
+   "time_unknown": false,
+   "home": {
+    "name": "CELTA FEMXA ZORKA",
+    "score": 71
+   },
+   "away": {
+    "name": "SPAR GIRONA",
+    "score": 101
+   },
+   "played": true,
+   "feb_id": "2522868",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522868"
+   },
+   "competition": "ESP",
+   "lines": {
+    "axelle-merceron": {
+     "player_id": "axelle-merceron",
+     "team": "SPAR GIRONA",
+     "side": "away",
+     "jersey": "44",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 19.4,
+      "pts": 14,
+      "fgm": 5,
+      "fga": 7,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 4,
+      "fta": 7,
+      "oreb": 1,
+      "dreb": 3,
+      "reb": 4,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 2,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
    "youtube": null,
    "highlights": null
   },
@@ -6817,22 +6933,82 @@
    "tipoff_utc": "2026-12-13T12:00:00.000Z",
    "home": {
     "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
-    "score": null
+    "score": 103
    },
    "away": {
     "name": "OGM ORMANSPOR",
-    "score": null
+    "score": 56
    },
-   "played": false,
-   "genius_id": null,
+   "played": true,
+   "genius_id": 2963911,
    "genius_code": "TBF",
    "tv": "Youtube / TBF TV",
    "venue": "Sinan Erdem Spor Salonu",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2963911/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
+   "lines": {
+    "marine-fauthoux": {
+     "player_id": "marine-fauthoux",
+     "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
+     "side": "home",
+     "jersey": "4",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 19.9,
+      "pts": 9,
+      "fgm": 4,
+      "fga": 9,
+      "tpm": 1,
+      "tpa": 5,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 8,
+      "stl": 2,
+      "blk": 0,
+      "to": 1,
+      "pf": 0
+     }
+    },
+    "janelle-salaun": {
+     "player_id": "janelle-salaun",
+     "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
+     "side": "home",
+     "jersey": "13",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 13,
+      "pts": 8,
+      "fgm": 3,
+      "fga": 7,
+      "tpm": 2,
+      "tpa": 4,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 3,
+      "reb": 4,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=jL0UMOjXt0s",
+    "kind": "full",
+    "title": "Galatasaray Çağdaş Faktoring - OGM Ormanspor Halkbank Kadınlar Basketbol Süper Ligi 11.Hafta",
+    "channel": "TBF (YouTube)"
+   },
    "highlights": null
   },
   {
@@ -6843,13 +7019,13 @@
    "tipoff_utc": "2026-12-13T17:00:00.000Z",
    "home": {
     "name": "SBŠ Ostrava",
-    "score": null
+    "score": 84
    },
    "away": {
     "name": "Sokol Hradec Králové",
-    "score": null
+    "score": 79
    },
-   "played": false,
+   "played": true,
    "genius_id": 2956219,
    "genius_code": "CBFFE",
    "tvcom": "4a399f25-e578-435b-86b4-879394ae36a9",
@@ -6858,9 +7034,42 @@
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2956219/"
    },
    "competition": "CZE",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
+   "lines": {
+    "marina-ewodo": {
+     "player_id": "marina-ewodo",
+     "team": "SBŠ Ostrava",
+     "side": "home",
+     "jersey": "14",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 32.4,
+      "pts": 9,
+      "fgm": 4,
+      "fga": 13,
+      "tpm": 0,
+      "tpa": 2,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 4,
+      "dreb": 8,
+      "reb": 12,
+      "ast": 3,
+      "stl": 1,
+      "blk": 1,
+      "to": 2,
+      "pf": 4
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/12/13/268824.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "SBŠ Ostrava - Sokol Hradec Králové (Chance ŽBL, Základní část, 12. kolo)",
+    "page": "http://embed.tvcom.cz/4a399f25-e578-435b-86b4-879394ae36a9/",
+    "channel": "tvcom.cz"
+   },
    "highlights": null
   },
   {
@@ -7954,11 +8163,12 @@
     "score": null
    },
    "played": false,
-   "genius_id": null,
+   "genius_id": 2967282,
    "genius_code": "CBFFE",
    "tvcom": "ffbbacd2-0cb2-4184-9132-08a03da5c12a",
    "links": {
-    "game": "https://zbl.basketball/zapas/546882"
+    "game": "https://zbl.basketball/zapas/546882",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2967282/"
    },
    "competition": "CZE",
    "lines": {},
