@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:04:25.575Z",
+ "updated": "2026-12-13T07:57:34.918Z",
  "season": "2026-27",
  "games": [
   {
@@ -6668,7 +6668,13 @@
     }
    },
    "validated": true,
-   "youtube": null,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/12/12/268823.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "ZVVZ USK Praha - KARA TRUTNOV (Chance ŽBL, Základní část, 12. kolo)",
+    "page": "http://embed.tvcom.cz/0e805fab-10fe-4aa4-bf0d-5002faae56fb/",
+    "channel": "tvcom.cz"
+   },
    "highlights": null
   },
   {
