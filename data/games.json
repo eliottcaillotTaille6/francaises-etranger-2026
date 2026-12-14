@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:08:00.822Z",
+ "updated": "2026-12-14T07:12:09.599Z",
  "season": "2026-27",
  "games": [
   {
@@ -6683,7 +6683,7 @@
    "round": 12,
    "date": "2026-12-13",
    "tipoff_utc": "2026-12-13T11:00:00.000Z",
-   "time_unknown": false,
+   "time_unknown": true,
    "home": {
     "name": "MIRAI EUSKOTREN",
     "score": 62
@@ -6731,12 +6731,118 @@
    "highlights": null
   },
   {
+   "id": "ESP-2522866",
+   "league": "ESP",
+   "round": 12,
+   "date": "2026-12-13",
+   "tipoff_utc": "2026-12-13T11:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "CADI LA SEU",
+    "score": 51
+   },
+   "away": {
+    "name": "CASADEMONT ZARAGOZA",
+    "score": 63
+   },
+   "played": true,
+   "feb_id": "2522866",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522866"
+   },
+   "competition": "ESP",
+   "lines": {
+    "ornella-bankole": {
+     "player_id": "ornella-bankole",
+     "team": "CASADEMONT ZARAGOZA",
+     "side": "away",
+     "jersey": "3",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 23.6,
+      "pts": 8,
+      "fgm": 3,
+      "fga": 12,
+      "tpm": 0,
+      "tpa": 3,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 2,
+      "reb": 2,
+      "ast": 1,
+      "stl": 1,
+      "blk": 0,
+      "to": 2,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "ESP-2522868",
+   "league": "ESP",
+   "round": 12,
+   "date": "2026-12-13",
+   "tipoff_utc": "2026-12-13T11:00:00.000Z",
+   "time_unknown": true,
+   "home": {
+    "name": "CELTA FEMXA ZORKA",
+    "score": 71
+   },
+   "away": {
+    "name": "SPAR GIRONA",
+    "score": 101
+   },
+   "played": true,
+   "feb_id": "2522868",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522868"
+   },
+   "competition": "ESP",
+   "lines": {
+    "axelle-merceron": {
+     "player_id": "axelle-merceron",
+     "team": "SPAR GIRONA",
+     "side": "away",
+     "jersey": "44",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 19.4,
+      "pts": 14,
+      "fgm": 5,
+      "fga": 7,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 4,
+      "fta": 7,
+      "oreb": 1,
+      "dreb": 3,
+      "reb": 4,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 2,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": null
+  },
+  {
    "id": "ESP-2522869",
    "league": "ESP",
    "round": 12,
    "date": "2026-12-13",
    "tipoff_utc": "2026-12-13T11:00:00.000Z",
-   "time_unknown": false,
+   "time_unknown": true,
    "home": {
     "name": "MEINS AVENIDA",
     "score": 62
@@ -6812,112 +6918,6 @@
       "blk": 0,
       "to": 0,
       "pf": 0
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null,
-   "highlights": null
-  },
-  {
-   "id": "ESP-2522866",
-   "league": "ESP",
-   "round": 12,
-   "date": "2026-12-13",
-   "tipoff_utc": "2026-12-13T11:30:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "CADI LA SEU",
-    "score": 51
-   },
-   "away": {
-    "name": "CASADEMONT ZARAGOZA",
-    "score": 63
-   },
-   "played": true,
-   "feb_id": "2522866",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522866"
-   },
-   "competition": "ESP",
-   "lines": {
-    "ornella-bankole": {
-     "player_id": "ornella-bankole",
-     "team": "CASADEMONT ZARAGOZA",
-     "side": "away",
-     "jersey": "3",
-     "starter": true,
-     "status": "played",
-     "stats": {
-      "min": 23.6,
-      "pts": 8,
-      "fgm": 3,
-      "fga": 12,
-      "tpm": 0,
-      "tpa": 3,
-      "ftm": 2,
-      "fta": 2,
-      "oreb": 0,
-      "dreb": 2,
-      "reb": 2,
-      "ast": 1,
-      "stl": 1,
-      "blk": 0,
-      "to": 2,
-      "pf": 2
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null,
-   "highlights": null
-  },
-  {
-   "id": "ESP-2522868",
-   "league": "ESP",
-   "round": 12,
-   "date": "2026-12-13",
-   "tipoff_utc": "2026-12-13T11:30:00.000Z",
-   "time_unknown": false,
-   "home": {
-    "name": "CELTA FEMXA ZORKA",
-    "score": 71
-   },
-   "away": {
-    "name": "SPAR GIRONA",
-    "score": 101
-   },
-   "played": true,
-   "feb_id": "2522868",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522868"
-   },
-   "competition": "ESP",
-   "lines": {
-    "axelle-merceron": {
-     "player_id": "axelle-merceron",
-     "team": "SPAR GIRONA",
-     "side": "away",
-     "jersey": "44",
-     "starter": false,
-     "status": "played",
-     "stats": {
-      "min": 19.4,
-      "pts": 14,
-      "fgm": 5,
-      "fga": 7,
-      "tpm": 0,
-      "tpa": 0,
-      "ftm": 4,
-      "fta": 7,
-      "oreb": 1,
-      "dreb": 3,
-      "reb": 4,
-      "ast": 0,
-      "stl": 0,
-      "blk": 0,
-      "to": 2,
-      "pf": 2
      }
     }
    },
