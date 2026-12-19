@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:08:20.224Z",
+ "updated": "2026-12-19T19:20:47.706Z",
  "season": "2026-27",
  "games": [
   {
@@ -707,7 +707,7 @@
     "score": 71
    },
    "played": true,
-   "venue": "„Active Vilnius“ arena (Ozo g. 14, Vilnius)",
+   "venue": "„Active Vilnius“ arena",
    "links": {
     "game": "https://lmklyga.lt/matches/3/",
     "pbp": "https://lmklyga.lt/matches/3/"
@@ -949,7 +949,7 @@
     "score": 76
    },
    "played": true,
-   "venue": "„Active Vilnius“ arena (Ozo g. 14, Vilnius)",
+   "venue": "„Active Vilnius“ arena",
    "links": {
     "game": "https://lmklyga.lt/matches/9/",
     "pbp": "https://lmklyga.lt/matches/9/"
@@ -1564,7 +1564,7 @@
     "score": 80
    },
    "played": true,
-   "venue": "Rimi Olympic center (Grostonas street 6b, Riga)",
+   "venue": "Rimi Olympic center",
    "links": {
     "game": "https://lmklyga.lt/matches/11/",
     "pbp": "https://lmklyga.lt/matches/11/"
@@ -2118,7 +2118,7 @@
     "score": 43
    },
    "played": true,
-   "venue": "„Active Vilnius“ arena (Ozo g. 14, Vilnius)",
+   "venue": "„Active Vilnius“ arena",
    "links": {
     "game": "https://lmklyga.lt/matches/21/",
     "pbp": "https://lmklyga.lt/matches/21/"
@@ -2860,7 +2860,7 @@
     "score": 98
    },
    "played": true,
-   "venue": "Liepaja Olympic center (Brivibas street 39, Liepaja)",
+   "venue": "Liepaja Olympic center",
    "links": {
     "game": "https://lmklyga.lt/matches/26/",
     "pbp": "https://lmklyga.lt/matches/26/"
@@ -3742,7 +3742,7 @@
     "score": 50
    },
    "played": true,
-   "venue": "„Active Vilnius“ arena (Ozo g. 14, Vilnius)",
+   "venue": "„Active Vilnius“ arena",
    "links": {
     "game": "https://lmklyga.lt/matches/37/",
     "pbp": "https://lmklyga.lt/matches/37/"
@@ -4688,7 +4688,7 @@
     "score": 121
    },
    "played": true,
-   "venue": "Alytaus Sporto ir rekreacijos centras (Naujoji g. 52, Alytus)",
+   "venue": "Alytaus Sporto ir rekreacijos centras",
    "links": {
     "game": "https://lmklyga.lt/matches/44/",
     "pbp": "https://lmklyga.lt/matches/44/"
@@ -4926,7 +4926,7 @@
     "score": 121
    },
    "played": true,
-   "venue": "LSMU sporto centras (Tilžės g. 18, Kaunas)",
+   "venue": "LSMU sporto centras",
    "links": {
     "game": "https://lmklyga.lt/matches/48/",
     "pbp": "https://lmklyga.lt/matches/48/"
@@ -5702,7 +5702,7 @@
     "score": 67
    },
    "played": true,
-   "venue": "„Active Vilnius“ arena (Ozo g. 14, Vilnius)",
+   "venue": "„Active Vilnius“ arena",
    "links": {
     "game": "https://lmklyga.lt/matches/53/",
     "pbp": "https://lmklyga.lt/matches/53/"
@@ -6395,7 +6395,7 @@
     "score": 130
    },
    "played": true,
-   "venue": "Rokiškio arena (Taikos g. 21A, Rokiškis)",
+   "venue": "Rokiškio arena",
    "links": {
     "game": "https://lmklyga.lt/matches/33/",
     "pbp": "https://lmklyga.lt/matches/33/"
@@ -7080,13 +7080,13 @@
    "tipoff_utc": "2026-12-18T17:00:00.000Z",
    "home": {
     "name": "Sokol Hradec Králové",
-    "score": null
+    "score": 73
    },
    "away": {
     "name": "ZVVZ USK Praha",
-    "score": null
+    "score": 87
    },
-   "played": false,
+   "played": true,
    "genius_id": 2958892,
    "genius_code": "CBFFE",
    "tvcom": "81f558d5-02ce-49d0-b27e-ccbd1d047a00",
@@ -7095,9 +7095,75 @@
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2958892/"
    },
    "competition": "CZE",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
+   "lines": {
+    "pauline-astier": {
+     "player_id": "pauline-astier",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "18",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 18.3,
+      "pts": 8,
+      "fgm": 3,
+      "fga": 3,
+      "tpm": 2,
+      "tpa": 2,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 4,
+      "reb": 4,
+      "ast": 7,
+      "stl": 2,
+      "blk": 0,
+      "to": 1,
+      "pf": 0
+     }
+    },
+    "migna-toure": {
+     "player_id": "migna-toure",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "jersey": "28",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 20.1,
+      "pts": 18,
+      "fgm": 7,
+      "fga": 13,
+      "tpm": 4,
+      "tpa": 7,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 3,
+      "reb": 3,
+      "ast": 2,
+      "stl": 1,
+      "blk": 1,
+      "to": 2,
+      "pf": 0
+     }
+    },
+    "aminata-gueye": {
+     "player_id": "aminata-gueye",
+     "team": "ZVVZ USK Praha",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/12/18/268828.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "Sokol Hradec Králové - ZVVZ USK Praha (Chance ŽBL, Základní část, 13. kolo)",
+    "page": "http://embed.tvcom.cz/81f558d5-02ce-49d0-b27e-ccbd1d047a00/",
+    "channel": "tvcom.cz"
+   },
    "highlights": null
   },
   {
@@ -7238,13 +7304,13 @@
    "tipoff_utc": "2026-12-19T13:00:00.000Z",
    "home": {
     "name": "SBŠ Ostrava",
-    "score": null
+    "score": 60
    },
    "away": {
     "name": "KP Brno",
-    "score": null
+    "score": 74
    },
-   "played": false,
+   "played": true,
    "genius_id": 2959212,
    "genius_code": "CBFFE",
    "tvcom": "9fbf67f2-4369-438b-baa3-79f717ff1ff0",
@@ -7253,9 +7319,42 @@
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2959212/"
    },
    "competition": "CZE",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
+   "lines": {
+    "marina-ewodo": {
+     "player_id": "marina-ewodo",
+     "team": "SBŠ Ostrava",
+     "side": "home",
+     "jersey": "14",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 33.4,
+      "pts": 10,
+      "fgm": 2,
+      "fga": 8,
+      "tpm": 0,
+      "tpa": 2,
+      "ftm": 6,
+      "fta": 6,
+      "oreb": 5,
+      "dreb": 6,
+      "reb": 11,
+      "ast": 3,
+      "stl": 0,
+      "blk": 0,
+      "to": 4,
+      "pf": 5
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://tvcom-vod.ssl.cdn.cra.cz/tvcom.vod/_definst_/mp4:2026/12/19/268782.mp4/playlist.m3u8",
+    "kind": "full",
+    "title": "SBŠ Ostrava - KP Brno (Chance ŽBL, Základní část, 4. kolo)",
+    "page": "http://embed.tvcom.cz/9fbf67f2-4369-438b-baa3-79f717ff1ff0/",
+    "channel": "tvcom.cz"
+   },
    "highlights": null
   },
   {
@@ -7299,7 +7398,7 @@
     "score": null
    },
    "played": false,
-   "venue": "RSU Sports club (Cigorinu street 3, Riga)",
+   "venue": "RSU Sports club",
    "links": {
     "game": "https://lmklyga.lt/matches/183/",
     "pbp": "https://lmklyga.lt/matches/183/"
@@ -7455,7 +7554,7 @@
     "score": null
    },
    "played": false,
-   "venue": "„Active Vilnius“ arena (Ozo g. 14, Vilnius)",
+   "venue": "„Active Vilnius“ arena",
    "links": {
     "game": "https://lmklyga.lt/matches/186/",
     "pbp": "https://lmklyga.lt/matches/186/"
@@ -7821,7 +7920,7 @@
     "score": null
    },
    "played": false,
-   "venue": "„Active Vilnius“ arena (Ozo g. 14, Vilnius)",
+   "venue": "„Active Vilnius“ arena",
    "links": {
     "game": "https://lmklyga.lt/matches/190/",
     "pbp": "https://lmklyga.lt/matches/190/"
@@ -8031,7 +8130,7 @@
     "score": null
    },
    "played": false,
-   "venue": "„Active Vilnius“ arena (Ozo g. 14, Vilnius)",
+   "venue": "„Active Vilnius“ arena",
    "links": {
     "game": "https://lmklyga.lt/matches/193/",
     "pbp": "https://lmklyga.lt/matches/193/"
@@ -8169,6 +8268,34 @@
    "links": {
     "game": "https://zbl.basketball/zapas/546882",
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2967282/"
+   },
+   "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "CZE-546910",
+   "league": "CZE",
+   "round": 15,
+   "date": "2027-01-13",
+   "tipoff_utc": "2027-01-13T16:15:00.000Z",
+   "home": {
+    "name": "SBŠ Ostrava",
+    "score": null
+   },
+   "away": {
+    "name": "Levhartice Chomutov",
+    "score": null
+   },
+   "played": false,
+   "genius_id": 2969440,
+   "genius_code": "CBFFE",
+   "tvcom": "4a3bc08d-a4c5-4938-b5ca-6dc33f73de36",
+   "links": {
+    "game": "https://zbl.basketball/zapas/546910",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2969440/"
    },
    "competition": "CZE",
    "lines": {},
@@ -8375,7 +8502,7 @@
     "score": null
    },
    "played": false,
-   "venue": "„Active Vilnius“ arena (Ozo g. 14, Vilnius)",
+   "venue": "„Active Vilnius“ arena",
    "links": {
     "game": "https://lmklyga.lt/matches/199/",
     "pbp": "https://lmklyga.lt/matches/199/"
@@ -8413,33 +8540,6 @@
    "highlights": null
   },
   {
-   "id": "CZE-546910",
-   "league": "CZE",
-   "round": 15,
-   "date": "2027-01-17",
-   "tipoff_utc": "2027-01-17T16:00:00.000Z",
-   "home": {
-    "name": "SBŠ Ostrava",
-    "score": null
-   },
-   "away": {
-    "name": "Levhartice Chomutov",
-    "score": null
-   },
-   "played": false,
-   "genius_id": null,
-   "genius_code": "CBFFE",
-   "tvcom": "4a3bc08d-a4c5-4938-b5ca-6dc33f73de36",
-   "links": {
-    "game": "https://zbl.basketball/zapas/546910"
-   },
-   "competition": "CZE",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
-   "highlights": null
-  },
-  {
    "id": "LTU-206",
    "league": "LTU",
    "round": 18,
@@ -8454,7 +8554,7 @@
     "score": null
    },
    "played": false,
-   "venue": "„Active Vilnius“ arena (Ozo g. 14, Vilnius)",
+   "venue": "„Active Vilnius“ arena",
    "links": {
     "game": "https://lmklyga.lt/matches/206/",
     "pbp": "https://lmklyga.lt/matches/206/"
@@ -8649,32 +8749,6 @@
    "highlights": null
   },
   {
-   "id": "LTU-210",
-   "league": "LTU",
-   "round": 19,
-   "date": "2027-01-24",
-   "tipoff_utc": "2027-01-24T12:00:00.000Z",
-   "home": {
-    "name": "Klaipėdos Neptūnas-Victoria",
-    "score": null
-   },
-   "away": {
-    "name": "Vilniaus Kibirkštis-TOKS",
-    "score": null
-   },
-   "played": false,
-   "venue": "Žalgirio sporto rūmai (Dariaus ir Girėno g. 10, Klaipėda)",
-   "links": {
-    "game": "https://lmklyga.lt/matches/210/",
-    "pbp": "https://lmklyga.lt/matches/210/"
-   },
-   "competition": "LTU",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
-   "highlights": null
-  },
-  {
    "id": "CZE-546828",
    "league": "CZE",
    "round": 17,
@@ -8846,7 +8920,7 @@
     "score": null
    },
    "played": false,
-   "venue": "RSU Sports club (Cigorinu street 3, Riga)",
+   "venue": "RSU Sports club",
    "links": {
     "game": "https://lmklyga.lt/matches/216/",
     "pbp": "https://lmklyga.lt/matches/216/"
@@ -9146,6 +9220,32 @@
    "highlights": null
   },
   {
+   "id": "LTU-210",
+   "league": "LTU",
+   "round": 19,
+   "date": "2027-02-19",
+   "tipoff_utc": "2027-02-18T22:00:00.000Z",
+   "home": {
+    "name": "Klaipėdos Neptūnas-Victoria",
+    "score": null
+   },
+   "away": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": null
+   },
+   "played": false,
+   "venue": "Žalgirio sporto rūmai",
+   "links": {
+    "game": "https://lmklyga.lt/matches/210/",
+    "pbp": "https://lmklyga.lt/matches/210/"
+   },
+   "competition": "LTU",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
    "id": "TUR-1BA3625",
    "league": "TUR",
    "round": 20,
@@ -9264,7 +9364,7 @@
     "score": null
    },
    "played": false,
-   "venue": "Šiaulių Arena (J. Jablonskio g. 16, Šiauliai)",
+   "venue": "Šiaulių Arena",
    "links": {
     "game": "https://lmklyga.lt/matches/178/",
     "pbp": "https://lmklyga.lt/matches/178/"
@@ -9498,7 +9598,7 @@
     "score": null
    },
    "played": false,
-   "venue": "Michealsen centras (Kretingos g. 36, Klaipėda)",
+   "venue": "Michealsen centras",
    "links": {
     "game": "https://lmklyga.lt/matches/229/",
     "pbp": "https://lmklyga.lt/matches/229/"
