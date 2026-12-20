@@ -58,9 +58,11 @@ for (const L of LEAGUES) {
     if (!ours.length) continue;
     const prev = known.get(c.id);
     const g = { ...c, competition: L.code, lines: prev?.lines ?? {}, validated: prev?.validated ?? false, youtube: prev?.youtube ?? null, highlights: prev?.highlights ?? null };
-    // feuille de match : seulement les matchs joués, une fois validés on n'y revient plus
+    // feuille de match : seulement les matchs joués, une fois validés on n'y revient plus, sauf pour une joueuse
+    // ajoutée en cours de saison (Julie Allemand, Fenerbahçe, 20/12/2026) : absente des lignes d'un match validé
+    const newcomer = roster.some((p) => (sameClub(p.club, c.home.name) || sameClub(p.club, c.away.name)) && !prev?.lines?.[p.id]);
     const started = Date.parse(c.tipoff_utc) < Date.now() - 2 * 3600e3;
-    if (c.genius_id && started && !(prev?.validated && prev.home.score === c.home.score && prev.away.score === c.away.score && c.home.score != null)) {
+    if (c.genius_id && started && !(prev?.validated && !newcomer && prev.home.score === c.home.score && prev.away.score === c.away.score && c.home.score != null)) {
       const d = await sheet(c.genius_id, { final: c.played });
       sheets++;
       if (d?.tm?.['1']?.pl) {
@@ -88,7 +90,7 @@ for (const L of LEAGUES) {
           missing.push(`- ${L.name} J${c.round} ${c.date} ${c.home.name} – ${c.away.name} (${g.home.score}-${g.away.score}) : feuille ${p1}-${p2}`);
         }
       }
-    } else if (L.boxscore && g.played && !(prev?.validated && prev.home.score === c.home.score && prev.away.score === c.away.score)) {
+    } else if (L.boxscore && g.played && !(prev?.validated && !newcomer && prev.home.score === c.home.score && prev.away.score === c.away.score)) {
       // championnat sans FIBA LiveStats (Espagne) : box score de la page du match, contrôlé avec le score officiel
       const bs = await L.boxscore(c);
       sheets++;

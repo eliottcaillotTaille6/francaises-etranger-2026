@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:52:14.706Z",
+ "updated": "2026-12-20T12:37:10.054Z",
  "season": "2026-27",
  "games": [
   {
@@ -129,6 +129,13 @@
     },
     "leila-lacan": {
      "player_id": "leila-lacan",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    },
+    "julie-allemand": {
+     "player_id": "julie-allemand",
      "team": "FENERBAHÇE TARFİN",
      "side": "home",
      "status": "absent",
@@ -674,6 +681,13 @@
       "to": 3,
       "pf": 2
      }
+    },
+    "julie-allemand": {
+     "player_id": "julie-allemand",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "status": "absent",
+     "stats": null
     },
     "nell-angloma": {
      "player_id": "nell-angloma",
@@ -1405,6 +1419,32 @@
    },
    "competition": "TUR",
    "lines": {
+    "julie-allemand": {
+     "player_id": "julie-allemand",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "jersey": "22",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 19.5,
+      "pts": 12,
+      "fgm": 4,
+      "fga": 5,
+      "tpm": 1,
+      "tpa": 2,
+      "ftm": 3,
+      "fta": 3,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 6,
+      "stl": 4,
+      "blk": 0,
+      "to": 0,
+      "pf": 1
+     }
+    },
     "tima-pouye": {
      "player_id": "tima-pouye",
      "team": "FENERBAHÇE TARFİN",
@@ -2237,6 +2277,13 @@
       "pf": 2
      }
     },
+    "julie-allemand": {
+     "player_id": "julie-allemand",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    },
     "nell-angloma": {
      "player_id": "nell-angloma",
      "team": "FENERBAHÇE TARFİN",
@@ -2763,6 +2810,13 @@
     },
     "leila-lacan": {
      "player_id": "leila-lacan",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    },
+    "julie-allemand": {
+     "player_id": "julie-allemand",
      "team": "FENERBAHÇE TARFİN",
      "side": "home",
      "status": "absent",
@@ -3809,6 +3863,32 @@
    },
    "competition": "TUR",
    "lines": {
+    "julie-allemand": {
+     "player_id": "julie-allemand",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "jersey": "22",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 28,
+      "pts": 8,
+      "fgm": 3,
+      "fga": 7,
+      "tpm": 1,
+      "tpa": 5,
+      "ftm": 1,
+      "fta": 1,
+      "oreb": 0,
+      "dreb": 4,
+      "reb": 4,
+      "ast": 4,
+      "stl": 2,
+      "blk": 0,
+      "to": 3,
+      "pf": 2
+     }
+    },
     "leila-lacan": {
      "player_id": "leila-lacan",
      "team": "FENERBAHÇE TARFİN",
@@ -4363,6 +4443,32 @@
    },
    "competition": "TUR",
    "lines": {
+    "julie-allemand": {
+     "player_id": "julie-allemand",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "jersey": "22",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 16.4,
+      "pts": 4,
+      "fgm": 2,
+      "fga": 5,
+      "tpm": 0,
+      "tpa": 3,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 2,
+      "reb": 3,
+      "ast": 6,
+      "stl": 2,
+      "blk": 0,
+      "to": 1,
+      "pf": 2
+     }
+    },
     "leila-lacan": {
      "player_id": "leila-lacan",
      "team": "FENERBAHÇE TARFİN",
@@ -5045,6 +5151,32 @@
       "pf": 1
      }
     },
+    "julie-allemand": {
+     "player_id": "julie-allemand",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "jersey": "22",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 22.7,
+      "pts": 3,
+      "fgm": 1,
+      "fga": 2,
+      "tpm": 1,
+      "tpa": 2,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 3,
+      "reb": 3,
+      "ast": 2,
+      "stl": 1,
+      "blk": 1,
+      "to": 3,
+      "pf": 0
+     }
+    },
     "leila-lacan": {
      "player_id": "leila-lacan",
      "team": "FENERBAHÇE TARFİN",
@@ -5570,6 +5702,32 @@
    },
    "competition": "TUR",
    "lines": {
+    "julie-allemand": {
+     "player_id": "julie-allemand",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "jersey": "22",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 26.9,
+      "pts": 15,
+      "fgm": 6,
+      "fga": 7,
+      "tpm": 3,
+      "tpa": 4,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 3,
+      "reb": 3,
+      "ast": 11,
+      "stl": 3,
+      "blk": 0,
+      "to": 4,
+      "pf": 1
+     }
+    },
     "leila-lacan": {
      "player_id": "leila-lacan",
      "team": "FENERBAHÇE TARFİN",
@@ -6514,6 +6672,32 @@
       "pf": 1
      }
     },
+    "julie-allemand": {
+     "player_id": "julie-allemand",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "jersey": "22",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 35.2,
+      "pts": 15,
+      "fgm": 6,
+      "fga": 10,
+      "tpm": 3,
+      "tpa": 6,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 4,
+      "reb": 4,
+      "ast": 5,
+      "stl": 0,
+      "blk": 0,
+      "to": 2,
+      "pf": 2
+     }
+    },
     "leila-lacan": {
      "player_id": "leila-lacan",
      "team": "FENERBAHÇE TARFİN",
@@ -6922,7 +7106,12 @@
     }
    },
    "validated": true,
-   "youtube": null,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=WBHiN-2y62E",
+    "kind": "full",
+    "title": "Nesibe Aydın Schools vs. Beşiktaş BOA - Halkbank Women's Basketball Super League Week 11",
+    "channel": "TBF (YouTube)"
+   },
    "highlights": null
   },
   {

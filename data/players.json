@@ -245,6 +245,20 @@
   ]
  },
  {
+  "id": "julie-allemand",
+  "name": "Julie Allemand",
+  "club": "Fenerbahce Tarfin",
+  "club_country": "TUR",
+  "position": "Guard",
+  "number": "22",
+  "country_label": "Turquie",
+  "note": "Belge",
+  "active": true,
+  "competitions": [
+   "TUR"
+  ]
+ },
+ {
   "id": "nell-angloma",
   "name": "Nell Angloma",
   "club": "Fenerbahce Tarfin",
