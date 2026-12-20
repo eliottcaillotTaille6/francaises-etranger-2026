@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:37:10.054Z",
+ "updated": "2026-12-20T12:41:45.437Z",
  "season": "2026-27",
  "games": [
   {
@@ -7450,22 +7450,82 @@
    "tipoff_utc": "2026-12-19T13:00:00.000Z",
    "home": {
     "name": "ÇİMSA ÇBK MERSİN",
-    "score": null
+    "score": 86
    },
    "away": {
     "name": "BOTAŞ",
-    "score": null
+    "score": 75
    },
-   "played": false,
-   "genius_id": null,
+   "played": true,
+   "genius_id": 2967548,
    "genius_code": "TBF",
    "tv": "",
    "venue": "Servet Tazegül Spor Salonu",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2967548/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
+   "lines": {
+    "kariata-diaby": {
+     "player_id": "kariata-diaby",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "home",
+     "jersey": "29",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 23.1,
+      "pts": 9,
+      "fgm": 3,
+      "fga": 7,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 3,
+      "fta": 4,
+      "oreb": 1,
+      "dreb": 1,
+      "reb": 2,
+      "ast": 3,
+      "stl": 1,
+      "blk": 1,
+      "to": 2,
+      "pf": 4
+     }
+    },
+    "carla-leite": {
+     "player_id": "carla-leite",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "home",
+     "jersey": "0",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 24.9,
+      "pts": 9,
+      "fgm": 3,
+      "fga": 7,
+      "tpm": 0,
+      "tpa": 2,
+      "ftm": 3,
+      "fta": 4,
+      "oreb": 1,
+      "dreb": 1,
+      "reb": 2,
+      "ast": 3,
+      "stl": 0,
+      "blk": 1,
+      "to": 3,
+      "pf": 4
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=ERQGUUqFsq4",
+    "kind": "full",
+    "title": "Çimsa ÇBK Mersin - Botaş | Halkbank Kadınlar Basketbol Süper Ligi",
+    "channel": "HT Spor (YouTube)"
+   },
    "highlights": null
   },
   {
