@@ -27,6 +27,13 @@
       "short": "LMKL",
       "country": "Lituanie",
       "zones": "lmkl"
+    },
+    {
+      "code": "ITA",
+      "name": "Serie A1 (Lega Basket Femminile)",
+      "short": "Serie A1",
+      "country": "Italie",
+      "zones": ""
     }
   ]
 }

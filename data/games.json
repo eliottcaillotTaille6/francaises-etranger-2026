@@ -707,6 +707,65 @@
    "highlights": null
   },
   {
+   "id": "ITA-b74dfb60",
+   "league": "ITA",
+   "round": 1,
+   "date": "2026-10-03",
+   "tipoff_utc": "2026-10-03T15:15:00.000Z",
+   "home": {
+    "name": "Umana Reyer Venezia",
+    "score": 92
+   },
+   "away": {
+    "name": "RMB Brixia Basket",
+    "score": 50
+   },
+   "played": true,
+   "genius_id": 2875993,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/1-giornata/venezia-san-paolo",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/LBF/2875993/"
+   },
+   "competition": "ITA",
+   "lines": {
+    "alexia-chery": {
+     "player_id": "alexia-chery",
+     "team": "Umana Reyer Venezia",
+     "side": "home",
+     "jersey": "12",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 21,
+      "pts": 6,
+      "fgm": 2,
+      "fga": 5,
+      "tpm": 0,
+      "tpa": 3,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 5,
+      "reb": 6,
+      "ast": 2,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=oLtG1RDPThc",
+    "kind": "highlights",
+    "title": "LBF Umana Reyer Venezia - Brixia Basket: HIGHLIGHTS",
+    "channel": "Umana Reyer Venezia (YouTube)"
+   }
+  },
+  {
    "id": "LTU-3",
    "league": "LTU",
    "round": 1,
@@ -1951,6 +2010,65 @@
    "highlights": null
   },
   {
+   "id": "ITA-bf6dabe0",
+   "league": "ITA",
+   "round": 2,
+   "date": "2026-10-11",
+   "tipoff_utc": "2026-10-11T16:00:00.000Z",
+   "home": {
+    "name": "Logiman Broni",
+    "score": 73
+   },
+   "away": {
+    "name": "Umana Reyer Venezia",
+    "score": 81
+   },
+   "played": true,
+   "genius_id": 2875995,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/2-giornata/broni-venezia",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/LBF/2875995/"
+   },
+   "competition": "ITA",
+   "lines": {
+    "alexia-chery": {
+     "player_id": "alexia-chery",
+     "team": "Umana Reyer Venezia",
+     "side": "away",
+     "jersey": "12",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 24.1,
+      "pts": 9,
+      "fgm": 4,
+      "fga": 12,
+      "tpm": 1,
+      "tpa": 4,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 2,
+      "reb": 2,
+      "ast": 1,
+      "stl": 1,
+      "blk": 0,
+      "to": 1,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=ZadZzVjmMl0",
+    "kind": "highlights",
+    "title": "LBF Broni - Umana Reyer: HIGHLIGHTS",
+    "channel": "Umana Reyer Venezia (YouTube)"
+   }
+  },
+  {
    "id": "ESP-2522799",
    "league": "ESP",
    "round": 4,
@@ -2591,6 +2709,65 @@
     "channel": "tvcom.cz"
    },
    "highlights": null
+  },
+  {
+   "id": "ITA-cdeb1290",
+   "league": "ITA",
+   "round": 3,
+   "date": "2026-10-18",
+   "tipoff_utc": "2026-10-18T16:00:00.000Z",
+   "home": {
+    "name": "Alama San Martino di Lupari",
+    "score": 46
+   },
+   "away": {
+    "name": "Umana Reyer Venezia",
+    "score": 75
+   },
+   "played": true,
+   "genius_id": 2876003,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/3-giornata/san-martino-di-lupari-venezia",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/LBF/2876003/"
+   },
+   "competition": "ITA",
+   "lines": {
+    "alexia-chery": {
+     "player_id": "alexia-chery",
+     "team": "Umana Reyer Venezia",
+     "side": "away",
+     "jersey": "12",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 25.8,
+      "pts": 4,
+      "fgm": 2,
+      "fga": 9,
+      "tpm": 0,
+      "tpa": 5,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 3,
+      "reb": 5,
+      "ast": 2,
+      "stl": 1,
+      "blk": 0,
+      "to": 0,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=5YNCs64yyVo",
+    "kind": "highlights",
+    "title": "LBF 26/27 Alama SML - Umana Reyer | HIGHLIGHTS",
+    "channel": "Umana Reyer Venezia (YouTube)"
+   }
   },
   {
    "id": "ESP-2522807",
@@ -3527,6 +3704,65 @@
    "highlights": null
   },
   {
+   "id": "ITA-469158e2",
+   "league": "ITA",
+   "round": 5,
+   "date": "2026-10-31",
+   "tipoff_utc": "2026-10-31T17:00:00.000Z",
+   "home": {
+    "name": "Ladies Libertas Livorno",
+    "score": 82
+   },
+   "away": {
+    "name": "Umana Reyer Venezia",
+    "score": 90
+   },
+   "played": true,
+   "genius_id": 2876013,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/5-giornata/livorno-venezia",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/LBF/2876013/"
+   },
+   "competition": "ITA",
+   "lines": {
+    "alexia-chery": {
+     "player_id": "alexia-chery",
+     "team": "Umana Reyer Venezia",
+     "side": "away",
+     "jersey": "12",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 22.1,
+      "pts": 10,
+      "fgm": 4,
+      "fga": 7,
+      "tpm": 1,
+      "tpa": 2,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 2,
+      "reb": 2,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 2,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=KZ12wyBd-0Q",
+    "kind": "highlights",
+    "title": "LBF 26/27 | Ladies Libertas Livorno - Umana Reyer | HIGHLIGHTS",
+    "channel": "Umana Reyer Venezia (YouTube)"
+   }
+  },
+  {
    "id": "TUR-1BA3554",
    "league": "TUR",
    "round": 6,
@@ -4117,6 +4353,65 @@
     "channel": "TBF (YouTube)"
    },
    "highlights": null
+  },
+  {
+   "id": "ITA-d0290a3e",
+   "league": "ITA",
+   "round": 6,
+   "date": "2026-11-07",
+   "tipoff_utc": "2026-11-07T18:30:00.000Z",
+   "home": {
+    "name": "Umana Reyer Venezia",
+    "score": 78
+   },
+   "away": {
+    "name": "Autosped G BCC Derthona",
+    "score": 64
+   },
+   "played": true,
+   "genius_id": 2876023,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/6-giornata/venezia-castelnuovo-scrivia",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/LBF/2876023/"
+   },
+   "competition": "ITA",
+   "lines": {
+    "alexia-chery": {
+     "player_id": "alexia-chery",
+     "team": "Umana Reyer Venezia",
+     "side": "home",
+     "jersey": "12",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 23.4,
+      "pts": 7,
+      "fgm": 3,
+      "fga": 11,
+      "tpm": 1,
+      "tpa": 6,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 10,
+      "reb": 12,
+      "ast": 3,
+      "stl": 1,
+      "blk": 0,
+      "to": 1,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=xn2u56odR4Q",
+    "kind": "highlights",
+    "title": "LBF 26/27 | Umana Reyer - Autosped G BCC Derthona | HIGHLIGHTS",
+    "channel": "Umana Reyer Venezia (YouTube)"
+   }
   },
   {
    "id": "CZE-546902",
@@ -4833,6 +5128,124 @@
    "highlights": null
   },
   {
+   "id": "ITA-6545be9b",
+   "league": "ITA",
+   "round": 7,
+   "date": "2026-11-22",
+   "tipoff_utc": "2026-11-22T17:00:00.000Z",
+   "home": {
+    "name": "Geas Sesto San Giovanni",
+    "score": 55
+   },
+   "away": {
+    "name": "Umana Reyer Venezia",
+    "score": 85
+   },
+   "played": true,
+   "genius_id": 2876028,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/7-giornata/sesto-san-giovanni-venezia",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/LBF/2876028/"
+   },
+   "competition": "ITA",
+   "lines": {
+    "alexia-chery": {
+     "player_id": "alexia-chery",
+     "team": "Umana Reyer Venezia",
+     "side": "away",
+     "jersey": "12",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 19.4,
+      "pts": 14,
+      "fgm": 6,
+      "fga": 10,
+      "tpm": 2,
+      "tpa": 4,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 2,
+      "reb": 2,
+      "ast": 1,
+      "stl": 1,
+      "blk": 0,
+      "to": 0,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=IKF5I4JuQ5g",
+    "kind": "highlights",
+    "title": "LBF 26/27 | GEAS Sesto San Giovanni - Umana Reyer  | HIGHLIGHTS",
+    "channel": "Umana Reyer Venezia (YouTube)"
+   }
+  },
+  {
+   "id": "ITA-82a1e695",
+   "league": "ITA",
+   "round": 4,
+   "date": "2026-11-25",
+   "tipoff_utc": "2026-11-25T18:30:00.000Z",
+   "home": {
+    "name": "Umana Reyer Venezia",
+    "score": 93
+   },
+   "away": {
+    "name": "CLV-Limonta Costa Masnaga",
+    "score": 48
+   },
+   "played": true,
+   "genius_id": 2876010,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/4-giornata/venezia-costa-masnaga",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/LBF/2876010/"
+   },
+   "competition": "ITA",
+   "lines": {
+    "alexia-chery": {
+     "player_id": "alexia-chery",
+     "team": "Umana Reyer Venezia",
+     "side": "home",
+     "jersey": "12",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 14.5,
+      "pts": 7,
+      "fgm": 3,
+      "fga": 7,
+      "tpm": 1,
+      "tpa": 1,
+      "ftm": 0,
+      "fta": 1,
+      "oreb": 0,
+      "dreb": 3,
+      "reb": 3,
+      "ast": 1,
+      "stl": 0,
+      "blk": 1,
+      "to": 1,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=8tcUzk-1lp4",
+    "kind": "highlights",
+    "title": "LBF 26/27 |  Umana Reyer - Limonta Costa Masnaga| HIGHLIGHTS",
+    "channel": "Umana Reyer Venezia (YouTube)"
+   }
+  },
+  {
    "id": "ESP-2522840",
    "league": "ESP",
    "round": 9,
@@ -5491,6 +5904,65 @@
     "kind": "highlights",
     "title": "Review: SBŠ Ostrava vs. DSK Basketball Brandýs",
     "channel": "SBŠ Ostrava (YouTube)"
+   }
+  },
+  {
+   "id": "ITA-2ec429bc",
+   "league": "ITA",
+   "round": 8,
+   "date": "2026-11-29",
+   "tipoff_utc": "2026-11-29T17:00:00.000Z",
+   "home": {
+    "name": "Umana Reyer Venezia",
+    "score": 92
+   },
+   "away": {
+    "name": "O.ME.P.S. Battipaglia",
+    "score": 54
+   },
+   "played": true,
+   "genius_id": 2876036,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/8-giornata/venezia-battipaglia",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/LBF/2876036/"
+   },
+   "competition": "ITA",
+   "lines": {
+    "alexia-chery": {
+     "player_id": "alexia-chery",
+     "team": "Umana Reyer Venezia",
+     "side": "home",
+     "jersey": "12",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 23.8,
+      "pts": 13,
+      "fgm": 5,
+      "fga": 9,
+      "tpm": 2,
+      "tpa": 4,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 3,
+      "reb": 3,
+      "ast": 3,
+      "stl": 2,
+      "blk": 0,
+      "to": 1,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=WYAMJTlaiMY",
+    "kind": "highlights",
+    "title": "LBF 26/27 | Umana Reyer - O.ME.P.S. Battipaglia | HIGHLIGHTS",
+    "channel": "Umana Reyer Venezia (YouTube)"
    }
   },
   {
@@ -6199,6 +6671,65 @@
    "highlights": null
   },
   {
+   "id": "ITA-b24b1043",
+   "league": "ITA",
+   "round": 9,
+   "date": "2026-12-07",
+   "tipoff_utc": "2026-12-07T16:30:00.000Z",
+   "home": {
+    "name": "Famila Wuber Schio",
+    "score": 66
+   },
+   "away": {
+    "name": "Umana Reyer Venezia",
+    "score": 79
+   },
+   "played": true,
+   "genius_id": 2876042,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/9-giornata/schio-venezia",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/LBF/2876042/"
+   },
+   "competition": "ITA",
+   "lines": {
+    "alexia-chery": {
+     "player_id": "alexia-chery",
+     "team": "Umana Reyer Venezia",
+     "side": "away",
+     "jersey": "12",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 26.3,
+      "pts": 8,
+      "fgm": 3,
+      "fga": 8,
+      "tpm": 2,
+      "tpa": 3,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 4,
+      "reb": 4,
+      "ast": 2,
+      "stl": 1,
+      "blk": 1,
+      "to": 0,
+      "pf": 1
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=zwoPoWdWUWs",
+    "kind": "highlights",
+    "title": "LBF 26/27 | Famila Schio - Umana Reyer | HIGHLIGHTS",
+    "channel": "Umana Reyer Venezia (YouTube)"
+   }
+  },
+  {
    "id": "ESP-2522856",
    "league": "ESP",
    "round": 11,
@@ -6595,6 +7126,65 @@
     "channel": "LMKL (YouTube)"
    },
    "highlights": null
+  },
+  {
+   "id": "ITA-caa622de",
+   "league": "ITA",
+   "round": 10,
+   "date": "2026-12-10",
+   "tipoff_utc": "2026-12-10T18:30:00.000Z",
+   "home": {
+    "name": "Umana Reyer Venezia",
+    "score": 102
+   },
+   "away": {
+    "name": "People Strategy Panthers Roseto",
+    "score": 55
+   },
+   "played": true,
+   "genius_id": 2876044,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/10-giornata/venezia-roseto",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/LBF/2876044/"
+   },
+   "competition": "ITA",
+   "lines": {
+    "alexia-chery": {
+     "player_id": "alexia-chery",
+     "team": "Umana Reyer Venezia",
+     "side": "home",
+     "jersey": "12",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 25.5,
+      "pts": 22,
+      "fgm": 9,
+      "fga": 16,
+      "tpm": 2,
+      "tpa": 5,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 5,
+      "reb": 5,
+      "ast": 2,
+      "stl": 1,
+      "blk": 1,
+      "to": 0,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=khPbB1d5iM4",
+    "kind": "highlights",
+    "title": "LBF | Umana Reyer - Roseto: HIGHLIGHTS",
+    "channel": "Umana Reyer Venezia (YouTube)"
+   }
   },
   {
    "id": "TUR-1BA3581",
@@ -7262,6 +7852,65 @@
    "highlights": null
   },
   {
+   "id": "ITA-7e53d327",
+   "league": "ITA",
+   "round": 11,
+   "date": "2026-12-13",
+   "tipoff_utc": "2026-12-13T19:45:00.000Z",
+   "home": {
+    "name": "La Molisana Magnolia Campobasso",
+    "score": 46
+   },
+   "away": {
+    "name": "Umana Reyer Venezia",
+    "score": 68
+   },
+   "played": true,
+   "genius_id": 2876052,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/11-giornata/campobasso-venezia",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/LBF/2876052/"
+   },
+   "competition": "ITA",
+   "lines": {
+    "alexia-chery": {
+     "player_id": "alexia-chery",
+     "team": "Umana Reyer Venezia",
+     "side": "away",
+     "jersey": "12",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 25.8,
+      "pts": 15,
+      "fgm": 5,
+      "fga": 8,
+      "tpm": 2,
+      "tpa": 4,
+      "ftm": 3,
+      "fta": 4,
+      "oreb": 1,
+      "dreb": 6,
+      "reb": 7,
+      "ast": 1,
+      "stl": 0,
+      "blk": 0,
+      "to": 2,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=ma86wAW3Xdg",
+    "kind": "highlights",
+    "title": "LBF | La Molisana Magnolia Campobasso - Umana Reyer Venezia: HIGHLIGHTS",
+    "channel": "Umana Reyer Venezia (YouTube)"
+   }
+  },
+  {
    "id": "CZE-546898",
    "league": "CZE",
    "round": 13,
@@ -7741,6 +8390,65 @@
    "highlights": null
   },
   {
+   "id": "ITA-19e23fb4",
+   "league": "ITA",
+   "round": 12,
+   "date": "2026-12-19",
+   "tipoff_utc": "2026-12-19T19:00:00.000Z",
+   "home": {
+    "name": "RMB Brixia Basket",
+    "score": 69
+   },
+   "away": {
+    "name": "Umana Reyer Venezia",
+    "score": 84
+   },
+   "played": true,
+   "genius_id": 2876058,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/12-giornata/san-paolo-venezia",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/LBF/2876058/"
+   },
+   "competition": "ITA",
+   "lines": {
+    "alexia-chery": {
+     "player_id": "alexia-chery",
+     "team": "Umana Reyer Venezia",
+     "side": "away",
+     "jersey": "12",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 31.9,
+      "pts": 19,
+      "fgm": 7,
+      "fga": 9,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 5,
+      "fta": 6,
+      "oreb": 3,
+      "dreb": 5,
+      "reb": 8,
+      "ast": 3,
+      "stl": 2,
+      "blk": 0,
+      "to": 1,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=HQNB5-rYqfM",
+    "kind": "highlights",
+    "title": "LBF | RMB Brixia Basket - Umana Reyer Venezia: HIGHLIGHTS",
+    "channel": "Umana Reyer Venezia (YouTube)"
+   }
+  },
+  {
    "id": "LTU-183",
    "league": "LTU",
    "round": 13,
@@ -8180,6 +8888,32 @@
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2964871/"
    },
    "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "ITA-0e4d91e8",
+   "league": "ITA",
+   "round": 13,
+   "date": "2027-01-02",
+   "tipoff_utc": "2027-01-02T18:30:00.000Z",
+   "home": {
+    "name": "Umana Reyer Venezia",
+    "score": null
+   },
+   "away": {
+    "name": "Logiman Broni",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/13-giornata/venezia-broni"
+   },
+   "competition": "ITA",
    "lines": {},
    "validated": false,
    "youtube": null,
@@ -8660,6 +9394,32 @@
    "highlights": null
   },
   {
+   "id": "ITA-5f05f517",
+   "league": "ITA",
+   "round": 14,
+   "date": "2027-01-10",
+   "tipoff_utc": "2027-01-10T17:00:00.000Z",
+   "home": {
+    "name": "Umana Reyer Venezia",
+    "score": null
+   },
+   "away": {
+    "name": "Alama San Martino di Lupari",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/14-giornata/venezia-san-martino-di-lupari"
+   },
+   "competition": "ITA",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
    "id": "CZE-546910",
    "league": "CZE",
    "round": 15,
@@ -8924,6 +9684,32 @@
    "highlights": null
   },
   {
+   "id": "ITA-f433b39f",
+   "league": "ITA",
+   "round": 15,
+   "date": "2027-01-17",
+   "tipoff_utc": "2027-01-17T17:00:00.000Z",
+   "home": {
+    "name": "CLV-Limonta Costa Masnaga",
+    "score": null
+   },
+   "away": {
+    "name": "Umana Reyer Venezia",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/15-giornata/costa-masnaga-venezia"
+   },
+   "competition": "ITA",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
    "id": "CZE-546911",
    "league": "CZE",
    "round": 17,
@@ -9154,6 +9940,32 @@
     "game": "https://zbl.basketball/zapas/546828"
    },
    "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "ITA-c8fcc197",
+   "league": "ITA",
+   "round": 16,
+   "date": "2027-01-24",
+   "tipoff_utc": "2027-01-24T17:00:00.000Z",
+   "home": {
+    "name": "Umana Reyer Venezia",
+    "score": null
+   },
+   "away": {
+    "name": "Ladies Libertas Livorno",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/16-giornata/venezia-livorno"
+   },
+   "competition": "ITA",
    "lines": {},
    "validated": false,
    "youtube": null,
@@ -9395,6 +10207,32 @@
    "highlights": null
   },
   {
+   "id": "ITA-65c787f0",
+   "league": "ITA",
+   "round": 17,
+   "date": "2027-01-31",
+   "tipoff_utc": "2027-01-31T17:00:00.000Z",
+   "home": {
+    "name": "Autosped G BCC Derthona",
+    "score": null
+   },
+   "away": {
+    "name": "Umana Reyer Venezia",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/17-giornata/castelnuovo-scrivia-venezia"
+   },
+   "competition": "ITA",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
    "id": "ESP-2522936",
    "league": "ESP",
    "round": 21,
@@ -9572,6 +10410,32 @@
     "game": "https://zbl.basketball/zapas/546886"
    },
    "competition": "CZE",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "ITA-33566e7c",
+   "league": "ITA",
+   "round": 18,
+   "date": "2027-02-06",
+   "tipoff_utc": "2027-02-06T18:30:00.000Z",
+   "home": {
+    "name": "Umana Reyer Venezia",
+    "score": null
+   },
+   "away": {
+    "name": "Geas Sesto San Giovanni",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/18-giornata/venezia-sesto-san-giovanni"
+   },
+   "competition": "ITA",
    "lines": {},
    "validated": false,
    "youtube": null,
@@ -9786,6 +10650,32 @@
    "highlights": null
   },
   {
+   "id": "ITA-b7bb8c66",
+   "league": "ITA",
+   "round": 19,
+   "date": "2027-02-21",
+   "tipoff_utc": "2027-02-21T17:00:00.000Z",
+   "home": {
+    "name": "O.ME.P.S. Battipaglia",
+    "score": null
+   },
+   "away": {
+    "name": "Umana Reyer Venezia",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/19-giornata/battipaglia-venezia"
+   },
+   "competition": "ITA",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
    "id": "ESP-2522952",
    "league": "ESP",
    "round": 23,
@@ -9994,6 +10884,32 @@
    "highlights": null
   },
   {
+   "id": "ITA-60fd7fe4",
+   "league": "ITA",
+   "round": 20,
+   "date": "2027-02-28",
+   "tipoff_utc": "2027-02-28T19:45:00.000Z",
+   "home": {
+    "name": "Umana Reyer Venezia",
+    "score": null
+   },
+   "away": {
+    "name": "Famila Wuber Schio",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/20-giornata/venezia-schio"
+   },
+   "competition": "ITA",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
    "id": "ESP-2522975",
    "league": "ESP",
    "round": 24,
@@ -10150,6 +11066,32 @@
    "highlights": null
   },
   {
+   "id": "ITA-0f7c6d2f",
+   "league": "ITA",
+   "round": 21,
+   "date": "2027-03-07",
+   "tipoff_utc": "2027-03-07T17:00:00.000Z",
+   "home": {
+    "name": "People Strategy Panthers Roseto",
+    "score": null
+   },
+   "away": {
+    "name": "Umana Reyer Venezia",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/21-giornata/roseto-venezia"
+   },
+   "competition": "ITA",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
    "id": "ESP-2522969",
    "league": "ESP",
    "round": 25,
@@ -10248,6 +11190,32 @@
     "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522974"
    },
    "competition": "ESP",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "ITA-ebe18f7c",
+   "league": "ITA",
+   "round": 22,
+   "date": "2027-03-14",
+   "tipoff_utc": "2027-03-14T17:00:00.000Z",
+   "home": {
+    "name": "Umana Reyer Venezia",
+    "score": null
+   },
+   "away": {
+    "name": "La Molisana Magnolia Campobasso",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "LBF",
+   "links": {
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/22-giornata/venezia-campobasso"
+   },
+   "competition": "ITA",
    "lines": {},
    "validated": false,
    "youtube": null,

@@ -20,6 +20,7 @@ prénom qui commence par le sien (deuxième prénom : « Tima Bintou Pouye »).
 | **Lituanie**, LMKL (`lmkl.mjs`) | lmklyga.lt : la page des résultats publie la liste structurée des matchs | page du match (box score + play-by-play lu par l'outil, source `lmkl`) | chaîne YouTube de la ligue (matchs à domicile des grands clubs) ; préréglage `lmkl` |
 | **Espagne**, LF Endesa (`feb.mjs`) | baloncestoenvivo.feb.es (calendrier) | page du match FEB (box score) | aucune : diffusion Movistar Plus+ (payant) ; pas de Clipper |
 | **Turquie**, KBSL (`kbsl.mjs`) | `data/kbsl-schedule.json`, export Excel du calendrier fait par l'éditeur sur tbf.org.tr | FIBA LiveStats (TBF) : numéros dans `data/tbf-ids.json` | YouTube : chaîne TBF (titre avec la journée) ou HT Spor (matchs diffusés par HT Spor), publiée dans les jours du match ; préréglage `kbsl` (TBF TV ou HT Spor) |
+| **Italie**, Serie A1 (`lbf.mjs`) | legabasketfemminile.it, une page par journée (jamais les pages équipes et joueuses, interdites aux robots) | FIBA LiveStats (LBF), numéro publié sur la page de la journée | matchs complets payants (Flima) ; résumé « LBF … HIGHLIGHTS » de la chaîne YouTube de la Reyer Venezia (le Clipper ne retrouve que les paniers montrés) |
 
 Chaque match des clubs des joueuses n'est publié que si les points des joueuses de chaque équipe égalent le score
 officiel (et celui de la feuille) ; sinon il est listé dans `data/missing-games.md`. Joueuse du club absente de la
@@ -41,7 +42,7 @@ Une mise à jour lit les 18 pages du calendrier (3 min), en cache 6 h.
 
 ## À venir
 
-Italie (FIBA LiveStats, vidéo payante sur Flima : pas de Clipper), Grèce (source à trouver).
+Grèce (source à trouver).
 
 ## Mises à jour
 

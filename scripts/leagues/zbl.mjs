@@ -91,7 +91,7 @@ function ageDays(text) {
   return { min: Number(m[1]) * per, max: (Number(m[1]) + 1) * per };
 }
 
-async function channelVideos(channel) {
+export async function channelVideos(channel) {
   const html = await fetchText(`https://www.youtube.com/${channel}/videos`, { ttl: 300, headers: UA });
   const m = /var ytInitialData = (\{.*?\});<\/script>/s.exec(html);
   if (!m) return [];
