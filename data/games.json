@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:11:09.713Z",
+ "updated": "2026-12-21T16:36:44.279Z",
  "season": "2026-27",
  "games": [
   {
@@ -8924,32 +8924,6 @@
    "highlights": null
   },
   {
-   "id": "LTU-206",
-   "league": "LTU",
-   "round": 18,
-   "date": "2027-01-20",
-   "tipoff_utc": "2027-01-20T17:00:00.000Z",
-   "home": {
-    "name": "Vilniaus Kibirkštis-TOKS",
-    "score": null
-   },
-   "away": {
-    "name": "Kauno Aistės-LSMU",
-    "score": null
-   },
-   "played": false,
-   "venue": "„Active Vilnius“ arena",
-   "links": {
-    "game": "https://lmklyga.lt/matches/206/",
-    "pbp": "https://lmklyga.lt/matches/206/"
-   },
-   "competition": "LTU",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
-   "highlights": null
-  },
-  {
    "id": "CZE-546911",
    "league": "CZE",
    "round": 17,
@@ -9049,6 +9023,32 @@
     "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522926"
    },
    "competition": "ESP",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "LTU-206",
+   "league": "LTU",
+   "round": 18,
+   "date": "2027-01-23",
+   "tipoff_utc": "2027-01-23T11:00:00.000Z",
+   "home": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": null
+   },
+   "away": {
+    "name": "Kauno Aistės-LSMU",
+    "score": null
+   },
+   "played": false,
+   "venue": "„Active Vilnius“ arena",
+   "links": {
+    "game": "https://lmklyga.lt/matches/206/",
+    "pbp": "https://lmklyga.lt/matches/206/"
+   },
+   "competition": "LTU",
    "lines": {},
    "validated": false,
    "youtube": null,
