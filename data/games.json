@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:36:44.279Z",
+ "updated": "2026-12-21T23:18:02.839Z",
  "season": "2026-27",
  "games": [
   {
@@ -8224,22 +8224,96 @@
    "tipoff_utc": "2026-12-19T11:00:00.000Z",
    "home": {
     "name": "EMLAK KONUT",
-    "score": null
+    "score": 59
    },
    "away": {
     "name": "FENERBAHÇE TARFİN",
-    "score": null
+    "score": 75
    },
-   "played": false,
-   "genius_id": null,
+   "played": true,
+   "genius_id": 2967689,
    "genius_code": "TBF",
    "tv": "",
    "venue": "Başakşehir Spor Kompleksi",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2967689/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
+   "lines": {
+    "julie-allemand": {
+     "player_id": "julie-allemand",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "jersey": "22",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 29.1,
+      "pts": 15,
+      "fgm": 5,
+      "fga": 8,
+      "tpm": 5,
+      "tpa": 7,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 4,
+      "reb": 4,
+      "ast": 8,
+      "stl": 0,
+      "blk": 0,
+      "to": 1,
+      "pf": 1
+     }
+    },
+    "nell-angloma": {
+     "player_id": "nell-angloma",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "jersey": "33",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 17.5,
+      "pts": 2,
+      "fgm": 1,
+      "fga": 5,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 0,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 2,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 1
+     }
+    },
+    "leila-lacan": {
+     "player_id": "leila-lacan",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    },
+    "tima-pouye": {
+     "player_id": "tima-pouye",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=lXnNWGQM25c",
+    "kind": "full",
+    "title": "Emlak Konut - Fenerbahçe Tarfin | Halkbank Kadınlar Basketbol Süper Ligi",
+    "channel": "HT Spor (YouTube)"
+   },
    "highlights": null
   },
   {
@@ -8509,22 +8583,56 @@
    "tipoff_utc": "2026-12-20T13:00:00.000Z",
    "home": {
     "name": "MELİKGAZİ BASKETBOL",
-    "score": null
+    "score": 84
    },
    "away": {
     "name": "BEŞİKTAŞ BOA",
-    "score": null
+    "score": 91
    },
-   "played": false,
-   "genius_id": null,
+   "played": true,
+   "genius_id": 2967691,
    "genius_code": "TBF",
    "tv": "",
    "venue": "Kadir Has Kongre Merkezi Spor Salonu",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2967691/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
+   "lines": {
+    "marieme-badiane": {
+     "player_id": "marieme-badiane",
+     "team": "BEŞİKTAŞ BOA",
+     "side": "away",
+     "jersey": "25",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 26.2,
+      "pts": 16,
+      "fgm": 7,
+      "fga": 13,
+      "tpm": 2,
+      "tpa": 4,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 5,
+      "reb": 7,
+      "ast": 1,
+      "stl": 2,
+      "blk": 0,
+      "to": 3,
+      "pf": 4
+     }
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=PCby_OZShpI",
+    "kind": "full",
+    "title": "Melikgazi Basketbol - Beşiktaş BOA Halkbank Kadınlar Basketbol Süper Ligi 12.Hafta",
+    "channel": "TBF (YouTube)"
+   },
    "highlights": null
   },
   {
