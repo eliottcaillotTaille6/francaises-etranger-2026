@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:58:58.881Z",
+ "updated": "2026-12-26T19:06:27.240Z",
  "season": "2026-27",
  "games": [
   {
@@ -8636,65 +8636,12 @@
    "highlights": null
   },
   {
-   "id": "LTU-186",
-   "league": "LTU",
-   "round": 14,
-   "date": "2026-12-22",
-   "tipoff_utc": "2026-12-22T15:30:00.000Z",
-   "home": {
-    "name": "Vilniaus Kibirkštis-TOKS",
-    "score": 83
-   },
-   "away": {
-    "name": "Rygos TTT",
-    "score": 72
-   },
-   "played": true,
-   "venue": "„Active Vilnius“ arena",
-   "links": {
-    "game": "https://lmklyga.lt/matches/186/",
-    "pbp": "https://lmklyga.lt/matches/186/"
-   },
-   "competition": "LTU",
-   "lines": {
-    "zoe-wadoux": {
-     "player_id": "zoe-wadoux",
-     "team": "Vilniaus Kibirkštis-TOKS",
-     "side": "home",
-     "jersey": "3",
-     "starter": true,
-     "status": "played",
-     "stats": {
-      "min": 20.4,
-      "pts": 5,
-      "fgm": 2,
-      "fga": 7,
-      "tpm": 1,
-      "tpa": 4,
-      "ftm": 0,
-      "fta": 0,
-      "oreb": 0,
-      "dreb": 0,
-      "reb": 2,
-      "ast": 4,
-      "stl": 0,
-      "to": 0,
-      "blk": 0,
-      "pf": 4
-     }
-    }
-   },
-   "validated": true,
-   "youtube": null,
-   "highlights": null
-  },
-  {
    "id": "ESP-2522879",
    "league": "ESP",
    "round": 14,
    "date": "2026-12-22",
-   "tipoff_utc": "2026-12-22T18:00:00.000Z",
-   "time_unknown": false,
+   "tipoff_utc": "2026-12-22T11:00:00.000Z",
+   "time_unknown": true,
    "home": {
     "name": "KUTXABANK ARASKI",
     "score": 72
@@ -8742,51 +8689,51 @@
    "highlights": null
   },
   {
-   "id": "ESP-2522885",
+   "id": "ESP-2522881",
    "league": "ESP",
    "round": 14,
    "date": "2026-12-22",
-   "tipoff_utc": "2026-12-22T19:45:00.000Z",
-   "time_unknown": false,
+   "tipoff_utc": "2026-12-22T11:00:00.000Z",
+   "time_unknown": true,
    "home": {
-    "name": "VALENCIA B.C.",
+    "name": "CADI LA SEU",
     "score": 76
    },
    "away": {
-    "name": "HOZONO GLOBAL JAIRIS",
-    "score": 54
+    "name": "SPAR GIRONA",
+    "score": 84
    },
    "played": true,
-   "feb_id": "2522885",
+   "feb_id": "2522881",
    "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522885"
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522881"
    },
    "competition": "ESP",
    "lines": {
-    "marie-mane": {
-     "player_id": "marie-mane",
-     "team": "HOZONO GLOBAL JAIRIS",
+    "axelle-merceron": {
+     "player_id": "axelle-merceron",
+     "team": "SPAR GIRONA",
      "side": "away",
-     "jersey": "1",
+     "jersey": "44",
      "starter": false,
      "status": "played",
      "stats": {
-      "min": 19.5,
-      "pts": 0,
-      "fgm": 0,
-      "fga": 2,
+      "min": 17,
+      "pts": 10,
+      "fgm": 4,
+      "fga": 5,
       "tpm": 0,
-      "tpa": 1,
-      "ftm": 0,
-      "fta": 0,
+      "tpa": 0,
+      "ftm": 2,
+      "fta": 4,
       "oreb": 0,
-      "dreb": 1,
-      "reb": 1,
-      "ast": 1,
-      "stl": 1,
+      "dreb": 4,
+      "reb": 4,
+      "ast": 0,
+      "stl": 0,
       "blk": 0,
-      "to": 2,
-      "pf": 0
+      "to": 0,
+      "pf": 2
      }
     }
    },
@@ -8799,8 +8746,8 @@
    "league": "ESP",
    "round": 14,
    "date": "2026-12-22",
-   "tipoff_utc": "2026-12-22T20:00:00.000Z",
-   "time_unknown": false,
+   "tipoff_utc": "2026-12-22T11:00:00.000Z",
+   "time_unknown": true,
    "home": {
     "name": "DURÁN MAQUINARIA ENSINO",
     "score": 51
@@ -8848,51 +8795,104 @@
    "highlights": null
   },
   {
-   "id": "ESP-2522881",
+   "id": "ESP-2522885",
    "league": "ESP",
    "round": 14,
-   "date": "2026-12-23",
-   "tipoff_utc": "2026-12-23T19:45:00.000Z",
-   "time_unknown": false,
+   "date": "2026-12-22",
+   "tipoff_utc": "2026-12-22T11:00:00.000Z",
+   "time_unknown": true,
    "home": {
-    "name": "CADI LA SEU",
+    "name": "VALENCIA B.C.",
     "score": 76
    },
    "away": {
-    "name": "SPAR GIRONA",
-    "score": 84
+    "name": "HOZONO GLOBAL JAIRIS",
+    "score": 54
    },
    "played": true,
-   "feb_id": "2522881",
+   "feb_id": "2522885",
    "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522881"
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522885"
    },
    "competition": "ESP",
    "lines": {
-    "axelle-merceron": {
-     "player_id": "axelle-merceron",
-     "team": "SPAR GIRONA",
+    "marie-mane": {
+     "player_id": "marie-mane",
+     "team": "HOZONO GLOBAL JAIRIS",
      "side": "away",
-     "jersey": "44",
+     "jersey": "1",
      "starter": false,
      "status": "played",
      "stats": {
-      "min": 17,
-      "pts": 10,
-      "fgm": 4,
-      "fga": 5,
+      "min": 19.5,
+      "pts": 0,
+      "fgm": 0,
+      "fga": 2,
       "tpm": 0,
-      "tpa": 0,
-      "ftm": 2,
-      "fta": 4,
+      "tpa": 1,
+      "ftm": 0,
+      "fta": 0,
       "oreb": 0,
-      "dreb": 4,
-      "reb": 4,
-      "ast": 0,
-      "stl": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 1,
+      "stl": 1,
       "blk": 0,
+      "to": 2,
+      "pf": 0
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "LTU-186",
+   "league": "LTU",
+   "round": 14,
+   "date": "2026-12-22",
+   "tipoff_utc": "2026-12-22T15:30:00.000Z",
+   "home": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": 83
+   },
+   "away": {
+    "name": "Rygos TTT",
+    "score": 72
+   },
+   "played": true,
+   "venue": "„Active Vilnius“ arena",
+   "links": {
+    "game": "https://lmklyga.lt/matches/186/",
+    "pbp": "https://lmklyga.lt/matches/186/"
+   },
+   "competition": "LTU",
+   "lines": {
+    "zoe-wadoux": {
+     "player_id": "zoe-wadoux",
+     "team": "Vilniaus Kibirkštis-TOKS",
+     "side": "home",
+     "jersey": "3",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 20.4,
+      "pts": 5,
+      "fgm": 2,
+      "fga": 7,
+      "tpm": 1,
+      "tpa": 4,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 2,
+      "ast": 4,
+      "stl": 0,
       "to": 0,
-      "pf": 2
+      "blk": 0,
+      "pf": 4
      }
     }
    },
