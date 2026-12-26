@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:21:50.012Z",
+ "updated": "2026-12-26T16:58:58.881Z",
  "season": "2026-27",
  "games": [
   {
@@ -8636,80 +8636,108 @@
    "highlights": null
   },
   {
+   "id": "LTU-186",
+   "league": "LTU",
+   "round": 14,
+   "date": "2026-12-22",
+   "tipoff_utc": "2026-12-22T15:30:00.000Z",
+   "home": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": 83
+   },
+   "away": {
+    "name": "Rygos TTT",
+    "score": 72
+   },
+   "played": true,
+   "venue": "„Active Vilnius“ arena",
+   "links": {
+    "game": "https://lmklyga.lt/matches/186/",
+    "pbp": "https://lmklyga.lt/matches/186/"
+   },
+   "competition": "LTU",
+   "lines": {
+    "zoe-wadoux": {
+     "player_id": "zoe-wadoux",
+     "team": "Vilniaus Kibirkštis-TOKS",
+     "side": "home",
+     "jersey": "3",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 20.4,
+      "pts": 5,
+      "fgm": 2,
+      "fga": 7,
+      "tpm": 1,
+      "tpa": 4,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 2,
+      "ast": 4,
+      "stl": 0,
+      "to": 0,
+      "blk": 0,
+      "pf": 4
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": null
+  },
+  {
    "id": "ESP-2522879",
    "league": "ESP",
    "round": 14,
    "date": "2026-12-22",
-   "tipoff_utc": "2026-12-22T11:00:00.000Z",
-   "time_unknown": true,
+   "tipoff_utc": "2026-12-22T18:00:00.000Z",
+   "time_unknown": false,
    "home": {
     "name": "KUTXABANK ARASKI",
-    "score": null
+    "score": 72
    },
    "away": {
     "name": "CASADEMONT ZARAGOZA",
-    "score": null
+    "score": 93
    },
-   "played": false,
+   "played": true,
    "feb_id": "2522879",
    "links": {
     "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522879"
    },
    "competition": "ESP",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
-   "highlights": null
-  },
-  {
-   "id": "ESP-2522881",
-   "league": "ESP",
-   "round": 14,
-   "date": "2026-12-22",
-   "tipoff_utc": "2026-12-22T11:00:00.000Z",
-   "time_unknown": true,
-   "home": {
-    "name": "CADI LA SEU",
-    "score": null
+   "lines": {
+    "ornella-bankole": {
+     "player_id": "ornella-bankole",
+     "team": "CASADEMONT ZARAGOZA",
+     "side": "away",
+     "jersey": "3",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 24,
+      "pts": 12,
+      "fgm": 5,
+      "fga": 6,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 7,
+      "reb": 7,
+      "ast": 4,
+      "stl": 3,
+      "blk": 0,
+      "to": 2,
+      "pf": 2
+     }
+    }
    },
-   "away": {
-    "name": "SPAR GIRONA",
-    "score": null
-   },
-   "played": false,
-   "feb_id": "2522881",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522881"
-   },
-   "competition": "ESP",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
-   "highlights": null
-  },
-  {
-   "id": "ESP-2522882",
-   "league": "ESP",
-   "round": 14,
-   "date": "2026-12-22",
-   "tipoff_utc": "2026-12-22T11:00:00.000Z",
-   "time_unknown": true,
-   "home": {
-    "name": "DURÁN MAQUINARIA ENSINO",
-    "score": null
-   },
-   "away": {
-    "name": "MEINS AVENIDA",
-    "score": null
-   },
-   "played": false,
-   "feb_id": "2522882",
-   "links": {
-    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522882"
-   },
-   "competition": "ESP",
-   "lines": {},
-   "validated": false,
+   "validated": true,
    "youtube": null,
    "highlights": null
   },
@@ -8718,50 +8746,157 @@
    "league": "ESP",
    "round": 14,
    "date": "2026-12-22",
-   "tipoff_utc": "2026-12-22T11:00:00.000Z",
-   "time_unknown": true,
+   "tipoff_utc": "2026-12-22T19:45:00.000Z",
+   "time_unknown": false,
    "home": {
     "name": "VALENCIA B.C.",
-    "score": null
+    "score": 76
    },
    "away": {
     "name": "HOZONO GLOBAL JAIRIS",
-    "score": null
+    "score": 54
    },
-   "played": false,
+   "played": true,
    "feb_id": "2522885",
    "links": {
     "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522885"
    },
    "competition": "ESP",
-   "lines": {},
-   "validated": false,
+   "lines": {
+    "marie-mane": {
+     "player_id": "marie-mane",
+     "team": "HOZONO GLOBAL JAIRIS",
+     "side": "away",
+     "jersey": "1",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 19.5,
+      "pts": 0,
+      "fgm": 0,
+      "fga": 2,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 1,
+      "stl": 1,
+      "blk": 0,
+      "to": 2,
+      "pf": 0
+     }
+    }
+   },
+   "validated": true,
    "youtube": null,
    "highlights": null
   },
   {
-   "id": "LTU-186",
-   "league": "LTU",
+   "id": "ESP-2522882",
+   "league": "ESP",
    "round": 14,
    "date": "2026-12-22",
-   "tipoff_utc": "2026-12-22T15:30:00.000Z",
+   "tipoff_utc": "2026-12-22T20:00:00.000Z",
+   "time_unknown": false,
    "home": {
-    "name": "Vilniaus Kibirkštis-TOKS",
-    "score": null
+    "name": "DURÁN MAQUINARIA ENSINO",
+    "score": 51
    },
    "away": {
-    "name": "Rygos TTT",
-    "score": null
+    "name": "MEINS AVENIDA",
+    "score": 72
    },
-   "played": false,
-   "venue": "„Active Vilnius“ arena",
+   "played": true,
+   "feb_id": "2522882",
    "links": {
-    "game": "https://lmklyga.lt/matches/186/",
-    "pbp": "https://lmklyga.lt/matches/186/"
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522882"
    },
-   "competition": "LTU",
-   "lines": {},
-   "validated": false,
+   "competition": "ESP",
+   "lines": {
+    "sara-roumy": {
+     "player_id": "sara-roumy",
+     "team": "MEINS AVENIDA",
+     "side": "away",
+     "jersey": "9",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 28.9,
+      "pts": 7,
+      "fgm": 3,
+      "fga": 9,
+      "tpm": 1,
+      "tpa": 6,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 2,
+      "reb": 3,
+      "ast": 2,
+      "stl": 2,
+      "blk": 0,
+      "to": 5,
+      "pf": 1
+     }
+    }
+   },
+   "validated": true,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "ESP-2522881",
+   "league": "ESP",
+   "round": 14,
+   "date": "2026-12-23",
+   "tipoff_utc": "2026-12-23T19:45:00.000Z",
+   "time_unknown": false,
+   "home": {
+    "name": "CADI LA SEU",
+    "score": 76
+   },
+   "away": {
+    "name": "SPAR GIRONA",
+    "score": 84
+   },
+   "played": true,
+   "feb_id": "2522881",
+   "links": {
+    "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522881"
+   },
+   "competition": "ESP",
+   "lines": {
+    "axelle-merceron": {
+     "player_id": "axelle-merceron",
+     "team": "SPAR GIRONA",
+     "side": "away",
+     "jersey": "44",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 17,
+      "pts": 10,
+      "fgm": 4,
+      "fga": 5,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 2,
+      "fta": 4,
+      "oreb": 0,
+      "dreb": 4,
+      "reb": 4,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
    "youtube": null,
    "highlights": null
   },
@@ -9832,11 +9967,12 @@
     "score": null
    },
    "played": false,
-   "genius_id": null,
+   "genius_id": 2970800,
    "genius_code": "CBFFE",
    "tvcom": "5a2947b4-9c72-4d82-aca6-34a5d0230f00",
    "links": {
-    "game": "https://zbl.basketball/zapas/546911"
+    "game": "https://zbl.basketball/zapas/546911",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2970800/"
    },
    "competition": "CZE",
    "lines": {},
