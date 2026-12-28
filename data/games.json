@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:01:15.346Z",
+ "updated": "2026-12-28T07:11:34.492Z",
  "season": "2026-27",
  "games": [
   {
@@ -10177,11 +10177,12 @@
     "score": null
    },
    "played": false,
-   "genius_id": null,
+   "genius_id": 2971080,
    "genius_code": "CBFFE",
    "tvcom": "fa4975bc-dbb6-4e15-ac83-5422e5cbafa8",
    "links": {
-    "game": "https://zbl.basketball/zapas/546828"
+    "game": "https://zbl.basketball/zapas/546828",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/CBFFE/2971080/"
    },
    "competition": "CZE",
    "lines": {},
