@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:11:34.492Z",
+ "updated": "2026-12-28T17:34:19.076Z",
  "season": "2026-27",
  "games": [
   {
@@ -9151,10 +9151,11 @@
     "score": null
    },
    "played": false,
-   "genius_id": null,
+   "genius_id": 2876065,
    "genius_code": "LBF",
    "links": {
-    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/13-giornata/venezia-broni"
+    "game": "https://www.legabasketfemminile.it/it/serie-a1/2026-27/13-giornata/venezia-broni",
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/LBF/2876065/"
    },
    "competition": "ITA",
    "lines": {},
