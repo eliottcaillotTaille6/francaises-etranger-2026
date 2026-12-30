@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:05:57.996Z",
+ "updated": "2026-12-30T23:26:53.785Z",
  "season": "2026-27",
  "games": [
   {
@@ -8905,24 +8905,51 @@
    "league": "ESP",
    "round": 15,
    "date": "2026-12-29",
-   "tipoff_utc": "2026-12-29T11:00:00.000Z",
-   "time_unknown": true,
+   "tipoff_utc": "2026-12-29T19:00:00.000Z",
+   "time_unknown": false,
    "home": {
     "name": "SPAR GIRONA",
-    "score": null
+    "score": 85
    },
    "away": {
     "name": "BAXI FERROL",
-    "score": null
+    "score": 55
    },
-   "played": false,
+   "played": true,
    "feb_id": "2522888",
    "links": {
     "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522888"
    },
    "competition": "ESP",
-   "lines": {},
-   "validated": false,
+   "lines": {
+    "axelle-merceron": {
+     "player_id": "axelle-merceron",
+     "team": "SPAR GIRONA",
+     "side": "home",
+     "jersey": "44",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 27.5,
+      "pts": 13,
+      "fgm": 6,
+      "fga": 10,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 5,
+      "dreb": 3,
+      "reb": 8,
+      "ast": 1,
+      "stl": 2,
+      "blk": 1,
+      "to": 2,
+      "pf": 1
+     }
+    }
+   },
+   "validated": true,
    "youtube": null,
    "highlights": null
   },
@@ -8931,24 +8958,51 @@
    "league": "ESP",
    "round": 15,
    "date": "2026-12-29",
-   "tipoff_utc": "2026-12-29T11:00:00.000Z",
-   "time_unknown": true,
+   "tipoff_utc": "2026-12-29T19:00:00.000Z",
+   "time_unknown": false,
    "home": {
     "name": "HOZONO GLOBAL JAIRIS",
-    "score": null
+    "score": 85
    },
    "away": {
     "name": "INVERSUS GERNIKA BIZKAIA",
-    "score": null
+    "score": 56
    },
-   "played": false,
+   "played": true,
    "feb_id": "2522891",
    "links": {
     "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522891"
    },
    "competition": "ESP",
-   "lines": {},
-   "validated": false,
+   "lines": {
+    "marie-mane": {
+     "player_id": "marie-mane",
+     "team": "HOZONO GLOBAL JAIRIS",
+     "side": "home",
+     "jersey": "1",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 22.3,
+      "pts": 10,
+      "fgm": 3,
+      "fga": 6,
+      "tpm": 2,
+      "tpa": 4,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 0,
+      "ast": 3,
+      "stl": 1,
+      "blk": 1,
+      "to": 0,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
    "youtube": null,
    "highlights": null
   },
@@ -8957,24 +9011,51 @@
    "league": "ESP",
    "round": 15,
    "date": "2026-12-29",
-   "tipoff_utc": "2026-12-29T11:00:00.000Z",
-   "time_unknown": true,
+   "tipoff_utc": "2026-12-29T19:00:00.000Z",
+   "time_unknown": false,
    "home": {
     "name": "MEINS AVENIDA",
-    "score": null
+    "score": 77
    },
    "away": {
     "name": "MOVISTAR ESTUDIANTES",
-    "score": null
+    "score": 55
    },
-   "played": false,
+   "played": true,
    "feb_id": "2522893",
    "links": {
     "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522893"
    },
    "competition": "ESP",
-   "lines": {},
-   "validated": false,
+   "lines": {
+    "sara-roumy": {
+     "player_id": "sara-roumy",
+     "team": "MEINS AVENIDA",
+     "side": "home",
+     "jersey": "9",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 28.1,
+      "pts": 17,
+      "fgm": 6,
+      "fga": 10,
+      "tpm": 5,
+      "tpa": 8,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 3,
+      "reb": 4,
+      "ast": 4,
+      "stl": 0,
+      "blk": 0,
+      "to": 3,
+      "pf": 3
+     }
+    }
+   },
+   "validated": true,
    "youtube": null,
    "highlights": null
   },
@@ -8983,24 +9064,51 @@
    "league": "ESP",
    "round": 15,
    "date": "2026-12-29",
-   "tipoff_utc": "2026-12-29T11:00:00.000Z",
-   "time_unknown": true,
+   "tipoff_utc": "2026-12-29T19:00:00.000Z",
+   "time_unknown": false,
    "home": {
     "name": "CASADEMONT ZARAGOZA",
-    "score": null
+    "score": 61
    },
    "away": {
     "name": "VALENCIA B.C.",
-    "score": null
+    "score": 90
    },
-   "played": false,
+   "played": true,
    "feb_id": "2522894",
    "links": {
     "game": "https://baloncestoenvivo.feb.es/Partido.aspx?p=2522894"
    },
    "competition": "ESP",
-   "lines": {},
-   "validated": false,
+   "lines": {
+    "ornella-bankole": {
+     "player_id": "ornella-bankole",
+     "team": "CASADEMONT ZARAGOZA",
+     "side": "home",
+     "jersey": "3",
+     "starter": false,
+     "status": "played",
+     "stats": {
+      "min": 26.1,
+      "pts": 13,
+      "fgm": 3,
+      "fga": 8,
+      "tpm": 1,
+      "tpa": 5,
+      "ftm": 6,
+      "fta": 6,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 0,
+      "stl": 1,
+      "blk": 0,
+      "to": 0,
+      "pf": 2
+     }
+    }
+   },
+   "validated": true,
    "youtube": null,
    "highlights": null
   },
@@ -9952,6 +10060,32 @@
    "highlights": null
   },
   {
+   "id": "LTU-199",
+   "league": "LTU",
+   "round": 15,
+   "date": "2027-01-16",
+   "tipoff_utc": "2027-01-16T11:00:00.000Z",
+   "home": {
+    "name": "Vilniaus Kibirkštis-TOKS",
+    "score": null
+   },
+   "away": {
+    "name": "Liepojos Liepaja/LSSS",
+    "score": null
+   },
+   "played": false,
+   "venue": "„Active Vilnius“ arena",
+   "links": {
+    "game": "https://lmklyga.lt/matches/199/",
+    "pbp": "https://lmklyga.lt/matches/199/"
+   },
+   "competition": "LTU",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
    "id": "TUR-1BA3607",
    "league": "TUR",
    "round": 16,
@@ -10026,32 +10160,6 @@
    "venue": "Yıldırım Beyazıt Spor Salonu",
    "links": {},
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
-   "highlights": null
-  },
-  {
-   "id": "LTU-199",
-   "league": "LTU",
-   "round": 15,
-   "date": "2027-01-17",
-   "tipoff_utc": "2027-01-17T12:00:00.000Z",
-   "home": {
-    "name": "Vilniaus Kibirkštis-TOKS",
-    "score": null
-   },
-   "away": {
-    "name": "Liepojos Liepaja/LSSS",
-    "score": null
-   },
-   "played": false,
-   "venue": "„Active Vilnius“ arena",
-   "links": {
-    "game": "https://lmklyga.lt/matches/199/",
-    "pbp": "https://lmklyga.lt/matches/199/"
-   },
-   "competition": "LTU",
    "lines": {},
    "validated": false,
    "youtube": null,
