@@ -33,6 +33,8 @@ navigateur, la page d'un match (Fichier → Enregistrer la page sous…) ; le nu
 contient va dans `config/tbf-seeds.json`, puis `node scripts/tbf-ids.mjs` relie les matchs voisins de la même journée,
 chacun vérifié avec le calendrier officiel (équipe à domicile, équipe à l'extérieur, score). `team_aliases` : noms qui
 diffèrent entre FIBA LiveStats et le calendrier (« MELİKGAZİ KAYSERİ BASKETBOL » = « MELİKGAZİ BASKETBOL »).
+Une feuille déjà jouée alors que le match du calendrier est à venir vient d'une autre compétition entre les mêmes clubs
+(réserves, jeunes) : elle est écartée et son numéro gardé dans `_ecartees` (`data/tbf-ids.json`).
 Au 21/11/2026 : journées 1, 5, 6, 7 complètes, J4 et J8 en partie ; J2 et J3 attendent une page.
 
 ### Tchéquie : politesse

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:34:19.076Z",
+ "updated": "2026-12-30T19:05:57.996Z",
  "season": "2026-27",
  "games": [
   {
@@ -9012,22 +9012,63 @@
    "tipoff_utc": "2026-12-30T13:00:00.000Z",
    "home": {
     "name": "OGM ORMANSPOR",
-    "score": null
+    "score": 85
    },
    "away": {
     "name": "ÇİMSA ÇBK MERSİN",
-    "score": null
+    "score": 91
    },
-   "played": false,
-   "genius_id": null,
+   "played": true,
+   "genius_id": 2969459,
    "genius_code": "TBF",
    "tv": "",
    "venue": "M. Sait Zarifoğlu Spor Salonu",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2969459/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
+   "lines": {
+    "carla-leite": {
+     "player_id": "carla-leite",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "away",
+     "jersey": "0",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 30.1,
+      "pts": 8,
+      "fgm": 2,
+      "fga": 6,
+      "tpm": 1,
+      "tpa": 4,
+      "ftm": 3,
+      "fta": 3,
+      "oreb": 1,
+      "dreb": 5,
+      "reb": 6,
+      "ast": 6,
+      "stl": 1,
+      "blk": 0,
+      "to": 3,
+      "pf": 4
+     }
+    },
+    "kariata-diaby": {
+     "player_id": "kariata-diaby",
+     "team": "ÇİMSA ÇBK MERSİN",
+     "side": "away",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=nhptouwX1Mw",
+    "kind": "full",
+    "title": "OGM Ormanspor - Çimsa ÇBK Mersin Halkbank Kadınlar Basketbol Süper Ligi 13.Hafta",
+    "channel": "TBF (YouTube)"
+   },
    "highlights": null
   },
   {
@@ -9035,25 +9076,99 @@
    "league": "TUR",
    "round": 13,
    "date": "2026-12-30",
-   "tipoff_utc": "2026-12-30T16:30:00.000Z",
+   "tipoff_utc": "2026-12-30T16:00:00.000Z",
    "home": {
     "name": "FENERBAHÇE TARFİN",
-    "score": null
+    "score": 64
    },
    "away": {
     "name": "NESİBE AYDIN OKULLARI",
-    "score": null
+    "score": 65
    },
-   "played": false,
-   "genius_id": null,
+   "played": true,
+   "genius_id": 2969463,
    "genius_code": "TBF",
    "tv": "",
    "venue": "Fenerbahçe Metro Enerji Spor Salonu",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2969463/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
+   "lines": {
+    "julie-allemand": {
+     "player_id": "julie-allemand",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "jersey": "22",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 20.8,
+      "pts": 5,
+      "fgm": 2,
+      "fga": 2,
+      "tpm": 1,
+      "tpa": 1,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 2,
+      "reb": 2,
+      "ast": 4,
+      "stl": 1,
+      "blk": 1,
+      "to": 2,
+      "pf": 4
+     }
+    },
+    "nell-angloma": {
+     "player_id": "nell-angloma",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "jersey": "33",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 33.9,
+      "pts": 24,
+      "fgm": 9,
+      "fga": 17,
+      "tpm": 2,
+      "tpa": 4,
+      "ftm": 4,
+      "fta": 5,
+      "oreb": 2,
+      "dreb": 3,
+      "reb": 5,
+      "ast": 0,
+      "stl": 5,
+      "blk": 1,
+      "to": 1,
+      "pf": 3
+     }
+    },
+    "leila-lacan": {
+     "player_id": "leila-lacan",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    },
+    "tima-pouye": {
+     "player_id": "tima-pouye",
+     "team": "FENERBAHÇE TARFİN",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=YumN8NxD7hQ",
+    "kind": "full",
+    "title": "Fenerbahçe Tarfin - Nesibe Aydın Okulları | Halkbank Kadınlar Basketbol Süper Ligi",
+    "channel": "HT Spor (YouTube)"
+   },
    "highlights": null
   },
   {
@@ -9064,22 +9179,63 @@
    "tipoff_utc": "2026-12-30T17:00:00.000Z",
    "home": {
     "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
-    "score": null
+    "score": 78
    },
    "away": {
     "name": "İSTANBUL GENÇLİK SPOR",
-    "score": null
+    "score": 64
    },
-   "played": false,
-   "genius_id": null,
+   "played": true,
+   "genius_id": 2969462,
    "genius_code": "TBF",
    "tv": "",
    "venue": "Sinan Erdem Spor Salonu",
-   "links": {},
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/TBF/2969462/"
+   },
    "competition": "TUR",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
+   "lines": {
+    "janelle-salaun": {
+     "player_id": "janelle-salaun",
+     "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
+     "side": "home",
+     "jersey": "13",
+     "starter": true,
+     "status": "played",
+     "stats": {
+      "min": 26.5,
+      "pts": 9,
+      "fgm": 3,
+      "fga": 9,
+      "tpm": 2,
+      "tpa": 5,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 4,
+      "reb": 5,
+      "ast": 1,
+      "stl": 2,
+      "blk": 0,
+      "to": 1,
+      "pf": 0
+     }
+    },
+    "marine-fauthoux": {
+     "player_id": "marine-fauthoux",
+     "team": "GALATASARAY ÇAĞDAŞ FAKTORING",
+     "side": "home",
+     "status": "absent",
+     "stats": null
+    }
+   },
+   "validated": true,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=Q0T_zCpdSPE",
+    "kind": "full",
+    "title": "Galatasaray Çağdaş Faktoring - İstanbul Gençlik Spor Halkbank Kadınlar Basketbol Süper Ligi 13.Hafta",
+    "channel": "TBF (YouTube)"
+   },
    "highlights": null
   },
   {

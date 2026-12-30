@@ -18,7 +18,12 @@ const seedsFile = JSON.parse(fs.readFileSync('config/tbf-seeds.json', 'utf8'));
 const seeds = seedsFile.seeds;
 const aliases = Object.fromEntries(Object.entries(seedsFile.team_aliases ?? {}).filter(([k]) => !k.startsWith('_')));
 const OUT = 'data/tbf-ids.json';
-const known = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : {};
+const { _ecartees = [], ...known } = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : {};
+// Feuilles d'une autre compétition entre les mêmes clubs (équipes réserves ou jeunes) : écartées pour toujours. On les
+// reconnaît à ce qu'elles sont déjà jouées alors que le match du calendrier est encore à venir.
+const discarded = new Set(_ecartees);
+const seedIds = new Set(Object.values(seeds));
+const tomorrow = new Date(Date.now() + 86400000).toISOString().slice(0, 10);
 
 export const norm = (s) => String(s ?? '').replace(/İ/g, 'I').replace(/ı/g, 'i').normalize('NFD')
   .replace(/[̀-ͯ]/g, '').toUpperCase().replace(/[^A-Z0-9]+/g, ' ').trim();
@@ -42,13 +47,18 @@ for (const [code, seed] of Object.entries(seeds)) {
   const g0 = schedule.find((g) => g.code === code);
   if (g0 && complete(g0.round) && known[code]) continue;
   for (let id = seed - WINDOW; id <= seed + WINDOW; id++) {
-    if (Object.values(found).includes(id)) continue;
+    if (Object.values(found).includes(id) || discarded.has(id)) continue;
     const d = await sheet(id);
     const t1 = d?.tm?.['1'], t2 = d?.tm?.['2'];
     if (!t1?.name || !t2?.name) continue;
     const g = byTeams.get(`${official(t1.name)}|${official(t2.name)}`);
     if (!g) continue;
     const s1 = Number(t1.score), s2 = Number(t2.score);
+    if (g.date > tomorrow && s1 + s2 > 0 && !seedIds.has(id)) {
+      report.push(`! ${g.code} J${g.round} ${g.home} – ${g.away} : feuille ${id} déjà jouée (${s1}-${s2}) avant le ${g.date}, autre compétition (écartée)`);
+      discarded.add(id);
+      continue;
+    }
     if (g.home_score != null && (s1 !== g.home_score || s2 !== g.away_score)) {
       report.push(`! ${g.code} J${g.round} ${g.home} – ${g.away} : feuille ${id} ${s1}-${s2}, calendrier ${g.home_score}-${g.away_score} (écarté)`);
       continue;
@@ -63,7 +73,7 @@ for (const [code, seed] of Object.entries(seeds)) {
 }
 
 const sorted = Object.fromEntries(Object.entries(found).sort(([a], [b]) => a.localeCompare(b)));
-fs.writeFileSync(OUT, JSON.stringify(sorted, null, 1) + '\n');
+fs.writeFileSync(OUT, JSON.stringify(discarded.size ? { ...sorted, _ecartees: [...discarded].sort() } : sorted, null, 1) + '\n');
 const rounds = {};
 for (const g of schedule) {
   rounds[g.round] ??= { total: 0, ids: 0 };
