@@ -28,8 +28,9 @@ feuille : « absente de la feuille de match » (en Turquie, le nombre d'étrang�
 
 ### Turquie : numéros des feuilles
 
-Le site de la fédération turque est protégé contre les robots : il n'est jamais lu. L'éditeur y enregistre, dans son
-navigateur, la page d'un match (Fichier → Enregistrer la page sous…) ; le numéro FIBA LiveStats (`genuisId`) qu'elle
+Le site de la fédération turque est protégé contre les robots : aucun script ne le lit. La page d'un match par journée
+est ouverte dans un navigateur, à la main ou par Claude (accord de l'éditeur, 30/12/2026 : une ou deux pages quand c'est
+nécessaire, jamais en automatique, arrêt si une vérification s'affiche) ; le numéro FIBA LiveStats (`genuisId`) qu'elle
 contient va dans `config/tbf-seeds.json`, puis `node scripts/tbf-ids.mjs` relie les matchs voisins de la même journée,
 chacun vérifié avec le calendrier officiel (équipe à domicile, équipe à l'extérieur, score). `team_aliases` : noms qui
 diffèrent entre FIBA LiveStats et le calendrier (« MELİKGAZİ KAYSERİ BASKETBOL » = « MELİKGAZİ BASKETBOL »).
