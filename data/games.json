@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:26:53.785Z",
+ "updated": "2027-01-01T11:10:59.977Z",
  "season": "2026-27",
  "games": [
   {
@@ -8905,8 +8905,8 @@
    "league": "ESP",
    "round": 15,
    "date": "2026-12-29",
-   "tipoff_utc": "2026-12-29T19:00:00.000Z",
-   "time_unknown": false,
+   "tipoff_utc": "2026-12-29T11:00:00.000Z",
+   "time_unknown": true,
    "home": {
     "name": "SPAR GIRONA",
     "score": 85
@@ -8958,8 +8958,8 @@
    "league": "ESP",
    "round": 15,
    "date": "2026-12-29",
-   "tipoff_utc": "2026-12-29T19:00:00.000Z",
-   "time_unknown": false,
+   "tipoff_utc": "2026-12-29T11:00:00.000Z",
+   "time_unknown": true,
    "home": {
     "name": "HOZONO GLOBAL JAIRIS",
     "score": 85
@@ -9011,8 +9011,8 @@
    "league": "ESP",
    "round": 15,
    "date": "2026-12-29",
-   "tipoff_utc": "2026-12-29T19:00:00.000Z",
-   "time_unknown": false,
+   "tipoff_utc": "2026-12-29T11:00:00.000Z",
+   "time_unknown": true,
    "home": {
     "name": "MEINS AVENIDA",
     "score": 77
@@ -9064,8 +9064,8 @@
    "league": "ESP",
    "round": 15,
    "date": "2026-12-29",
-   "tipoff_utc": "2026-12-29T19:00:00.000Z",
-   "time_unknown": false,
+   "tipoff_utc": "2026-12-29T11:00:00.000Z",
+   "time_unknown": true,
    "home": {
     "name": "CASADEMONT ZARAGOZA",
     "score": 61
@@ -9347,24 +9347,24 @@
    "highlights": null
   },
   {
-   "id": "TUR-1BA3598",
+   "id": "TUR-1BA3594",
    "league": "TUR",
    "round": 14,
    "date": "2027-01-02",
-   "tipoff_utc": "2027-01-02T13:00:00.000Z",
+   "tipoff_utc": "2027-01-02T14:00:00.000Z",
    "home": {
-    "name": "ÇİMSA ÇBK MERSİN",
+    "name": "BEŞİKTAŞ BOA",
     "score": null
    },
    "away": {
-    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "name": "TURGUTLU BELEDİYESPOR",
     "score": null
    },
    "played": false,
    "genius_id": null,
    "genius_code": "TBF",
-   "tv": "",
-   "venue": "Servet Tazegül Spor Salonu",
+   "tv": "TBFTV",
+   "venue": "Beşiktaş Akatlar Spor Kompleksi",
    "links": {},
    "competition": "TUR",
    "lines": {},
@@ -9532,6 +9532,32 @@
    "highlights": null
   },
   {
+   "id": "TUR-1BA3598",
+   "league": "TUR",
+   "round": 14,
+   "date": "2027-01-03",
+   "tipoff_utc": "2027-01-03T11:00:00.000Z",
+   "home": {
+    "name": "ÇİMSA ÇBK MERSİN",
+    "score": null
+   },
+   "away": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "HT SPOR",
+   "venue": "Servet Tazegül Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
    "id": "LTU-190",
    "league": "LTU",
    "round": 17,
@@ -9574,34 +9600,8 @@
    "played": false,
    "genius_id": null,
    "genius_code": "TBF",
-   "tv": "",
+   "tv": "TBFTV",
    "venue": "Kadir Has Kongre Merkezi Spor Salonu",
-   "links": {},
-   "competition": "TUR",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
-   "highlights": null
-  },
-  {
-   "id": "TUR-1BA3594",
-   "league": "TUR",
-   "round": 14,
-   "date": "2027-01-03",
-   "tipoff_utc": "2027-01-03T14:00:00.000Z",
-   "home": {
-    "name": "BEŞİKTAŞ BOA",
-    "score": null
-   },
-   "away": {
-    "name": "TURGUTLU BELEDİYESPOR",
-    "score": null
-   },
-   "played": false,
-   "genius_id": null,
-   "genius_code": "TBF",
-   "tv": "",
-   "venue": "Beşiktaş Akatlar Spor Kompleksi",
    "links": {},
    "competition": "TUR",
    "lines": {},
@@ -9768,50 +9768,24 @@
    "highlights": null
   },
   {
-   "id": "TUR-1BA3600",
-   "league": "TUR",
-   "round": 15,
-   "date": "2027-01-09",
-   "tipoff_utc": "2027-01-09T11:00:00.000Z",
-   "home": {
-    "name": "FENERBAHÇE TARFİN",
-    "score": null
-   },
-   "away": {
-    "name": "BEŞİKTAŞ BOA",
-    "score": null
-   },
-   "played": false,
-   "genius_id": null,
-   "genius_code": "TBF",
-   "tv": "",
-   "venue": "Fenerbahçe Metro Enerji Spor Salonu",
-   "links": {},
-   "competition": "TUR",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
-   "highlights": null
-  },
-  {
-   "id": "TUR-1BA3602",
+   "id": "TUR-1BA3601",
    "league": "TUR",
    "round": 15,
    "date": "2027-01-09",
    "tipoff_utc": "2027-01-09T12:00:00.000Z",
    "home": {
-    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "name": "İSTANBUL GENÇLİK SPOR",
     "score": null
    },
    "away": {
-    "name": "EMLAK KONUT",
+    "name": "ÇİMSA ÇBK MERSİN",
     "score": null
    },
    "played": false,
    "genius_id": null,
    "genius_code": "TBF",
-   "tv": "",
-   "venue": "Sinan Erdem Spor Salonu",
+   "tv": "TBFTV",
+   "venue": "Ahmet Cömert Spor Salonu",
    "links": {},
    "competition": "TUR",
    "lines": {},
@@ -9848,24 +9822,50 @@
    "highlights": null
   },
   {
-   "id": "TUR-1BA3601",
+   "id": "TUR-1BA3602",
    "league": "TUR",
    "round": 15,
    "date": "2027-01-10",
-   "tipoff_utc": "2027-01-10T11:00:00.000Z",
+   "tipoff_utc": "2027-01-10T10:00:00.000Z",
    "home": {
-    "name": "İSTANBUL GENÇLİK SPOR",
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
     "score": null
    },
    "away": {
-    "name": "ÇİMSA ÇBK MERSİN",
+    "name": "EMLAK KONUT",
     "score": null
    },
    "played": false,
    "genius_id": null,
    "genius_code": "TBF",
-   "tv": "",
-   "venue": "Ahmet Cömert Spor Salonu",
+   "tv": "TBFTV",
+   "venue": "Sinan Erdem Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "TUR-1BA3600",
+   "league": "TUR",
+   "round": 15,
+   "date": "2027-01-10",
+   "tipoff_utc": "2027-01-10T11:00:00.000Z",
+   "home": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": null
+   },
+   "away": {
+    "name": "BEŞİKTAŞ BOA",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "HT SPOR",
+   "venue": "Fenerbahçe Metro Enerji Spor Salonu",
    "links": {},
    "competition": "TUR",
    "lines": {},
@@ -10090,7 +10090,7 @@
    "league": "TUR",
    "round": 16,
    "date": "2027-01-16",
-   "tipoff_utc": "2027-01-16T13:00:00.000Z",
+   "tipoff_utc": "2027-01-16T11:00:00.000Z",
    "home": {
     "name": "NESİBE AYDIN OKULLARI",
     "score": null
@@ -10102,8 +10102,34 @@
    "played": false,
    "genius_id": null,
    "genius_code": "TBF",
-   "tv": "",
+   "tv": "HT SPOR",
    "venue": "TOBB ETÜ Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "TUR-1BA3604",
+   "league": "TUR",
+   "round": 16,
+   "date": "2027-01-16",
+   "tipoff_utc": "2027-01-16T12:00:00.000Z",
+   "home": {
+    "name": "TURGUTLU BELEDİYESPOR",
+    "score": null
+   },
+   "away": {
+    "name": "FENERBAHÇE TARFİN",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "TBFTV",
+   "venue": "Yıldırım Beyazıt Spor Salonu",
    "links": {},
    "competition": "TUR",
    "lines": {},
@@ -10140,37 +10166,11 @@
    "highlights": null
   },
   {
-   "id": "TUR-1BA3604",
-   "league": "TUR",
-   "round": 16,
-   "date": "2027-01-16",
-   "tipoff_utc": "2027-01-16T15:00:00.000Z",
-   "home": {
-    "name": "TURGUTLU BELEDİYESPOR",
-    "score": null
-   },
-   "away": {
-    "name": "FENERBAHÇE TARFİN",
-    "score": null
-   },
-   "played": false,
-   "genius_id": null,
-   "genius_code": "TBF",
-   "tv": "",
-   "venue": "Yıldırım Beyazıt Spor Salonu",
-   "links": {},
-   "competition": "TUR",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
-   "highlights": null
-  },
-  {
    "id": "TUR-1BA3605",
    "league": "TUR",
    "round": 16,
    "date": "2027-01-17",
-   "tipoff_utc": "2027-01-17T14:00:00.000Z",
+   "tipoff_utc": "2027-01-17T11:00:00.000Z",
    "home": {
     "name": "BEŞİKTAŞ BOA",
     "score": null
@@ -10182,7 +10182,7 @@
    "played": false,
    "genius_id": null,
    "genius_code": "TBF",
-   "tv": "",
+   "tv": "TBFTV",
    "venue": "Beşiktaş Akatlar Spor Kompleksi",
    "links": {},
    "competition": "TUR",
@@ -10350,37 +10350,11 @@
    "highlights": null
   },
   {
-   "id": "TUR-1BA3609",
-   "league": "TUR",
-   "round": 17,
-   "date": "2027-01-23",
-   "tipoff_utc": "2027-01-23T12:00:00.000Z",
-   "home": {
-    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
-    "score": null
-   },
-   "away": {
-    "name": "MELİKGAZİ BASKETBOL",
-    "score": null
-   },
-   "played": false,
-   "genius_id": null,
-   "genius_code": "TBF",
-   "tv": "",
-   "venue": "Sinan Erdem Spor Salonu",
-   "links": {},
-   "competition": "TUR",
-   "lines": {},
-   "validated": false,
-   "youtube": null,
-   "highlights": null
-  },
-  {
    "id": "TUR-1BA3610",
    "league": "TUR",
    "round": 17,
    "date": "2027-01-23",
-   "tipoff_utc": "2027-01-23T13:00:00.000Z",
+   "tipoff_utc": "2027-01-23T11:00:00.000Z",
    "home": {
     "name": "OGM ORMANSPOR",
     "score": null
@@ -10392,8 +10366,34 @@
    "played": false,
    "genius_id": null,
    "genius_code": "TBF",
-   "tv": "",
+   "tv": "HT SPOR",
    "venue": "M. Sait Zarifoğlu Spor Salonu",
+   "links": {},
+   "competition": "TUR",
+   "lines": {},
+   "validated": false,
+   "youtube": null,
+   "highlights": null
+  },
+  {
+   "id": "TUR-1BA3609",
+   "league": "TUR",
+   "round": 17,
+   "date": "2027-01-23",
+   "tipoff_utc": "2027-01-23T15:00:00.000Z",
+   "home": {
+    "name": "GALATASARAY ÇAĞDAŞ FAKTORING",
+    "score": null
+   },
+   "away": {
+    "name": "MELİKGAZİ BASKETBOL",
+    "score": null
+   },
+   "played": false,
+   "genius_id": null,
+   "genius_code": "TBF",
+   "tv": "TBFTV",
+   "venue": "Sinan Erdem Spor Salonu",
    "links": {},
    "competition": "TUR",
    "lines": {},
@@ -10405,8 +10405,8 @@
    "id": "TUR-1BA3612",
    "league": "TUR",
    "round": 17,
-   "date": "2027-01-23",
-   "tipoff_utc": "2027-01-23T13:00:00.000Z",
+   "date": "2027-01-24",
+   "tipoff_utc": "2027-01-24T11:00:00.000Z",
    "home": {
     "name": "ÇİMSA ÇBK MERSİN",
     "score": null
@@ -10418,7 +10418,7 @@
    "played": false,
    "genius_id": null,
    "genius_code": "TBF",
-   "tv": "",
+   "tv": "HT SPOR",
    "venue": "Servet Tazegül Spor Salonu",
    "links": {},
    "competition": "TUR",
